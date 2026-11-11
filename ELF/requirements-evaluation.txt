@@ -1,0 +1,5 @@
+-r requirements-inference.txt
+sacrebleu==2.4.3
+rouge-score==0.1.2
+# Compatible with the project's NumPy 1.26 pin; shadows inherited SciPy.
+scipy==1.13.1

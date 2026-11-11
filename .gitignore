@@ -1,0 +1,8 @@
+.venv/
+.venv-inference/
+.cache/
+__pycache__/
+*.py[cod]
+ELF/outputs/
+.env
+.env.*
