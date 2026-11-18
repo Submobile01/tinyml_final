@@ -14,3 +14,5 @@ jobs/KILL
 jobs/STOP
 _git/
 _publish/
+fmlm_quant_*.zip
+_release/

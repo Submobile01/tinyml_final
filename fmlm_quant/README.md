@@ -79,12 +79,20 @@
 
 Gen PPL 使用 1024 个样本和固定随机种子 1，所以各方案之间是配对比较，误差约 ±1.5%。
 
-## 没有上传的文件
+## 大文件下载（GitHub Release）
 
-这些文件太大，但都可以重新生成：
+两个大文件没有放进 git，而是放在本仓库的 Release [`fmlm-quant-data-v1`](https://github.com/Submobile01/tinyml_final/releases/tag/fmlm-quant-data-v1) 里。Release 和仓库一样是 private，只有仓库成员能下载。
 
-| 文件 | 大小 | 怎么重新生成 |
-|---|---|---|
-| `results/calib_stats.pt`（校准统计） | 437 MB | 运行 `job_004_screen.py` |
-| `results/samples/*.pt`（每次评测生成的 token） | 每个约 4 MB，共约 0.5 GB | 重新运行对应的评测 |
-| `.venv`、`.cache`（Python 环境和模型权重） | 几 GB | 运行 `job_000`、`job_001` |
+| 文件 | 大小 | 内容 |
+|---|---:|---|
+| [`fmlm_quant_samples.zip`](https://github.com/Submobile01/tinyml_final/releases/download/fmlm-quant-data-v1/fmlm_quant_samples.zip) | 165 MB | `results/samples/*.pt`：每次 Gen PPL 评测生成的 token，共 101 个文件 |
+| [`fmlm_quant_calib_stats.zip`](https://github.com/Submobile01/tinyml_final/releases/download/fmlm-quant-data-v1/fmlm_quant_calib_stats.zip) | 236 MB | `results/calib_stats.pt`：量化用的校准统计 |
+
+下载后放进 `fmlm_quant/` 文件夹，在这个文件夹里解压，文件会自动放到 `results/` 下的对应位置：
+
+- Windows（PowerShell）：`Expand-Archive fmlm_quant_samples.zip -DestinationPath .`
+- macOS / Linux：`unzip fmlm_quant_samples.zip`
+
+不下载也可以重新生成：`calib_stats.pt` 运行 `job_004_screen.py`；token 文件重新运行对应的评测。
+
+Python 环境和模型权重（`.venv`、`.cache`，几 GB）没有上传，运行 `job_000`、`job_001` 会自动创建。
