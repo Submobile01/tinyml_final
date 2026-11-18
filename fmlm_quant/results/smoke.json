@@ -1,0 +1,115 @@
+{
+ "kernels": {
+  "fp8_rowwise": "FAIL RuntimeError: Rowwise scaling is not currently supported on your device",
+  "fp8_tensorwise": "ok rel_err=0.0459",
+  "int8": "ok rel_err=0.0110",
+  "nvfp4": "ok shape=(4096, 2304)",
+  "mxfp4": "FAIL RuntimeError: Invalid scaling configuration.\n- For TensorWise scaling, a and b should be float8, scales should be float and singletons.\n- For RowWise scaling, a and b should be float8, scales should be float, scale"
+ },
+ "n_params": 169676626,
+ "param_breakdown": {
+  "vocab_embed": 38598144,
+  "output_linear": 38648402,
+  "blocks": 92132352
+ },
+ "steps1": {
+  "faithful_s": 0.43383739999262616,
+  "fast_s": 0.28722840000409633,
+  "faithful_mem": {
+   "alloc_gb": 0.668,
+   "peak_gb": 2.586
+  },
+  "fast_mem": {
+   "alloc_gb": 0.67,
+   "peak_gb": 0.966
+  },
+  "ent_faithful": 5.165925860404968,
+  "ent_fast": 5.232613563537598
+ },
+ "steps4": {
+  "faithful_s": 0.415834299987182,
+  "fast_s": 0.2959502000012435,
+  "faithful_mem": {
+   "alloc_gb": 0.67,
+   "peak_gb": 4.891
+  },
+  "fast_mem": {
+   "alloc_gb": 0.67,
+   "peak_gb": 1.148
+  },
+  "ent_faithful": 5.381909251213074,
+  "ent_fast": 5.397515892982483
+ },
+ "genppl_faithful_1": 154.13059061423206,
+ "genppl_fast_1": 181.33807621213398,
+ "genppl_faithful_4": 110.41865172881609,
+ "genppl_fast_4": 120.09986087101277,
+ "gemm_bench": {
+  "qkv": {
+   "bf16": {
+    "ms": 0.3806,
+    "tflops": 152.3
+   },
+   "fp8": "FAIL RuntimeError: Rowwise scaling is not currently supported on your device",
+   "int8": {
+    "ms": 2.7656,
+    "tflops": 21.0
+   }
+  },
+  "attn_out": {
+   "bf16": {
+    "ms": 0.1737,
+    "tflops": 111.3
+   },
+   "fp8": "FAIL RuntimeError: Rowwise scaling is not currently supported on your device",
+   "int8": {
+    "ms": 1.2392,
+    "tflops": 15.6
+   }
+  },
+  "mlp_up": {
+   "bf16": {
+    "ms": 0.5119,
+    "tflops": 151.0
+   },
+   "fp8": "FAIL RuntimeError: Rowwise scaling is not currently supported on your device",
+   "int8": {
+    "ms": 3.4844,
+    "tflops": 22.2
+   }
+  },
+  "mlp_down": {
+   "bf16": {
+    "ms": 0.5526,
+    "tflops": 139.9
+   },
+   "fp8": "FAIL RuntimeError: Rowwise scaling is not currently supported on your device",
+   "int8": {
+    "ms": 4.0956,
+    "tflops": 18.9
+   }
+  },
+  "head": {
+   "bf16": {
+    "ms": 10.1226,
+    "tflops": 124.9
+   },
+   "fp8": "FAIL RuntimeError: Rowwise scaling is not currently supported on your device",
+   "int8": {
+    "ms": 49.245,
+    "tflops": 25.7
+   }
+  },
+  "embed(D@E)": {
+   "bf16": {
+    "ms": 1.3265,
+    "tflops": 119.2
+   },
+   "fp8": "FAIL RuntimeError: Rowwise scaling is not currently supported on your device",
+   "int8": {
+    "ms": 9.1176,
+    "tflops": 17.3
+   }
+  }
+ }
+}

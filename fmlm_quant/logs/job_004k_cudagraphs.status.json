@@ -1,0 +1,13 @@
+{
+ "job": "job_004k_cudagraphs",
+ "start": "2026-11-17T17:52:54",
+ "state": "ok",
+ "cmd": [
+  "F:\\fmlm_quant\\.venv\\Scripts\\python.exe",
+  "-u",
+  "F:\\fmlm_quant\\jobs\\done\\job_004k_cudagraphs.py"
+ ],
+ "rc": 0,
+ "end": "2026-11-17T17:56:02",
+ "seconds": 188.2
+}

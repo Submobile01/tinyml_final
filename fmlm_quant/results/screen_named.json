@@ -1,0 +1,232 @@
+[
+ {
+  "name": "W8A8-INT8",
+  "desc": "INT8 per-channel/per-token RTN, all layers",
+  "size_mb": 169.3,
+  "compression_vs_bf16": 1.91,
+  "kl_1step": 0.11021,
+  "agree_1step": 0.8832,
+  "kl_mid": 0.05083,
+  "agree_mid": 0.9103
+ },
+ {
+  "name": "W8A8-FP8",
+  "desc": "FP8 E4M3 per-channel/per-token, all layers",
+  "size_mb": 169.3,
+  "compression_vs_bf16": 1.91,
+  "kl_1step": 0.07511,
+  "agree_1step": 0.8944,
+  "kl_mid": 0.02109,
+  "agree_mid": 0.9377
+ },
+ {
+  "name": "W8A8-FP8t",
+  "desc": "FP8 E4M3 per-tensor scales (native sm_120 kernel), all layers",
+  "size_mb": 169.0,
+  "compression_vs_bf16": 1.91,
+  "kl_1step": 0.08822,
+  "agree_1step": 0.89,
+  "kl_mid": 0.02485,
+  "agree_mid": 0.9347
+ },
+ {
+  "name": "W8A8-INT8-SQ",
+  "desc": "INT8 + SmoothQuant(0.5) on body",
+  "size_mb": 169.4,
+  "compression_vs_bf16": 1.91,
+  "kl_1step": 0.03531,
+  "agree_1step": 0.9226,
+  "kl_mid": 0.01932,
+  "agree_mid": 0.9412
+ },
+ {
+  "name": "W4A16-INT4",
+  "desc": "INT4 g128 weight-only RTN",
+  "size_mb": 94.1,
+  "compression_vs_bf16": 3.44,
+  "kl_1step": 1.73482,
+  "agree_1step": 0.5804,
+  "kl_mid": 0.51485,
+  "agree_mid": 0.7591
+ },
+ {
+  "name": "W4A16-INT4-AWQ",
+  "desc": "INT4 g128 weight-only AWQ (+clip search)",
+  "size_mb": 94.2,
+  "compression_vs_bf16": 3.43,
+  "kl_1step": 0.67575,
+  "agree_1step": 0.7238,
+  "kl_mid": 0.21529,
+  "agree_mid": 0.8278
+ },
+ {
+  "name": "W4A16-NVFP4",
+  "desc": "NVFP4 weight-only",
+  "size_mb": 101.4,
+  "compression_vs_bf16": 3.19,
+  "kl_1step": 0.64461,
+  "agree_1step": 0.7336,
+  "kl_mid": 0.15177,
+  "agree_mid": 0.8499
+ },
+ {
+  "name": "W4A8-INT4/FP8",
+  "desc": "INT4 g128 weights, FP8 activations",
+  "size_mb": 94.1,
+  "compression_vs_bf16": 3.44,
+  "kl_1step": 1.74564,
+  "agree_1step": 0.5801,
+  "kl_mid": 0.52805,
+  "agree_mid": 0.7557
+ },
+ {
+  "name": "W4A8-NVFP4/FP8",
+  "desc": "NVFP4 weights, FP8 activations",
+  "size_mb": 101.4,
+  "compression_vs_bf16": 3.19,
+  "kl_1step": 0.65453,
+  "agree_1step": 0.7343,
+  "kl_mid": 0.16057,
+  "agree_mid": 0.8456
+ },
+ {
+  "name": "W4A4-INT4",
+  "desc": "INT4 g128 weights+activations RTN",
+  "size_mb": 94.1,
+  "compression_vs_bf16": 3.44,
+  "kl_1step": 4.34055,
+  "agree_1step": 0.3091,
+  "kl_mid": 1.6647,
+  "agree_mid": 0.6013
+ },
+ {
+  "name": "W4A4-INT4-SQ",
+  "desc": "INT4 g128 + SmoothQuant(0.5)",
+  "size_mb": 94.2,
+  "compression_vs_bf16": 3.43,
+  "kl_1step": 1.31488,
+  "agree_1step": 0.6196,
+  "kl_mid": 0.71601,
+  "agree_mid": 0.7272
+ },
+ {
+  "name": "W4A4-INT4-AWQ",
+  "desc": "INT4 g128 + AWQ search with activation quant",
+  "size_mb": 94.2,
+  "compression_vs_bf16": 3.43,
+  "kl_1step": 1.18489,
+  "agree_1step": 0.6626,
+  "kl_mid": 0.51,
+  "agree_mid": 0.7656
+ },
+ {
+  "name": "W4A4-INT4-Had",
+  "desc": "INT4 g128 + randomised Hadamard rotation (QuaRot-style)",
+  "size_mb": 94.1,
+  "compression_vs_bf16": 3.44,
+  "kl_1step": 2.06347,
+  "agree_1step": 0.5607,
+  "kl_mid": 1.65608,
+  "agree_mid": 0.6389
+ },
+ {
+  "name": "W4A4-INT4-keep128",
+  "desc": "INT4 g128 + 128 outlier channels kept BF16 (QUIK-style)",
+  "size_mb": 118.3,
+  "compression_vs_bf16": 2.74,
+  "kl_1step": 1.46069,
+  "agree_1step": 0.6313,
+  "kl_mid": 0.43093,
+  "agree_mid": 0.7775
+ },
+ {
+  "name": "W4A4-NVFP4",
+  "desc": "NVFP4 weights+activations RTN",
+  "size_mb": 101.4,
+  "compression_vs_bf16": 3.19,
+  "kl_1step": 0.8307,
+  "agree_1step": 0.6973,
+  "kl_mid": 0.26405,
+  "agree_mid": 0.8099
+ },
+ {
+  "name": "W4A4-NVFP4-Had",
+  "desc": "NVFP4 + Hadamard rotation",
+  "size_mb": 101.4,
+  "compression_vs_bf16": 3.19,
+  "kl_1step": 1.32684,
+  "agree_1step": 0.6302,
+  "kl_mid": 0.82902,
+  "agree_mid": 0.7137
+ },
+ {
+  "name": "W4A4-MXFP4",
+  "desc": "MXFP4 weights+activations RTN",
+  "size_mb": 96.5,
+  "compression_vs_bf16": 3.35,
+  "kl_1step": 1.9389,
+  "agree_1step": 0.5394,
+  "kl_mid": 0.75443,
+  "agree_mid": 0.7212
+ },
+ {
+  "name": "W4A4-MXFP4-Had",
+  "desc": "MXFP4 + Hadamard rotation",
+  "size_mb": 96.5,
+  "compression_vs_bf16": 3.35,
+  "kl_1step": 2.12737,
+  "agree_1step": 0.533,
+  "kl_mid": 1.46722,
+  "agree_mid": 0.6428
+ },
+ {
+  "name": "MP-NVFP4body-FP8vocab",
+  "desc": "NVFP4 W4A4 body (+Had), FP8 head & embed",
+  "size_mb": 133.7,
+  "compression_vs_bf16": 2.42,
+  "kl_1step": 1.16428,
+  "agree_1step": 0.6577,
+  "kl_mid": 0.73932,
+  "agree_mid": 0.724
+ },
+ {
+  "name": "MP-INT4body-FP8vocab",
+  "desc": "INT4 g128 W4A4 body (+Had), FP8 head & embed",
+  "size_mb": 129.9,
+  "compression_vs_bf16": 2.49,
+  "kl_1step": 1.75703,
+  "agree_1step": 0.5922,
+  "kl_mid": 1.50921,
+  "agree_mid": 0.653
+ },
+ {
+  "name": "MP-NVFP4body-FP8head-NVembed",
+  "desc": "NVFP4 body (+Had) and embed, FP8 head",
+  "size_mb": 117.6,
+  "compression_vs_bf16": 2.75,
+  "kl_1step": 1.16484,
+  "agree_1step": 0.6532,
+  "kl_mid": 0.73932,
+  "agree_mid": 0.724
+ },
+ {
+  "name": "MP-NVFP4body-FP8tvocab",
+  "desc": "NVFP4 W4A4 body (RTN), FP8 per-tensor head & embed [real kernels]",
+  "size_mb": 133.6,
+  "compression_vs_bf16": 2.42,
+  "kl_1step": 0.5575,
+  "agree_1step": 0.7427,
+  "kl_mid": 0.21838,
+  "agree_mid": 0.827
+ },
+ {
+  "name": "MP-NVFP4body-BF16vocab",
+  "desc": "NVFP4 W4A4 body (RTN), BF16 head & embed [real kernels]",
+  "size_mb": 207.2,
+  "compression_vs_bf16": 1.56,
+  "kl_1step": 0.5148,
+  "agree_1step": 0.7551,
+  "kl_mid": 0.21581,
+  "agree_mid": 0.8273
+ }
+]

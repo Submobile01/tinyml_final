@@ -1,0 +1,54 @@
+[17:47:41] [gptq] blocks.0.attn_qkv            held-out rel. output error RTN 0.0854 -> GPTQ 0.0991
+[17:47:42] [gptq] blocks.0.attn_out            held-out rel. output error RTN 0.0643 -> GPTQ 0.0678
+[17:47:42] [gptq] blocks.0.mlp.0               held-out rel. output error RTN 0.0542 -> GPTQ 0.0349
+[17:47:44] [gptq] blocks.0.mlp.2               held-out rel. output error RTN 0.1344 -> GPTQ 0.0888
+[17:47:45] [gptq] blocks.1.attn_qkv            held-out rel. output error RTN 0.0378 -> GPTQ 0.0334
+[17:47:45] [gptq] blocks.1.attn_out            held-out rel. output error RTN 0.0686 -> GPTQ 0.0432
+[17:47:46] [gptq] blocks.1.mlp.0               held-out rel. output error RTN 0.0343 -> GPTQ 0.0295
+[17:47:47] [gptq] blocks.1.mlp.2               held-out rel. output error RTN 0.1416 -> GPTQ 0.1452
+[17:47:48] [gptq] blocks.2.attn_qkv            held-out rel. output error RTN 0.0401 -> GPTQ 0.0373
+[17:47:48] [gptq] blocks.2.attn_out            held-out rel. output error RTN 0.0917 -> GPTQ 0.0802
+[17:47:49] [gptq] blocks.2.mlp.0               held-out rel. output error RTN 0.0356 -> GPTQ 0.0298
+[17:47:51] [gptq] blocks.2.mlp.2               held-out rel. output error RTN 0.1718 -> GPTQ 0.1831
+[17:47:51] [gptq] blocks.3.attn_qkv            held-out rel. output error RTN 0.0566 -> GPTQ 0.0547
+[17:47:52] [gptq] blocks.3.attn_out            held-out rel. output error RTN 0.1194 -> GPTQ 0.1011
+[17:47:52] [gptq] blocks.3.mlp.0               held-out rel. output error RTN 0.0423 -> GPTQ 0.0248
+[17:47:54] [gptq] blocks.3.mlp.2               held-out rel. output error RTN 0.1906 -> GPTQ 0.2135
+[17:47:54] [gptq] blocks.4.attn_qkv            held-out rel. output error RTN 0.0599 -> GPTQ 0.0602
+[17:47:55] [gptq] blocks.4.attn_out            held-out rel. output error RTN 0.1314 -> GPTQ 0.1087
+[17:47:55] [gptq] blocks.4.mlp.0               held-out rel. output error RTN 0.0513 -> GPTQ 0.0406
+[17:47:57] [gptq] blocks.4.mlp.2               held-out rel. output error RTN 0.1220 -> GPTQ 0.1532
+[17:47:58] [gptq] blocks.5.attn_qkv            held-out rel. output error RTN 0.0588 -> GPTQ 0.0595
+[17:47:58] [gptq] blocks.5.attn_out            held-out rel. output error RTN 0.1165 -> GPTQ 0.1110
+[17:47:59] [gptq] blocks.5.mlp.0               held-out rel. output error RTN 0.0357 -> GPTQ 0.0255
+[17:48:00] [gptq] blocks.5.mlp.2               held-out rel. output error RTN 0.0507 -> GPTQ 0.1039
+[17:48:01] [gptq] blocks.6.attn_qkv            held-out rel. output error RTN 0.0574 -> GPTQ 0.0584
+[17:48:01] [gptq] blocks.6.attn_out            held-out rel. output error RTN 0.1137 -> GPTQ 0.1146
+[17:48:02] [gptq] blocks.6.mlp.0               held-out rel. output error RTN 0.0574 -> GPTQ 0.0462
+[17:48:04] [gptq] blocks.6.mlp.2               held-out rel. output error RTN 0.0848 -> GPTQ 0.7243
+[17:48:04] [gptq] blocks.7.attn_qkv            held-out rel. output error RTN 0.0613 -> GPTQ 0.0606
+[17:48:05] [gptq] blocks.7.attn_out            held-out rel. output error RTN 0.1299 -> GPTQ 0.1142
+[17:48:05] [gptq] blocks.7.mlp.0               held-out rel. output error RTN 0.0631 -> GPTQ 0.0480
+[17:48:07] [gptq] blocks.7.mlp.2               held-out rel. output error RTN 0.1314 -> GPTQ 0.1465
+[17:48:07] [gptq] blocks.8.attn_qkv            held-out rel. output error RTN 0.0643 -> GPTQ 0.0630
+[17:48:08] [gptq] blocks.8.attn_out            held-out rel. output error RTN 0.1069 -> GPTQ 0.1002
+[17:48:08] [gptq] blocks.8.mlp.0               held-out rel. output error RTN 0.0616 -> GPTQ 0.0471
+[17:48:10] [gptq] blocks.8.mlp.2               held-out rel. output error RTN 0.0768 -> GPTQ 0.0697
+[17:48:11] [gptq] blocks.9.attn_qkv            held-out rel. output error RTN 0.0676 -> GPTQ 0.0650
+[17:48:11] [gptq] blocks.9.attn_out            held-out rel. output error RTN 0.1095 -> GPTQ 0.1041
+[17:48:12] [gptq] blocks.9.mlp.0               held-out rel. output error RTN 0.0637 -> GPTQ 0.0528
+[17:48:13] [gptq] blocks.9.mlp.2               held-out rel. output error RTN 0.1192 -> GPTQ 0.1301
+[17:48:14] [gptq] blocks.10.attn_qkv           held-out rel. output error RTN 0.0707 -> GPTQ 0.0674
+[17:48:14] [gptq] blocks.10.attn_out           held-out rel. output error RTN 0.1025 -> GPTQ 0.0873
+[17:48:15] [gptq] blocks.10.mlp.0              held-out rel. output error RTN 0.0665 -> GPTQ 0.0479
+[17:48:17] [gptq] blocks.10.mlp.2              held-out rel. output error RTN 0.1157 -> GPTQ 0.0893
+[17:48:17] [gptq] blocks.11.attn_qkv           held-out rel. output error RTN 0.0697 -> GPTQ 0.0620
+[17:48:18] [gptq] blocks.11.attn_out           held-out rel. output error RTN 0.1201 -> GPTQ 0.0863
+[17:48:18] [gptq] blocks.11.mlp.0              held-out rel. output error RTN 0.0854 -> GPTQ 0.0605
+[17:48:20] [gptq] blocks.11.mlp.2              held-out rel. output error RTN 0.1787 -> GPTQ 0.1113
+[17:48:21] [gptq] output_layer.linear          held-out rel. output error RTN 0.0938 -> GPTQ 0.0505
+[17:48:21] GPTQ: mean held-out output-error reduction -6.3%
+F:\fmlm_quant\.venv\Lib\site-packages\triton\knobs.py:524: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[17:49:52] [MP-NVFP4body-FP8tvocab-GPTQ] steps=1 GenPPL=203.73 entropy=5.183 16.8 ms/sample peak=8.985GB
+[17:51:41] [MP-NVFP4body-FP8tvocab-GPTQ] steps=2 GenPPL=172.32 entropy=5.309 41.5 ms/sample peak=9.134GB

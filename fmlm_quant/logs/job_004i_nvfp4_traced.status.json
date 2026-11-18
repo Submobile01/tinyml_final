@@ -1,0 +1,13 @@
+{
+ "job": "job_004i_nvfp4_traced",
+ "start": "2026-11-17T17:12:18",
+ "state": "ok",
+ "cmd": [
+  "F:\\fmlm_quant\\.venv\\Scripts\\python.exe",
+  "-u",
+  "F:\\fmlm_quant\\jobs\\done\\job_004i_nvfp4_traced.py"
+ ],
+ "rc": 0,
+ "end": "2026-11-17T17:47:21",
+ "seconds": 2103.8
+}

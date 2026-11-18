@@ -1,0 +1,327 @@
+platform: Windows-10-10.0.19045-SP0
+system python: 3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]
+disk F: total=3726.0 GiB free=3604.7 GiB
+>> nvidia-smi
+Tue Nov 17 15:42:04 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.71                 Driver Version: 595.71         CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA RTX PRO 4500 Blac...  WDDM  |   00000000:73:00.0  On |                  Off |
+| 30%   33C    P0             27W /  200W |    4056MiB /  32623MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A            4688    C+G   ...2p2nqsd0c76g0\app\ChatGPT.exe      N/A      |
+|    0   N/A  N/A            6432    C+G   D:\Software\Weixin\Weixin.exe         N/A      |
+|    0   N/A  N/A            6968    C+G   ...Chrome\Application\chrome.exe      N/A      |
+|    0   N/A  N/A            9432    C+G   ...2p2nqsd0c76g0\app\ChatGPT.exe      N/A      |
+|    0   N/A  N/A           11192    C+G   ...ll Peripheral Manager\DPM.exe      N/A      |
+|    0   N/A  N/A           11536    C+G   ...App_cw5n1h2txyewy\LockApp.exe      N/A      |
+|    0   N/A  N/A           11812    C+G   ...5n1h2txyewy\TextInputHost.exe      N/A      |
+|    0   N/A  N/A           12528    C+G   C:\Windows\explorer.exe               N/A      |
+|    0   N/A  N/A           14068    C+G   ....0.4341.46\msedgewebview2.exe      N/A      |
+|    0   N/A  N/A           15944    C+G   ...ntrolPanel\SystemSettings.exe      N/A      |
+|    0   N/A  N/A           16328    C+G   ...h_cw5n1h2txyewy\SearchApp.exe      N/A      |
+|    0   N/A  N/A           17908    C+G   ...Chrome\Application\chrome.exe      N/A      |
+|    0   N/A  N/A           17960    C+G   ...8bbwe\PhoneExperienceHost.exe      N/A      |
+|    0   N/A  N/A           18900    C+G   ..._pzs8sxrjxfjjc\app\claude.exe      N/A      |
+|    0   N/A  N/A           19168    C+G   ...__8yrtsj140pw4g\app\Slack.exe      N/A      |
+|    0   N/A  N/A           20244    C+G   ...__8yrtsj140pw4g\app\Slack.exe      N/A      |
+|    0   N/A  N/A           20780    C+G   ...6)\Dropbox\Client\Dropbox.exe      N/A      |
+|    0   N/A  N/A           21796    C+G   ...\codex-computer-use-swift.exe      N/A      |
+|    0   N/A  N/A           21828    C+G   ...2p2nqsd0c76g0\app\ChatGPT.exe      N/A      |
+|    0   N/A  N/A           27280    C+G   ...xyewy\ShellExperienceHost.exe      N/A      |
+|    0   N/A  N/A           27616    C+G   ...4__8wekyb3d8bbwe\Video.UI.exe      N/A      |
+|    0   N/A  N/A           29208    C+G   ...ns\RadiumWMPF\WeChatAppEx.exe      N/A      |
+|    0   N/A  N/A           29824    C+G   ...are\滴答清单\TickTick.exe      N/A      |
+|    0   N/A  N/A           30208    C+G   ..._pzs8sxrjxfjjc\app\claude.exe      N/A      |
+|    0   N/A  N/A           36380    C+G   ...t\Edge\Application\msedge.exe      N/A      |
++-----------------------------------------------------------------------------------------+
+>> C:\Users\<user>\AppData\Local\Programs\Python\Python313\python.exe -m venv F:\fmlm_quant\.venv
+>> F:\fmlm_quant\.venv\Scripts\python.exe -m pip install --progress-bar off --upgrade pip setuptools wheel
+Requirement already satisfied: pip in .\.venv\Lib\site-packages (26.1.2)
+Collecting pip
+  Downloading pip-26.3-py3-none-any.whl.metadata (4.6 kB)
+Collecting setuptools
+  Downloading setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)
+Collecting wheel
+  Downloading wheel-0.48.0-py3-none-any.whl.metadata (2.3 kB)
+Collecting packaging>=24.0 (from wheel)
+  Downloading packaging-26.3-py3-none-any.whl.metadata (3.5 kB)
+Downloading pip-26.3-py3-none-any.whl (2.0 MB)
+Downloading setuptools-84.2.1-py3-none-any.whl (876 kB)
+Downloading wheel-0.48.0-py3-none-any.whl (33 kB)
+Downloading packaging-26.3-py3-none-any.whl (129 kB)
+Installing collected packages: setuptools, pip, packaging, wheel
+  Attempting uninstall: pip
+    Found existing installation: pip 26.1.2
+    Uninstalling pip-26.1.2:
+      Successfully uninstalled pip-26.1.2
+Successfully installed packaging-26.3 pip-26.3 setuptools-84.2.1 wheel-0.48.0
+=== trying torch from https://download.pytorch.org/whl/cu130
+>> F:\fmlm_quant\.venv\Scripts\python.exe -m pip install --progress-bar off torch --index-url https://download.pytorch.org/whl/cu130
+Looking in indexes: https://download.pytorch.org/whl/cu130
+Collecting torch
+  Downloading torch-2.14.1%2Bcu130-cp313-cp313-win_amd64.whl.metadata (37 kB)
+Collecting filelock (from torch)
+  Downloading filelock-4.2.4-py3-none-any.whl.metadata (2.0 kB)
+Collecting typing-extensions>=4.10.0 (from torch)
+  Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Requirement already satisfied: setuptools>=77.0.3 in .\.venv\Lib\site-packages (from torch) (84.2.1)
+Collecting sympy>=1.13.3 (from torch)
+  Using cached sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+Collecting networkx>=2.5.1 (from torch)
+  Downloading networkx-3.7-py3-none-any.whl.metadata (6.7 kB)
+Collecting jinja2 (from torch)
+  Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting fsspec>=0.8.5 (from torch)
+  Downloading fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy>=1.13.3->torch)
+  Using cached mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Collecting MarkupSafe>=2.0 (from jinja2->torch)
+  Downloading markupsafe-3.0.3-cp313-cp313-win_amd64.whl.metadata (2.8 kB)
+Downloading torch-2.14.1%2Bcu130-cp313-cp313-win_amd64.whl (1990.6 MB)
+Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+Downloading networkx-3.7-py3-none-any.whl (2.1 MB)
+Using cached sympy-1.14.0-py3-none-any.whl (6.3 MB)
+Using cached mpmath-1.3.0-py3-none-any.whl (536 kB)
+Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading filelock-4.2.4-py3-none-any.whl (162 kB)
+Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading markupsafe-3.0.3-cp313-cp313-win_amd64.whl (15 kB)
+Installing collected packages: mpmath, typing-extensions, sympy, networkx, MarkupSafe, fsspec, filelock, jinja2, torch
+Successfully installed MarkupSafe-3.0.3 filelock-4.2.4 fsspec-2026.9.0 jinja2-3.1.6 mpmath-1.3.0 networkx-3.7 sympy-1.14.0 torch-2.14.1+cu130 typing-extensions-4.16.0
+>> F:\fmlm_quant\.venv\Scripts\python.exe -c 
+import torch, json
+assert torch.cuda.is_available(), "CUDA not available"
+p = torch.cuda.get_device_properties(0)
+info = dict(torch=torch.__version__, cuda=torch.version.cuda, device=p.name,
+            capability=list(torch.cuda.get_device_capability(0)),
+            mem_gb=round(p.total_memory / 2**30, 2), archs=torch.cuda.get_arch_list())
+a = torch.randn(1024, 1024, device="cuda", dtype=torch.bfloat16)
+b = torch.randn(1024, 1024, device="cuda", dtype=torch.bfloat16)
+c = a @ b
+torch.cuda.synchronize()
+info["bf16_matmul"] = bool(torch.isfinite(c).all().item())
+assert "sm_120" in info["archs"] or "compute_120" in info["archs"] or info["capability"] != [12, 0], "torch build lacks sm_120"
+print("TORCH_CHECK", json.dumps(info))
+
+F:\fmlm_quant\.venv\Lib\site-packages\torch\_subclasses\functional_tensor.py:368: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+TORCH_CHECK {"torch": "2.14.1+cu130", "cuda": "13.0", "device": "NVIDIA RTX PRO 4500 Blackwell", "capability": [12, 0], "mem_gb": 31.86, "archs": ["sm_75", "sm_80", "sm_86", "sm_90", "sm_100", "sm_120"], "bf16_matmul": true}
+>> F:\fmlm_quant\.venv\Scripts\python.exe -m pip install --progress-bar off numpy scipy safetensors huggingface_hub[hf_xet] transformers==4.57.3 einops tqdm psutil matplotlib
+Collecting numpy
+  Downloading numpy-2.5.5-cp313-cp313-win_amd64.whl.metadata (6.6 kB)
+Collecting scipy
+  Downloading scipy-1.18.1-cp313-cp313-win_amd64.whl.metadata (61 kB)
+Collecting safetensors
+  Downloading safetensors-0.8.0-cp310-abi3-win_amd64.whl.metadata (4.2 kB)
+Collecting transformers==4.57.3
+  Downloading transformers-4.57.3-py3-none-any.whl.metadata (43 kB)
+Collecting einops
+  Downloading einops-0.8.2-py3-none-any.whl.metadata (13 kB)
+Collecting tqdm
+  Downloading tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)
+Collecting psutil
+  Downloading psutil-7.2.2-cp37-abi3-win_amd64.whl.metadata (22 kB)
+Collecting matplotlib
+  Downloading matplotlib-3.11.2-cp313-cp313-win_amd64.whl.metadata (80 kB)
+Collecting huggingface_hub[hf_xet]
+  Downloading huggingface_hub-2.4.0-py3-none-any.whl.metadata (16 kB)
+Requirement already satisfied: filelock in .\.venv\Lib\site-packages (from transformers==4.57.3) (4.2.4)
+Collecting huggingface-hub<1.0,>=0.34.0 (from transformers==4.57.3)
+  Downloading huggingface_hub-0.36.2-py3-none-any.whl.metadata (15 kB)
+Requirement already satisfied: packaging>=20.0 in .\.venv\Lib\site-packages (from transformers==4.57.3) (26.3)
+Collecting pyyaml>=5.1 (from transformers==4.57.3)
+  Using cached pyyaml-6.0.3-cp313-cp313-win_amd64.whl.metadata (2.4 kB)
+Collecting regex!=2019.12.17 (from transformers==4.57.3)
+  Downloading regex-2026.11.15-cp313-cp313-win_amd64.whl.metadata (41 kB)
+Collecting requests (from transformers==4.57.3)
+  Using cached requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting tokenizers<=0.23.0,>=0.22.0 (from transformers==4.57.3)
+  Downloading tokenizers-0.22.2-cp39-abi3-win_amd64.whl.metadata (7.4 kB)
+Requirement already satisfied: fsspec>=2023.5.0 in .\.venv\Lib\site-packages (from huggingface-hub<1.0,>=0.34.0->transformers==4.57.3) (2026.9.0)
+Requirement already satisfied: typing-extensions>=3.7.4.3 in .\.venv\Lib\site-packages (from huggingface-hub<1.0,>=0.34.0->transformers==4.57.3) (4.16.0)
+Collecting huggingface_hub[hf_xet]
+  Downloading huggingface_hub-2.3.0-py3-none-any.whl.metadata (16 kB)
+INFO: pip is looking at multiple versions of huggingface-hub[hf-xet] to determine which version is compatible with other requirements. This could take a while.
+  Downloading huggingface_hub-2.2.0-py3-none-any.whl.metadata (16 kB)
+  Downloading huggingface_hub-2.1.1-py3-none-any.whl.metadata (16 kB)
+  Downloading huggingface_hub-2.0.0-py3-none-any.whl.metadata (16 kB)
+  Downloading huggingface_hub-1.33.0-py3-none-any.whl.metadata (16 kB)
+  Downloading huggingface_hub-1.32.0-py3-none-any.whl.metadata (16 kB)
+  Downloading huggingface_hub-1.31.0-py3-none-any.whl.metadata (16 kB)
+INFO: pip is still looking at multiple versions of huggingface-hub[hf-xet] to determine which version is compatible with other requirements. This could take a while.
+  Downloading huggingface_hub-1.30.0-py3-none-any.whl.metadata (16 kB)
+  Downloading huggingface_hub-1.29.0-py3-none-any.whl.metadata (16 kB)
+  Downloading huggingface_hub-1.28.0-py3-none-any.whl.metadata (16 kB)
+  Downloading huggingface_hub-1.27.0-py3-none-any.whl.metadata (16 kB)
+  Downloading huggingface_hub-1.26.1-py3-none-any.whl.metadata (16 kB)
+INFO: This is taking longer than usual. You might need to provide the dependency resolver with stricter constraints to reduce runtime. See https://pip.pypa.io/warnings/backtracking for guidance. If you want to abort this run, press Ctrl + C.
+  Downloading huggingface_hub-1.26.0-py3-none-any.whl.metadata (16 kB)
+  Downloading huggingface_hub-1.25.1-py3-none-any.whl.metadata (16 kB)
+  Downloading huggingface_hub-1.25.0-py3-none-any.whl.metadata (16 kB)
+  Downloading huggingface_hub-1.24.0-py3-none-any.whl.metadata (16 kB)
+  Downloading huggingface_hub-1.23.0-py3-none-any.whl.metadata (14 kB)
+  Downloading huggingface_hub-1.22.0-py3-none-any.whl.metadata (14 kB)
+  Downloading huggingface_hub-1.21.0-py3-none-any.whl.metadata (14 kB)
+  Downloading huggingface_hub-1.20.1-py3-none-any.whl.metadata (14 kB)
+  Downloading huggingface_hub-1.20.0-py3-none-any.whl.metadata (14 kB)
+  Downloading huggingface_hub-1.19.0-py3-none-any.whl.metadata (14 kB)
+  Downloading huggingface_hub-1.18.0-py3-none-any.whl.metadata (14 kB)
+  Downloading huggingface_hub-1.17.0-py3-none-any.whl.metadata (14 kB)
+  Downloading huggingface_hub-1.16.4-py3-none-any.whl.metadata (14 kB)
+  Downloading huggingface_hub-1.16.1-py3-none-any.whl.metadata (14 kB)
+  Downloading huggingface_hub-1.16.0-py3-none-any.whl.metadata (14 kB)
+  Downloading huggingface_hub-1.15.0-py3-none-any.whl.metadata (14 kB)
+  Downloading huggingface_hub-1.14.0-py3-none-any.whl.metadata (14 kB)
+  Downloading huggingface_hub-1.13.0-py3-none-any.whl.metadata (14 kB)
+  Downloading huggingface_hub-1.12.2-py3-none-any.whl.metadata (14 kB)
+  Downloading huggingface_hub-1.12.1-py3-none-any.whl.metadata (14 kB)
+  Downloading huggingface_hub-1.12.0-py3-none-any.whl.metadata (14 kB)
+  Downloading huggingface_hub-1.11.0-py3-none-any.whl.metadata (14 kB)
+  Downloading huggingface_hub-1.10.2-py3-none-any.whl.metadata (14 kB)
+  Downloading huggingface_hub-1.10.1-py3-none-any.whl.metadata (14 kB)
+  Downloading huggingface_hub-1.10.0-py3-none-any.whl.metadata (14 kB)
+  Downloading huggingface_hub-1.9.2-py3-none-any.whl.metadata (14 kB)
+  Downloading huggingface_hub-1.9.1-py3-none-any.whl.metadata (14 kB)
+  Downloading huggingface_hub-1.9.0-py3-none-any.whl.metadata (14 kB)
+  Downloading huggingface_hub-1.8.0-py3-none-any.whl.metadata (13 kB)
+  Downloading huggingface_hub-1.7.2-py3-none-any.whl.metadata (13 kB)
+  Downloading huggingface_hub-1.7.1-py3-none-any.whl.metadata (13 kB)
+  Downloading huggingface_hub-1.7.0-py3-none-any.whl.metadata (13 kB)
+  Downloading huggingface_hub-1.6.0-py3-none-any.whl.metadata (13 kB)
+  Downloading huggingface_hub-1.5.0-py3-none-any.whl.metadata (13 kB)
+  Downloading huggingface_hub-1.4.1-py3-none-any.whl.metadata (13 kB)
+  Downloading huggingface_hub-1.4.0-py3-none-any.whl.metadata (13 kB)
+  Downloading huggingface_hub-1.3.7-py3-none-any.whl.metadata (13 kB)
+  Downloading huggingface_hub-1.3.5-py3-none-any.whl.metadata (13 kB)
+  Downloading huggingface_hub-1.3.4-py3-none-any.whl.metadata (13 kB)
+  Downloading huggingface_hub-1.3.3-py3-none-any.whl.metadata (13 kB)
+  Downloading huggingface_hub-1.3.2-py3-none-any.whl.metadata (13 kB)
+  Downloading huggingface_hub-1.3.1-py3-none-any.whl.metadata (13 kB)
+  Downloading huggingface_hub-1.3.0-py3-none-any.whl.metadata (13 kB)
+  Downloading huggingface_hub-1.2.4-py3-none-any.whl.metadata (13 kB)
+  Downloading huggingface_hub-1.2.3-py3-none-any.whl.metadata (13 kB)
+  Downloading huggingface_hub-1.2.2-py3-none-any.whl.metadata (13 kB)
+  Downloading huggingface_hub-1.2.1-py3-none-any.whl.metadata (13 kB)
+  Downloading huggingface_hub-1.2.0-py3-none-any.whl.metadata (13 kB)
+  Downloading huggingface_hub-1.1.7-py3-none-any.whl.metadata (13 kB)
+  Downloading huggingface_hub-1.1.6-py3-none-any.whl.metadata (13 kB)
+  Downloading huggingface_hub-1.1.5-py3-none-any.whl.metadata (13 kB)
+  Downloading huggingface_hub-1.1.4-py3-none-any.whl.metadata (13 kB)
+  Downloading huggingface_hub-1.1.3-py3-none-any.whl.metadata (13 kB)
+  Downloading huggingface_hub-1.1.2-py3-none-any.whl.metadata (13 kB)
+  Downloading huggingface_hub-1.1.1-py3-none-any.whl.metadata (13 kB)
+  Downloading huggingface_hub-1.1.0-py3-none-any.whl.metadata (13 kB)
+  Downloading huggingface_hub-1.0.1-py3-none-any.whl.metadata (13 kB)
+  Downloading huggingface_hub-1.0.0-py3-none-any.whl.metadata (13 kB)
+Collecting hf-xet<2.0.0,>=1.1.2 (from huggingface_hub[hf_xet])
+  Downloading hf_xet-1.8.0-cp38-abi3-win_amd64.whl.metadata (4.9 kB)
+Collecting colorama (from tqdm)
+  Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting contourpy>=1.0.1 (from matplotlib)
+  Downloading contourpy-1.4.0-cp313-cp313-win_amd64.whl.metadata (3.8 kB)
+Collecting cycler>=0.10 (from matplotlib)
+  Using cached cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools>=4.28.2 (from matplotlib)
+  Downloading fonttools-4.68.0-cp313-cp313-win_amd64.whl.metadata (142 kB)
+Collecting kiwisolver>=1.3.1 (from matplotlib)
+  Downloading kiwisolver-1.5.1-cp313-cp313-win_amd64.whl.metadata (5.2 kB)
+Collecting pillow>=9 (from matplotlib)
+  Downloading pillow-13.0.0-cp313-cp313-win_amd64.whl.metadata (9.3 kB)
+Collecting pyparsing>=3 (from matplotlib)
+  Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+Collecting python-dateutil>=2.7 (from matplotlib)
+  Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting tzdata (from python-dateutil>=2.7->matplotlib)
+  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting charset_normalizer<4,>=2 (from requests->transformers==4.57.3)
+  Downloading charset_normalizer-3.5.2-cp313-cp313-win_amd64.whl.metadata (47 kB)
+Collecting idna<4,>=2.5 (from requests->transformers==4.57.3)
+  Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+Collecting urllib3<3,>=1.26 (from requests->transformers==4.57.3)
+  Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+Collecting certifi>=2023.5.7 (from requests->transformers==4.57.3)
+  Downloading certifi-2026.10.23-py3-none-any.whl.metadata (2.5 kB)
+Downloading transformers-4.57.3-py3-none-any.whl (12.0 MB)
+Downloading huggingface_hub-0.36.2-py3-none-any.whl (566 kB)
+Downloading tokenizers-0.22.2-cp39-abi3-win_amd64.whl (2.7 MB)
+Downloading numpy-2.5.5-cp313-cp313-win_amd64.whl (12.6 MB)
+Downloading scipy-1.18.1-cp313-cp313-win_amd64.whl (36.6 MB)
+Downloading safetensors-0.8.0-cp310-abi3-win_amd64.whl (355 kB)
+Downloading hf_xet-1.8.0-cp38-abi3-win_amd64.whl (3.9 MB)
+Downloading einops-0.8.2-py3-none-any.whl (65 kB)
+Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+Downloading psutil-7.2.2-cp37-abi3-win_amd64.whl (137 kB)
+Downloading matplotlib-3.11.2-cp313-cp313-win_amd64.whl (9.3 MB)
+Downloading contourpy-1.4.0-cp313-cp313-win_amd64.whl (234 kB)
+Using cached cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Downloading fonttools-4.68.0-cp313-cp313-win_amd64.whl (2.5 MB)
+Downloading kiwisolver-1.5.1-cp313-cp313-win_amd64.whl (70 kB)
+Downloading pillow-13.0.0-cp313-cp313-win_amd64.whl (7.3 MB)
+Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Using cached pyyaml-6.0.3-cp313-cp313-win_amd64.whl (154 kB)
+Downloading regex-2026.11.15-cp313-cp313-win_amd64.whl (281 kB)
+Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Using cached requests-2.34.2-py3-none-any.whl (73 kB)
+Downloading charset_normalizer-3.5.2-cp313-cp313-win_amd64.whl (206 kB)
+Downloading idna-3.20-py3-none-any.whl (69 kB)
+Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+Downloading certifi-2026.10.23-py3-none-any.whl (135 kB)
+Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: urllib3, tzdata, safetensors, regex, pyyaml, pyparsing, psutil, pillow, numpy, kiwisolver, idna, hf-xet, fonttools, einops, cycler, colorama, charset_normalizer, certifi, tqdm, scipy, requests, python-dateutil, contourpy, matplotlib, huggingface-hub, tokenizers, transformers
+Successfully installed certifi-2026.10.23 charset_normalizer-3.5.2 colorama-0.4.6 contourpy-1.4.0 cycler-0.12.1 einops-0.8.2 fonttools-4.68.0 hf-xet-1.8.0 huggingface-hub-0.36.2 idna-3.20 kiwisolver-1.5.1 matplotlib-3.11.2 numpy-2.5.5 pillow-13.0.0 psutil-7.2.2 pyparsing-3.3.3 python-dateutil-4.0.0 pyyaml-6.0.3 regex-2026.11.15 requests-2.34.2 safetensors-0.8.0 scipy-1.18.1 tokenizers-0.22.2 tqdm-4.70.1 transformers-4.57.3 tzdata-2026.6 urllib3-2.8.0
+>> F:\fmlm_quant\.venv\Scripts\python.exe -c import torch, transformers, scipy, safetensors, huggingface_hub, einops; print('DEPS_OK', torch.__version__, transformers.__version__, huggingface_hub.__version__)
+DEPS_OK 2.14.1+cu130 4.57.3 0.36.2
+>> F:\fmlm_quant\.venv\Scripts\python.exe -m pip freeze
+certifi==2026.10.23
+charset-normalizer==3.5.2
+colorama==0.4.6
+contourpy==1.4.0
+cycler==0.12.1
+einops==0.8.2
+filelock==4.2.4
+fonttools==4.68.0
+fsspec==2026.9.0
+hf-xet==1.8.0
+huggingface_hub==0.36.2
+idna==3.20
+Jinja2==3.1.6
+kiwisolver==1.5.1
+MarkupSafe==3.0.3
+matplotlib==3.11.2
+mpmath==1.3.0
+networkx==3.7
+numpy==2.5.5
+packaging==26.3
+pillow==13.0.0
+psutil==7.2.2
+pyparsing==3.3.3
+python-dateutil==4.0.0
+PyYAML==6.0.3
+regex==2026.11.15
+requests==2.34.2
+safetensors==0.8.0
+scipy==1.18.1
+setuptools==84.2.1
+sympy==1.14.0
+tokenizers==0.22.2
+torch==2.14.1+cu130
+tqdm==4.70.1
+transformers==4.57.3
+typing_extensions==4.16.0
+tzdata==2026.6
+urllib3==2.8.0
+wheel==0.48.0
+SETUP_DONE

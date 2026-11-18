@@ -1,0 +1,96 @@
+{
+ "check": {
+  "nvfp4_kernel_vs_reference": 0.0024029018823057413,
+  "nvfp4_vs_fp32": 0.13438190519809723,
+  "fp8t_vs_fp32": 0.03742842376232147,
+  "fp8row_vs_fp32": 0.03747062012553215
+ },
+ "timings_ms": {
+  "qkv": {
+   "bf16_full": 0.3796,
+   "fp8_tensor_full": 0.3988,
+   "fp8_row_full": 1.0111,
+   "nvfp4_full": 2.0827,
+   "int8_full": 2.6404,
+   "fp8_gemm_only": 0.2473,
+   "nvfp4_gemm_only": 0.1305,
+   "nvfp4_actquant_only": 1.8373,
+   "int8_gemm_only": 0.599,
+   "bf16_tflops": 152.7,
+   "fp8_gemm_tflops": 234.5,
+   "nvfp4_gemm_tflops": 444.3
+  },
+  "attn_out": {
+   "bf16_full": 0.1656,
+   "fp8_tensor_full": 0.2765,
+   "fp8_row_full": 0.5741,
+   "nvfp4_full": 1.8577,
+   "int8_full": 1.1661,
+   "fp8_gemm_only": 0.0807,
+   "nvfp4_gemm_only": 0.0522,
+   "nvfp4_actquant_only": 1.7964,
+   "int8_gemm_only": 0.2055,
+   "bf16_tflops": 116.7,
+   "fp8_gemm_tflops": 239.5,
+   "nvfp4_gemm_tflops": 370.3
+  },
+  "mlp_up": {
+   "bf16_full": 0.4992,
+   "fp8_tensor_full": 0.4877,
+   "fp8_row_full": 1.2521,
+   "nvfp4_full": 2.2031,
+   "int8_full": 3.3469,
+   "fp8_gemm_only": 0.3323,
+   "nvfp4_gemm_only": 0.1726,
+   "nvfp4_actquant_only": 1.7965,
+   "int8_gemm_only": 0.8053,
+   "bf16_tflops": 154.9,
+   "fp8_gemm_tflops": 232.6,
+   "nvfp4_gemm_tflops": 447.9
+  },
+  "mlp_down": {
+   "bf16_full": 0.5586,
+   "fp8_tensor_full": 1.3693,
+   "fp8_row_full": 2.5406,
+   "nvfp4_full": 10.1391,
+   "int8_full": 3.9453,
+   "fp8_gemm_only": 0.2818,
+   "nvfp4_gemm_only": 0.1301,
+   "nvfp4_actquant_only": 9.9772,
+   "int8_gemm_only": 0.7673,
+   "bf16_tflops": 138.4,
+   "fp8_gemm_tflops": 274.3,
+   "nvfp4_gemm_tflops": 594.2
+  },
+  "head(1 chunk)": {
+   "bf16_full": 1.1544,
+   "fp8_tensor_full": 0.6316,
+   "fp8_row_full": 1.764,
+   "nvfp4_full": 1.3306,
+   "int8_full": 5.9042,
+   "fp8_gemm_only": 0.6034,
+   "nvfp4_gemm_only": 0.3699,
+   "nvfp4_actquant_only": 1.2462,
+   "int8_gemm_only": 1.6518,
+   "bf16_tflops": 137.0,
+   "fp8_gemm_tflops": 262.0,
+   "nvfp4_gemm_tflops": 427.4
+  },
+  "embed D@E (1 chunk)": {
+   "bf16_full": 1.2608,
+   "fp8_tensor_full": 4.0414,
+   "fp8_row_full": 6.2152,
+   "nvfp4_full": 21.8352,
+   "int8_full": 8.7749,
+   "fp8_gemm_only": 0.8526,
+   "nvfp4_gemm_only": 0.3755,
+   "nvfp4_actquant_only": 20.664,
+   "int8_gemm_only": 2.267,
+   "bf16_tflops": 125.4,
+   "fp8_gemm_tflops": 185.4,
+   "nvfp4_gemm_tflops": 421.0
+  }
+ },
+ "triton": true,
+ "torch": "2.14.1+cu130"
+}

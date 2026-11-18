@@ -1,0 +1,182 @@
+[
+ {
+  "name": "block0",
+  "desc": "",
+  "size_mb": 313.6,
+  "compression_vs_bf16": 1.03,
+  "kl_1step": 0.96909,
+  "agree_1step": 0.6974,
+  "kl_mid": 0.33413,
+  "agree_mid": 0.8033
+ },
+ {
+  "name": "block1",
+  "desc": "",
+  "size_mb": 313.6,
+  "compression_vs_bf16": 1.03,
+  "kl_1step": 0.25903,
+  "agree_1step": 0.8331,
+  "kl_mid": 0.04664,
+  "agree_mid": 0.9211
+ },
+ {
+  "name": "block2",
+  "desc": "",
+  "size_mb": 313.6,
+  "compression_vs_bf16": 1.03,
+  "kl_1step": 0.44978,
+  "agree_1step": 0.7739,
+  "kl_mid": 0.12868,
+  "agree_mid": 0.876
+ },
+ {
+  "name": "block3",
+  "desc": "",
+  "size_mb": 313.6,
+  "compression_vs_bf16": 1.03,
+  "kl_1step": 0.37717,
+  "agree_1step": 0.7886,
+  "kl_mid": 0.14733,
+  "agree_mid": 0.8584
+ },
+ {
+  "name": "block4",
+  "desc": "",
+  "size_mb": 313.6,
+  "compression_vs_bf16": 1.03,
+  "kl_1step": 0.76774,
+  "agree_1step": 0.6954,
+  "kl_mid": 0.28645,
+  "agree_mid": 0.8065
+ },
+ {
+  "name": "block5",
+  "desc": "",
+  "size_mb": 313.6,
+  "compression_vs_bf16": 1.03,
+  "kl_1step": 0.10956,
+  "agree_1step": 0.8783,
+  "kl_mid": 0.06036,
+  "agree_mid": 0.9062
+ },
+ {
+  "name": "block6",
+  "desc": "",
+  "size_mb": 313.6,
+  "compression_vs_bf16": 1.03,
+  "kl_1step": 0.03994,
+  "agree_1step": 0.9207,
+  "kl_mid": 0.05785,
+  "agree_mid": 0.9091
+ },
+ {
+  "name": "block7",
+  "desc": "",
+  "size_mb": 313.6,
+  "compression_vs_bf16": 1.03,
+  "kl_1step": 0.03979,
+  "agree_1step": 0.9247,
+  "kl_mid": 0.05161,
+  "agree_mid": 0.9126
+ },
+ {
+  "name": "block8",
+  "desc": "",
+  "size_mb": 313.6,
+  "compression_vs_bf16": 1.03,
+  "kl_1step": 0.03109,
+  "agree_1step": 0.9298,
+  "kl_mid": 0.04132,
+  "agree_mid": 0.9227
+ },
+ {
+  "name": "block9",
+  "desc": "",
+  "size_mb": 313.6,
+  "compression_vs_bf16": 1.03,
+  "kl_1step": 0.0301,
+  "agree_1step": 0.9364,
+  "kl_mid": 0.03735,
+  "agree_mid": 0.9267
+ },
+ {
+  "name": "block10",
+  "desc": "",
+  "size_mb": 313.6,
+  "compression_vs_bf16": 1.03,
+  "kl_1step": 0.03339,
+  "agree_1step": 0.9342,
+  "kl_mid": 0.04284,
+  "agree_mid": 0.9227
+ },
+ {
+  "name": "block11",
+  "desc": "",
+  "size_mb": 313.6,
+  "compression_vs_bf16": 1.03,
+  "kl_1step": 0.02888,
+  "agree_1step": 0.9391,
+  "kl_mid": 0.035,
+  "agree_mid": 0.9281
+ },
+ {
+  "name": "all_qkv",
+  "desc": "",
+  "size_mb": 293.6,
+  "compression_vs_bf16": 1.1,
+  "kl_1step": 0.26111,
+  "agree_1step": 0.8306,
+  "kl_mid": 0.13369,
+  "agree_mid": 0.865
+ },
+ {
+  "name": "all_attn_out",
+  "desc": "",
+  "size_mb": 313.6,
+  "compression_vs_bf16": 1.03,
+  "kl_1step": 0.0378,
+  "agree_1step": 0.9227,
+  "kl_mid": 0.0202,
+  "agree_mid": 0.939
+ },
+ {
+  "name": "all_mlp_up",
+  "desc": "",
+  "size_mb": 283.6,
+  "compression_vs_bf16": 1.14,
+  "kl_1step": 1.74236,
+  "agree_1step": 0.5565,
+  "kl_mid": 0.85176,
+  "agree_mid": 0.6919
+ },
+ {
+  "name": "all_mlp_down",
+  "desc": "",
+  "size_mb": 283.6,
+  "compression_vs_bf16": 1.14,
+  "kl_1step": 1.39466,
+  "agree_1step": 0.6465,
+  "kl_mid": 0.31609,
+  "agree_mid": 0.8023
+ },
+ {
+  "name": "head",
+  "desc": "",
+  "size_mb": 269.0,
+  "compression_vs_bf16": 1.2,
+  "kl_1step": 0.74278,
+  "agree_1step": 0.7083,
+  "kl_mid": 0.41316,
+  "agree_mid": 0.7732
+ },
+ {
+  "name": "embed",
+  "desc": "",
+  "size_mb": 269.0,
+  "compression_vs_bf16": 1.2,
+  "kl_1step": 0.34832,
+  "agree_1step": 0.8043,
+  "kl_mid": 0.0,
+  "agree_mid": 1.0
+ }
+]

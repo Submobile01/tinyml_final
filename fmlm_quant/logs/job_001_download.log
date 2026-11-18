@@ -1,0 +1,8 @@
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:02,  1.48it/s]Fetching 4 files: 100%|██████████| 4/4 [00:07<00:00,  1.93s/it]Fetching 4 files: 100%|██████████| 4/4 [00:07<00:00,  1.93s/it]
+david3684/FMLM-B-OWT: F:\fmlm_quant\.cache\huggingface\hub\models--david3684--FMLM-B-OWT\snapshots\483ea1b38bba56632cd40dc5a3c70a2340bb4946 (647.3 MiB) in 8s
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files:  20%|██        | 1/5 [00:00<00:02,  1.35it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00,  6.46it/s]
+openai-community/gpt2: F:\fmlm_quant\.cache\huggingface\hub\models--openai-community--gpt2\snapshots\607a30d783dfa663caf39e06633721c8d4cfcd7e (2.7 MiB) in 1s
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files:  14%|█▍        | 1/7 [00:00<00:05,  1.07it/s]Fetching 7 files: 100%|██████████| 7/7 [00:26<00:00,  3.84s/it]Fetching 7 files: 100%|██████████| 7/7 [00:26<00:00,  3.84s/it]
+openai-community/gpt2-large: F:\fmlm_quant\.cache\huggingface\hub\models--openai-community--gpt2-large\snapshots\32b71b12589c2f8d625668d2335a01cac3249519 (3099.5 MiB) in 27s
+top-level config keys: ['config', 'vocab_size']
+DOWNLOAD_DONE

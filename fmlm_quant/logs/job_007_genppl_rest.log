@@ -1,0 +1,20 @@
+F:\fmlm_quant\.venv\Lib\site-packages\triton\knobs.py:524: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[19:48:29] [W4A8-INT4/FP8] steps=1 GenPPL=324.48 entropy=5.231 10.1 ms/sample peak=6.573GB
+[19:49:46] [W4A8-NVFP4/FP8] steps=1 GenPPL=203.35 entropy=5.200 10.2 ms/sample peak=5.915GB
+[19:51:03] [W4A4-INT4] steps=1 GenPPL=2340.79 entropy=5.365 10.0 ms/sample peak=5.923GB
+[19:53:17] [W4A4-INT4] steps=4 GenPPL=708.95 entropy=4.937 65.9 ms/sample peak=6.494GB
+[19:54:35] [W4A4-INT4-SQ] steps=1 GenPPL=239.69 entropy=5.175 10.8 ms/sample peak=5.924GB
+[19:56:02] [W4A4-INT4-Had] steps=1 GenPPL=257.44 entropy=5.003 13.1 ms/sample peak=6.612GB
+[19:57:22] [W4A4-INT4-keep128] steps=1 GenPPL=267.55 entropy=5.223 12.3 ms/sample peak=6.625GB
+[19:58:58] [W4A4-NVFP4-Had] steps=1 GenPPL=248.14 entropy=5.144 20.3 ms/sample peak=8.53GB
+[20:02:09] [W4A4-NVFP4-Had] steps=4 GenPPL=303.57 entropy=5.324 122.3 ms/sample peak=9.101GB
+[20:03:32] [W4A4-MXFP4] steps=1 GenPPL=247.44 entropy=5.112 15.3 ms/sample peak=7.813GB
+[20:06:18] [W4A4-MXFP4] steps=4 GenPPL=366.21 entropy=4.394 97.7 ms/sample peak=8.384GB
+[20:07:50] [W4A4-MXFP4-Had] steps=1 GenPPL=245.39 entropy=4.924 18.1 ms/sample peak=8.507GB
+[20:09:25] [MP-NVFP4body-FP8vocab] steps=1 GenPPL=232.00 entropy=5.144 19.8 ms/sample peak=8.528GB
+[20:10:51] [MP-INT4body-FP8vocab] steps=1 GenPPL=248.65 entropy=4.995 13.1 ms/sample peak=6.61GB
+[20:12:25] [MP-NVFP4body-FP8head-NVembed] steps=1 GenPPL=236.84 entropy=5.155 19.8 ms/sample peak=8.528GB
+[20:15:54] [W8A8-FP8t] steps=8 GenPPL=87.61 entropy=5.357 137.4 ms/sample peak=6.486GB
+[20:20:05] [MP-alloc-top8FP8] steps=8 GenPPL=106.89 entropy=5.390 179.5 ms/sample peak=8.407GB
+[20:20:05] GENPPL_REST_DONE

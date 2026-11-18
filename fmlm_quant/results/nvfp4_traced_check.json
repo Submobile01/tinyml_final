@@ -1,0 +1,12 @@
+{
+ "768x2304": {
+  "eager_vs_graphbreak": 0.002195721259340644,
+  "compiled_vs_graphbreak": 0.002195721259340644,
+  "compiled_vs_exact_reference": 0.002370427828282118
+ },
+ "3072x768": {
+  "eager_vs_graphbreak": 0.002957998774945736,
+  "compiled_vs_graphbreak": 0.002957998774945736,
+  "compiled_vs_exact_reference": 0.002384181134402752
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "triton": "3.9.0",
+ "compile_simple": true,
+ "flex_rel_err_vs_custom": 0.0030636810697615147,
+ "attn_ms_custom": 8.072540001012385,
+ "attn_ms_flex": 0.28332999936537817,
+ "compiled_trunk_rel_diff": 0.06782659143209457,
+ "trunk_ms_eager_b16": 254.59792999899943,
+ "trunk_ms_compiled_b16": 82.62695000157692
+}

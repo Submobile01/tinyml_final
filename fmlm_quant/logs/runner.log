@@ -1,0 +1,54 @@
+[2026-11-17T15:42:04] runner started in F:\fmlm_quant (python 3.13.14)
+[2026-11-17T15:42:04] START job_000_setup
+[2026-11-17T15:48:52] END job_000_setup rc=0 ok 408.4s
+[2026-11-17T15:48:52] START job_001_download
+[2026-11-17T15:49:30] END job_001_download rc=0 ok 38.1s
+[2026-11-17T15:49:30] START job_002_smoke
+[2026-11-17T15:50:06] END job_002_smoke rc=0 ok 36.1s
+[2026-11-17T15:50:06] START job_003_baseline
+[2026-11-17T16:18:06] END job_003_baseline rc=0 ok 1679.5s
+[2026-11-17T16:18:06] START job_004_screen
+[2026-11-17T16:21:00] END job_004_screen rc=0 ok 174.2s
+[2026-11-17T16:21:00] START job_004b_micro
+[2026-11-17T16:21:06] END job_004b_micro rc=1 failed 6.0s
+[2026-11-17T16:21:06] START job_004c_triton
+[2026-11-17T16:22:48] END job_004c_triton rc=0 ok 102.1s
+[2026-11-17T16:22:48] START job_005_genppl_main
+[2026-11-17T16:24:42] END job_005_genppl_main rc=1 killed 114.1s
+[2026-11-17T16:24:42] START job_006_bench
+[2026-11-17T16:25:22] END job_006_bench rc=1 killed 40.1s
+[2026-11-17T16:27:31] START job_004b_micro
+[2026-11-17T16:27:45] END job_004b_micro rc=0 ok 14.0s
+[2026-11-17T16:27:45] START job_004d_layer_sens
+[2026-11-17T16:29:41] END job_004d_layer_sens rc=0 ok 116.1s
+[2026-11-17T16:29:41] START job_004e_bench
+[2026-11-17T16:38:28] END job_004e_bench rc=1 failed 526.5s
+[2026-11-17T16:38:28] START job_004f_realquality
+[2026-11-17T16:46:48] END job_004f_realquality rc=1 failed 500.5s
+[2026-11-17T16:46:48] START job_005_genppl_main
+[2026-11-17T16:48:08] END job_005_genppl_main rc=0 ok 80.1s
+[2026-11-17T16:48:08] START job_004g_bench2
+[2026-11-17T16:57:17] END job_004g_bench2 rc=0 ok 548.5s
+[2026-11-17T16:57:17] START job_004h_realq2
+[2026-11-17T17:12:18] END job_004h_realq2 rc=0 ok 900.8s
+[2026-11-17T17:12:18] START job_004i_nvfp4_traced
+[2026-11-17T17:47:21] END job_004i_nvfp4_traced rc=0 ok 2103.8s
+[2026-11-17T17:47:21] START job_004j_gptq
+[2026-11-17T17:52:54] END job_004j_gptq rc=1 killed 332.3s
+[2026-11-17T17:52:54] START job_004k_cudagraphs
+[2026-11-17T17:56:02] END job_004k_cudagraphs rc=0 ok 188.2s
+[2026-11-17T17:56:02] START job_004l_gptq_v2
+[2026-11-17T18:23:59] END job_004l_gptq_v2 rc=0 ok 1677.4s
+[2026-11-17T18:23:59] START job_006_genppl_main
+[2026-11-17T19:13:38] END job_006_genppl_main rc=0 ok 2978.4s
+[2026-11-17T19:13:38] START job_006b_top16_gptq
+[2026-11-17T19:27:11] END job_006b_top16_gptq rc=0 ok 812.7s
+[2026-11-17T19:27:11] START job_007_genppl_rest
+[2026-11-17T19:38:49] END job_007_genppl_rest rc=1 failed 698.6s
+[2026-11-17T19:38:49] START job_008_finalize
+[2026-11-17T19:38:57] END job_008_finalize rc=0 ok 8.0s
+[2026-11-17T19:46:52] START job_007_genppl_rest
+[2026-11-17T20:20:07] END job_007_genppl_rest rc=0 ok 1995.7s
+[2026-11-17T20:20:07] START job_009_finalize
+[2026-11-17T20:20:21] END job_009_finalize rc=0 ok 14.1s
+[2026-11-17T22:53:00] START job_010_publish_github

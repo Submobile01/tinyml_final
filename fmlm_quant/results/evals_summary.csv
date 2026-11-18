@@ -1,0 +1,105 @@
+﻿tag,steps,gen_ppl,entropy,n,seed,batch,mode,attn,simulated,real_kernels,gptq,size_mb,weight_mib,embed_mib,compression_vs_bf16,ms_per_sample,peak_mem_gb,desc
+bf16_faithful,1,169.577,5.1689,1024,1,16,faithful,,,,,,,,,20.53,11.326,
+bf16_faithful,2,136.225,5.2971,1024,1,16,faithful,,,,,,,,,47.43,20.532,
+bf16_faithful,4,111.916,5.3618,1024,1,16,faithful,,,,,,,,,97.19,20.532,
+bf16_faithful,8,86.534,5.3568,1024,1,16,faithful,,,,,,,,,198.76,20.532,
+bf16_fast,1,169.677,5.1739,1024,1,32,fast,,,,,,,,,18.05,5.839,
+bf16_fast,2,135.558,5.2953,1024,1,32,fast,,,,,,,,,40.76,6.409,
+bf16_fast,4,110.858,5.3618,1024,1,32,fast,,,,,,,,,86.36,6.409,
+bf16_fast,8,85.86,5.3594,1024,1,32,fast,,,,,,,,,170.44,6.409,
+bf16_fast,16,63.86,5.2953,1024,1,32,fast,,,,,,,,,345.48,6.41,
+W8A8-FP8t,1,168.463,5.1594,1024,1,32,fast,,True,,,169.0,,,1.91,21.76,6.174,"FP8 E4M3 per-tensor scales (native sm_120 kernel), all layers"
+real:BF16+flex+compile,1,170.161,5.1764,1024,1,32,fast,,,True,,,328.4,,,32.33,3.926,
+real:BF16+flex+compile,4,111.106,5.363,1024,1,32,fast,,,True,,,328.4,,,25.23,5.546,
+real:W8A8-FP8+flex+compile,1,168.679,5.1613,1024,1,32,fast,,,True,,,173.8,,,41.67,4.162,
+real:W8A8-FP8+flex+compile,4,111.894,5.3575,1024,1,32,fast,,,True,,,173.8,,,31.32,5.398,
+deploy:BF16,1,170.161,5.1764,1024,1,32,fast,flex,,True,,,328.4,73.6,,3.07,4.019,
+deploy:BF16,4,110.939,5.3629,1024,1,32,fast,flex,,True,,,328.4,73.6,,15.61,4.128,
+deploy:W8A8-FP8,1,168.932,5.1637,1024,1,32,fast,flex,,True,,,173.8,36.8,,2.57,4.262,
+deploy:W8A8-FP8,4,111.918,5.3589,1024,1,32,fast,flex,,True,,,173.8,36.8,,14.87,4.355,
+deploy:MP-NVFP4body-FP8vocab,1,218.355,5.2321,1024,1,32,fast,flex,,True,,,138.3,36.8,,4.64,5.187,
+deploy:MP-NVFP4body-FP8vocab,4,162.513,5.4481,1024,1,32,fast,flex,,True,,,138.3,36.8,,23.09,5.404,
+deploy:MP-alloc-top8FP8,1,194.465,5.1852,1024,1,32,fast,flex,,True,,,146.2,36.8,,4.33,5.281,
+deploy:MP-alloc-top8FP8,4,135.631,5.3924,1024,1,32,fast,flex,,True,,,146.2,36.8,,21.93,5.411,
+deploy:W4A4-NVFP4,1,212.239,5.2121,1024,1,32,fast,flex,,True,,,106.1,20.7,,5.2,5.155,
+deploy:W4A4-NVFP4,4,166.348,5.4274,1024,1,32,fast,flex,,True,,,106.1,20.7,,29.73,5.564,
+deploy:MP-NVFP4body-FP8vocab-T,1,218.382,5.2325,1024,1,32,fast,flex,,True,,,138.3,36.8,,2.45,4.005,
+deploy:MP-NVFP4body-FP8vocab-T,4,162.489,5.449,1024,1,32,fast,flex,,True,,,138.3,36.8,,14.39,4.558,
+deploy:MP-NVFP4body-FP8vocab-S,1,212.97,5.2288,1024,1,32,fast,flex,,True,,,138.3,36.8,,2.35,4.005,
+deploy:MP-NVFP4body-FP8vocab-S,4,160.026,5.4441,1024,1,32,fast,flex,,True,,,138.3,36.8,,13.95,4.558,
+deploy:MP-alloc-top8FP8-T,1,193.701,5.1842,1024,1,32,fast,flex,,True,,,146.2,36.8,,2.51,4.013,
+deploy:MP-alloc-top8FP8-T,4,135.453,5.3936,1024,1,32,fast,flex,,True,,,146.2,36.8,,14.66,4.566,
+deploy:W4A4-NVFP4-T,1,213.664,5.2154,1024,1,32,fast,flex,,True,,,106.1,20.7,,2.53,4.073,
+deploy:W4A4-NVFP4-T,4,166.731,5.4289,1024,1,32,fast,flex,,True,,,106.1,20.7,,14.31,4.527,
+MP-NVFP4body-FP8tvocab-GPTQ,1,203.727,5.1833,1024,1,32,fast,flex,True,,,133.6,,,2.42,16.76,8.985,NVFP4 W4A4 body with GPTQ weights; FP8 per-tensor head & embed
+MP-NVFP4body-FP8tvocab-GPTQ,2,172.325,5.3091,1024,1,32,fast,flex,True,,,133.6,,,2.42,41.45,9.134,NVFP4 W4A4 body with GPTQ weights; FP8 per-tensor head & embed
+MP-NVFP4body-FP8tvocab-GPTQ,1,190.148,5.1786,1024,1,32,fast,flex,True,,v2,133.6,,,2.42,16.69,9.042,NVFP4 W4A4 body with GPTQ weights; FP8 per-tensor head & embed
+MP-NVFP4body-FP8tvocab-GPTQ,2,156.542,5.3023,1024,1,32,fast,flex,True,,v2,133.6,,,2.42,41.39,8.898,NVFP4 W4A4 body with GPTQ weights; FP8 per-tensor head & embed
+MP-NVFP4body-FP8tvocab-GPTQ,4,133.069,5.3806,1024,1,32,fast,flex,True,,v2,133.6,,,2.42,90.91,8.898,NVFP4 W4A4 body with GPTQ weights; FP8 per-tensor head & embed
+MP-alloc-top8FP8-GPTQ,1,180.95,5.1619,1024,1,32,fast,flex,True,,v2,141.4,,,2.29,15.5,8.326,"8 most sensitive linears FP8, other 40 NVFP4 W4A4 with GPTQ; FP8 vocab layers"
+MP-alloc-top8FP8-GPTQ,2,147.697,5.2841,1024,1,32,fast,flex,True,,v2,141.4,,,2.29,39.07,8.897,"8 most sensitive linears FP8, other 40 NVFP4 W4A4 with GPTQ; FP8 vocab layers"
+MP-alloc-top8FP8-GPTQ,4,124.305,5.3589,1024,1,32,fast,flex,True,,v2,141.4,,,2.29,85.87,8.897,"8 most sensitive linears FP8, other 40 NVFP4 W4A4 with GPTQ; FP8 vocab layers"
+W4A4-NVFP4-GPTQ,1,182.04,5.1588,1024,1,32,fast,flex,True,,v2,101.4,,,3.19,17.17,8.326,NVFP4 W4A4 everywhere; GPTQ weights for body + head (embed RTN)
+W4A4-NVFP4-GPTQ,2,150.852,5.2803,1024,1,32,fast,flex,True,,v2,101.4,,,3.19,47.95,8.897,NVFP4 W4A4 everywhere; GPTQ weights for body + head (embed RTN)
+W4A4-NVFP4-GPTQ,4,132.018,5.3552,1024,1,32,fast,flex,True,,v2,101.4,,,3.19,109.74,8.897,NVFP4 W4A4 everywhere; GPTQ weights for body + head (embed RTN)
+deploy:MP-NVFP4body-FP8vocab-GPTQ,1,190.246,5.1818,1024,1,32,fast,flex,,True,v2,,138.3,36.8,,2.48,5.216,
+deploy:MP-NVFP4body-FP8vocab-GPTQ,4,133.434,5.3846,1024,1,32,fast,flex,,True,v2,,138.3,36.8,,14.48,5.665,
+deploy:MP-alloc-top8FP8-GPTQ,1,181.734,5.1653,1024,1,32,fast,flex,,True,v2,,146.2,36.8,,2.54,5.223,
+deploy:MP-alloc-top8FP8-GPTQ,4,123.899,5.3612,1024,1,32,fast,flex,,True,v2,,146.2,36.8,,14.75,5.671,
+deploy:W4A4-NVFP4-GPTQ,1,183.068,5.1664,1024,1,32,fast,flex,,True,v2,,106.1,20.7,,2.54,5.185,
+deploy:W4A4-NVFP4-GPTQ,4,132.303,5.3612,1024,1,32,fast,flex,,True,v2,,106.1,20.7,,14.33,5.632,
+bf16_fast_flex,1,169.64,5.1738,1024,1,32,fast,flex,,,,323.6,,,1.0,5.58,5.3,"unquantised (paper precision), fast sampler, FlexAttention"
+bf16_fast_flex,2,135.52,5.2956,1024,1,32,fast,flex,,,,323.6,,,1.0,15.79,5.993,"unquantised (paper precision), fast sampler, FlexAttention"
+bf16_fast_flex,4,110.779,5.3615,1024,1,32,fast,flex,,,,323.6,,,1.0,36.18,5.993,"unquantised (paper precision), fast sampler, FlexAttention"
+bf16_fast_flex,8,85.767,5.3601,1024,1,32,fast,flex,,,,323.6,,,1.0,77.0,5.993,"unquantised (paper precision), fast sampler, FlexAttention"
+W8A8-FP8t,1,168.318,5.1589,1024,1,32,fast,flex,True,,,169.0,,,1.91,10.25,6.149,"FP8 E4M3 per-tensor scales (native sm_120 kernel), all layers"
+W8A8-FP8t,2,134.629,5.2868,1024,1,32,fast,flex,True,,,169.0,,,1.91,28.39,6.72,"FP8 E4M3 per-tensor scales (native sm_120 kernel), all layers"
+W8A8-FP8t,4,111.349,5.3551,1024,1,32,fast,flex,True,,,169.0,,,1.91,64.73,6.72,"FP8 E4M3 per-tensor scales (native sm_120 kernel), all layers"
+W4A4-NVFP4,1,212.214,5.2103,1024,1,32,fast,flex,True,,,101.4,,,3.19,17.18,7.839,NVFP4 weights+activations RTN
+W4A4-NVFP4,4,166.835,5.4265,1024,1,32,fast,flex,True,,,101.4,,,3.19,110.22,8.41,NVFP4 weights+activations RTN
+MP-NVFP4body-FP8tvocab,1,217.347,5.226,1024,1,32,fast,flex,True,,,133.6,,,2.42,16.89,7.839,"NVFP4 W4A4 body (RTN), FP8 per-tensor head & embed [real kernels]"
+MP-NVFP4body-FP8tvocab,4,161.712,5.4442,1024,1,32,fast,flex,True,,,133.6,,,2.42,90.97,8.41,"NVFP4 W4A4 body (RTN), FP8 per-tensor head & embed [real kernels]"
+MP-alloc-top8FP8,1,192.816,5.1798,1024,1,32,fast,flex,True,,,141.4,,,2.29,15.51,7.84,"8 most sensitive linears FP8, rest NVFP4; body avg 5.28 bits; FP8 head+embed"
+MP-alloc-top8FP8,4,134.728,5.3884,1024,1,32,fast,flex,True,,,141.4,,,2.29,85.75,8.411,"8 most sensitive linears FP8, rest NVFP4; body avg 5.28 bits; FP8 head+embed"
+MP-alloc-top4FP8,1,196.749,5.1928,1024,1,32,fast,flex,True,,,137.5,,,2.35,16.27,7.839,"4 most sensitive linears FP8, rest NVFP4; body avg 4.89 bits; FP8 head+embed"
+MP-alloc-top4FP8,4,138.679,5.3985,1024,1,32,fast,flex,True,,,137.5,,,2.35,88.8,8.41,"4 most sensitive linears FP8, rest NVFP4; body avg 4.89 bits; FP8 head+embed"
+MP-alloc-top16FP8,1,179.365,5.163,1024,1,32,fast,flex,True,,,148.1,,,2.19,14.42,7.84,"16 most sensitive linears FP8, rest NVFP4; body avg 5.93 bits; FP8 head+embed"
+MP-alloc-top16FP8,4,122.417,5.3732,1024,1,32,fast,flex,True,,,148.1,,,2.19,81.62,8.411,"16 most sensitive linears FP8, rest NVFP4; body avg 5.93 bits; FP8 head+embed"
+W8A8-INT8-SQ,1,170.986,5.1785,1024,1,32,fast,flex,True,,,169.4,,,1.91,10.8,5.918,INT8 + SmoothQuant(0.5) on body
+W8A8-INT8-SQ,4,112.873,5.364,1024,1,32,fast,flex,True,,,169.4,,,1.91,66.35,6.488,INT8 + SmoothQuant(0.5) on body
+W4A4-INT4-AWQ,1,198.509,5.1268,1024,1,32,fast,flex,True,,,94.2,,,3.43,10.8,5.926,INT4 g128 + AWQ search with activation quant
+W4A4-INT4-AWQ,4,193.678,5.3942,1024,1,32,fast,flex,True,,,94.2,,,3.43,68.96,6.497,INT4 g128 + AWQ search with activation quant
+W4A16-NVFP4,1,200.812,5.1987,1024,1,32,fast,flex,True,,,101.4,,,3.19,6.23,5.401,NVFP4 weight-only
+W4A16-NVFP4,4,142.101,5.39,1024,1,32,fast,flex,True,,,101.4,,,3.19,39.27,6.095,NVFP4 weight-only
+W4A16-INT4-AWQ,1,176.551,5.1423,1024,1,32,fast,flex,True,,,94.2,,,3.43,6.95,5.543,INT4 g128 weight-only AWQ (+clip search)
+W4A16-INT4-AWQ,4,137.132,5.3482,1024,1,32,fast,flex,True,,,94.2,,,3.43,42.18,6.114,INT4 g128 weight-only AWQ (+clip search)
+MP-NVFP4body-BF16vocab,1,215.725,5.2225,1024,1,32,fast,flex,True,,,207.2,,,1.56,16.88,7.983,"NVFP4 W4A4 body (RTN), BF16 head & embed [real kernels]"
+MP-NVFP4body-BF16vocab,4,161.361,5.441,1024,1,32,fast,flex,True,,,207.2,,,1.56,81.13,8.554,"NVFP4 W4A4 body (RTN), BF16 head & embed [real kernels]"
+MP-alloc-top16FP8-GPTQ,1,175.906,5.1582,1024,1,32,fast,flex,True,,v2,148.1,,,2.19,14.29,8.754,"16 most sensitive linears FP8, other 32 NVFP4 W4A4 with GPTQ; FP8 vocab layers"
+MP-alloc-top16FP8-GPTQ,2,142.317,5.2828,1024,1,32,fast,flex,True,,v2,148.1,,,2.19,36.68,8.903,"16 most sensitive linears FP8, other 32 NVFP4 W4A4 with GPTQ; FP8 vocab layers"
+MP-alloc-top16FP8-GPTQ,4,119.187,5.3583,1024,1,32,fast,flex,True,,v2,148.1,,,2.19,81.63,8.903,"16 most sensitive linears FP8, other 32 NVFP4 W4A4 with GPTQ; FP8 vocab layers"
+deploy:MP-alloc-top16FP8-GPTQ,1,175.973,5.1632,1024,1,32,fast,flex,,True,v2,,152.8,36.8,,2.52,4.227,
+deploy:MP-alloc-top16FP8-GPTQ,4,118.169,5.3586,1024,1,32,fast,flex,,True,v2,,152.8,36.8,,14.69,4.626,
+MP-type-mlpup-FP8,1,197.826,5.1999,1024,1,32,fast,flex,True,,,145.4,,,2.23,15.75,8.494,NVFP4 W4A4 body except all 12 mlp_up layers in FP8; FP8 per-tensor vocab layers
+MP-type-mlpup-FP8,4,139.744,5.4096,1024,1,32,fast,flex,True,,,145.4,,,2.23,87.1,8.643,NVFP4 W4A4 body except all 12 mlp_up layers in FP8; FP8 per-tensor vocab layers
+W8A8-INT8,1,168.181,5.1625,1024,1,32,fast,flex,True,,,169.3,,,1.91,10.08,5.915,"INT8 per-channel/per-token RTN, all layers"
+W8A8-INT8,4,112.932,5.3453,1024,1,32,fast,flex,True,,,169.3,,,1.91,63.47,6.486,"INT8 per-channel/per-token RTN, all layers"
+W8A8-FP8,1,174.617,5.1756,1024,1,32,fast,flex,True,,,169.3,,,1.91,10.25,5.915,"FP8 E4M3 per-channel/per-token, all layers"
+W4A16-INT4,1,320.045,5.2279,1024,1,32,fast,flex,True,,,94.1,,,3.44,6.23,5.4,INT4 g128 weight-only RTN
+W4A8-INT4/FP8,1,324.475,5.2312,1024,1,32,fast,flex,True,,,94.1,,,3.44,10.06,6.573,"INT4 g128 weights, FP8 activations"
+W4A8-NVFP4/FP8,1,203.347,5.1999,1024,1,32,fast,flex,True,,,101.4,,,3.19,10.2,5.915,"NVFP4 weights, FP8 activations"
+W4A4-INT4,1,2340.786,5.3646,1024,1,32,fast,flex,True,,,94.1,,,3.44,10.04,5.923,INT4 g128 weights+activations RTN
+W4A4-INT4,4,708.945,4.9368,1024,1,32,fast,flex,True,,,94.1,,,3.44,65.93,6.494,INT4 g128 weights+activations RTN
+W4A4-INT4-SQ,1,239.695,5.1752,1024,1,32,fast,flex,True,,,94.2,,,3.43,10.8,5.924,INT4 g128 + SmoothQuant(0.5)
+W4A4-INT4-Had,1,257.445,5.0032,1024,1,32,fast,flex,True,,,94.1,,,3.44,13.13,6.612,INT4 g128 + randomised Hadamard rotation (QuaRot-style)
+W4A4-INT4-keep128,1,267.545,5.223,1024,1,32,fast,flex,True,,,118.3,,,2.74,12.29,6.625,INT4 g128 + 128 outlier channels kept BF16 (QUIK-style)
+W4A4-NVFP4-Had,1,248.142,5.1438,1024,1,32,fast,flex,True,,,101.4,,,3.19,20.26,8.53,NVFP4 + Hadamard rotation
+W4A4-NVFP4-Had,4,303.569,5.3236,1024,1,32,fast,flex,True,,,101.4,,,3.19,122.33,9.101,NVFP4 + Hadamard rotation
+W4A4-MXFP4,1,247.444,5.1122,1024,1,32,fast,flex,True,,,96.5,,,3.35,15.32,7.813,MXFP4 weights+activations RTN
+W4A4-MXFP4,4,366.215,4.3942,1024,1,32,fast,flex,True,,,96.5,,,3.35,97.68,8.384,MXFP4 weights+activations RTN
+W4A4-MXFP4-Had,1,245.391,4.924,1024,1,32,fast,flex,True,,,96.5,,,3.35,18.14,8.507,MXFP4 + Hadamard rotation
+MP-NVFP4body-FP8vocab,1,231.996,5.1442,1024,1,32,fast,flex,True,,,133.7,,,2.42,19.76,8.528,"NVFP4 W4A4 body (+Had), FP8 head & embed"
+MP-INT4body-FP8vocab,1,248.647,4.995,1024,1,32,fast,flex,True,,,129.9,,,2.49,13.1,6.61,"INT4 g128 W4A4 body (+Had), FP8 head & embed"
+MP-NVFP4body-FP8head-NVembed,1,236.835,5.1551,1024,1,32,fast,flex,True,,,117.6,,,2.75,19.77,8.528,"NVFP4 body (+Had) and embed, FP8 head"
+W8A8-FP8t,8,87.612,5.3569,1024,1,32,fast,flex,True,,,169.0,,,1.91,137.41,6.486,"FP8 E4M3 per-tensor scales (native sm_120 kernel), all layers"
+MP-alloc-top8FP8,8,106.895,5.39,1024,1,32,fast,flex,True,,,141.4,,,2.29,179.53,8.407,"8 most sensitive linears FP8, rest NVFP4; body avg 5.28 bits; FP8 head+embed"

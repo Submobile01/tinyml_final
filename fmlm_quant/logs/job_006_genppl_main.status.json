@@ -1,0 +1,13 @@
+{
+ "job": "job_006_genppl_main",
+ "start": "2026-11-17T18:23:59",
+ "state": "ok",
+ "cmd": [
+  "F:\\fmlm_quant\\.venv\\Scripts\\python.exe",
+  "-u",
+  "F:\\fmlm_quant\\jobs\\done\\job_006_genppl_main.py"
+ ],
+ "rc": 0,
+ "end": "2026-11-17T19:13:38",
+ "seconds": 2978.4
+}

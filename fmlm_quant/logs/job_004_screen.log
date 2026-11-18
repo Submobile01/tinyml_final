@@ -1,0 +1,69 @@
+[16:18:19] collecting calibration statistics from the model's own trajectories (steps 1, 2, 4)
+[16:18:23] blocks.0.attn_qkv {'K': 768, 'absmax_max': 4.8913, 'absmax_median': 0.69545, 'outlier_ratio': 7.03, 'top8_channels': [41, 235, 17, 194, 757, 197, 691, 537]}
+[16:18:23] blocks.0.attn_out {'K': 768, 'absmax_max': 7.9062, 'absmax_median': 2.64062, 'outlier_ratio': 2.99, 'top8_channels': [451, 221, 467, 542, 485, 521, 449, 55]}
+[16:18:23] blocks.0.mlp.0 {'K': 768, 'absmax_max': 5.3437, 'absmax_median': 0.7753, 'outlier_ratio': 6.89, 'top8_channels': [162, 698, 6, 41, 305, 398, 436, 465]}
+[16:18:23] blocks.0.mlp.2 {'K': 3072, 'absmax_max': 11.25, 'absmax_median': 1.44531, 'outlier_ratio': 7.78, 'top8_channels': [1630, 2887, 108, 2940, 128, 1309, 2865, 1526]}
+[16:18:23] blocks.1.attn_qkv {'K': 768, 'absmax_max': 4.1794, 'absmax_median': 0.49786, 'outlier_ratio': 8.39, 'top8_channels': [365, 527, 520, 5, 41, 33, 317, 572]}
+[16:18:23] blocks.1.attn_out {'K': 768, 'absmax_max': 16.0, 'absmax_median': 4.90625, 'outlier_ratio': 3.26, 'top8_channels': [204, 213, 197, 253, 207, 76, 224, 701]}
+[16:18:23] output_layer.linear {'K': 768, 'absmax_max': 112.8412, 'absmax_median': 2.20243, 'outlier_ratio': 51.23, 'top8_channels': [389, 623, 335, 436, 3, 223, 153, 385]}
+[16:18:23] vocab_embed {'K': 50258, 'absmax_max': 1.0, 'absmax_median': 0.00271, 'outlier_ratio': 369.28, 'top8_channels': [198, 251, 284, 257, 13, 340, 247, 11]}
+[16:18:25] [screen] W8A8-INT8                        size=  169.3MB {'kl_1step': 0.11021, 'agree_1step': 0.8832, 'kl_mid': 0.05083, 'agree_mid': 0.9103}
+[16:18:27] [screen] W8A8-FP8                         size=  169.3MB {'kl_1step': 0.07511, 'agree_1step': 0.8944, 'kl_mid': 0.02109, 'agree_mid': 0.9377}
+[16:18:29] [screen] W8A8-FP8t                        size=  169.0MB {'kl_1step': 0.08822, 'agree_1step': 0.89, 'kl_mid': 0.02485, 'agree_mid': 0.9347}
+[16:18:31] [screen] W8A8-INT8-SQ                     size=  169.4MB {'kl_1step': 0.03531, 'agree_1step': 0.9226, 'kl_mid': 0.01932, 'agree_mid': 0.9412}
+[16:18:33] [screen] W4A16-INT4                       size=   94.1MB {'kl_1step': 1.73482, 'agree_1step': 0.5804, 'kl_mid': 0.51485, 'agree_mid': 0.7591}
+[16:18:37] [screen] W4A16-INT4-AWQ                   size=   94.2MB {'kl_1step': 0.67575, 'agree_1step': 0.7238, 'kl_mid': 0.21529, 'agree_mid': 0.8278}
+[16:18:39] [screen] W4A16-NVFP4                      size=  101.4MB {'kl_1step': 0.64461, 'agree_1step': 0.7336, 'kl_mid': 0.15177, 'agree_mid': 0.8499}
+[16:18:41] [screen] W4A8-INT4/FP8                    size=   94.1MB {'kl_1step': 1.74564, 'agree_1step': 0.5801, 'kl_mid': 0.52805, 'agree_mid': 0.7557}
+[16:18:43] [screen] W4A8-NVFP4/FP8                   size=  101.4MB {'kl_1step': 0.65453, 'agree_1step': 0.7343, 'kl_mid': 0.16057, 'agree_mid': 0.8456}
+[16:18:44] [screen] W4A4-INT4                        size=   94.1MB {'kl_1step': 4.34055, 'agree_1step': 0.3091, 'kl_mid': 1.6647, 'agree_mid': 0.6013}
+[16:18:46] [screen] W4A4-INT4-SQ                     size=   94.2MB {'kl_1step': 1.31488, 'agree_1step': 0.6196, 'kl_mid': 0.71601, 'agree_mid': 0.7272}
+[16:18:51] [screen] W4A4-INT4-AWQ                    size=   94.2MB {'kl_1step': 1.18489, 'agree_1step': 0.6626, 'kl_mid': 0.51, 'agree_mid': 0.7656}
+[16:19:00] [screen] W4A4-INT4-Had                    size=   94.1MB {'kl_1step': 2.06347, 'agree_1step': 0.5607, 'kl_mid': 1.65608, 'agree_mid': 0.6389}
+[16:19:02] [screen] W4A4-INT4-keep128                size=  118.3MB {'kl_1step': 1.46069, 'agree_1step': 0.6313, 'kl_mid': 0.43093, 'agree_mid': 0.7775}
+[16:19:04] [screen] W4A4-NVFP4                       size=  101.4MB {'kl_1step': 0.8307, 'agree_1step': 0.6973, 'kl_mid': 0.26405, 'agree_mid': 0.8099}
+[16:19:13] [screen] W4A4-NVFP4-Had                   size=  101.4MB {'kl_1step': 1.32684, 'agree_1step': 0.6302, 'kl_mid': 0.82902, 'agree_mid': 0.7137}
+[16:19:15] [screen] W4A4-MXFP4                       size=   96.5MB {'kl_1step': 1.9389, 'agree_1step': 0.5394, 'kl_mid': 0.75443, 'agree_mid': 0.7212}
+[16:19:23] [screen] W4A4-MXFP4-Had                   size=   96.5MB {'kl_1step': 2.12737, 'agree_1step': 0.533, 'kl_mid': 1.46722, 'agree_mid': 0.6428}
+[16:19:32] [screen] MP-NVFP4body-FP8vocab            size=  133.7MB {'kl_1step': 1.16428, 'agree_1step': 0.6577, 'kl_mid': 0.73932, 'agree_mid': 0.724}
+[16:19:40] [screen] MP-INT4body-FP8vocab             size=  129.9MB {'kl_1step': 1.75703, 'agree_1step': 0.5922, 'kl_mid': 1.50921, 'agree_mid': 0.653}
+[16:19:48] [screen] MP-NVFP4body-FP8head-NVembed     size=  117.6MB {'kl_1step': 1.16484, 'agree_1step': 0.6532, 'kl_mid': 0.73932, 'agree_mid': 0.724}
+[16:19:50] [screen] MP-NVFP4body-FP8tvocab           size=  133.6MB {'kl_1step': 0.5575, 'agree_1step': 0.7427, 'kl_mid': 0.21838, 'agree_mid': 0.827}
+[16:19:52] [screen] MP-NVFP4body-BF16vocab           size=  207.2MB {'kl_1step': 0.5148, 'agree_1step': 0.7551, 'kl_mid': 0.21581, 'agree_mid': 0.8273}
+[16:19:54] [screen] block0                           size=  313.9MB {'kl_1step': 0.13188, 'agree_1step': 0.87, 'kl_mid': 0.05076, 'agree_mid': 0.9188}
+[16:19:56] [screen] block1                           size=  313.9MB {'kl_1step': 0.03875, 'agree_1step': 0.9301, 'kl_mid': 0.00883, 'agree_mid': 0.9632}
+[16:19:58] [screen] block2                           size=  313.9MB {'kl_1step': 0.1068, 'agree_1step': 0.8878, 'kl_mid': 0.02891, 'agree_mid': 0.9339}
+[16:20:00] [screen] block3                           size=  313.9MB {'kl_1step': 0.06001, 'agree_1step': 0.9089, 'kl_mid': 0.0244, 'agree_mid': 0.939}
+[16:20:01] [screen] block4                           size=  313.9MB {'kl_1step': 0.14508, 'agree_1step': 0.8602, 'kl_mid': 0.05169, 'agree_mid': 0.9099}
+[16:20:03] [screen] block5                           size=  313.9MB {'kl_1step': 0.02684, 'agree_1step': 0.9318, 'kl_mid': 0.0142, 'agree_mid': 0.9498}
+[16:20:05] [screen] block6                           size=  313.9MB {'kl_1step': 0.01041, 'agree_1step': 0.9597, 'kl_mid': 0.01101, 'agree_mid': 0.9557}
+[16:20:07] [screen] block7                           size=  313.9MB {'kl_1step': 0.01024, 'agree_1step': 0.962, 'kl_mid': 0.01219, 'agree_mid': 0.9541}
+[16:20:09] [screen] block8                           size=  313.9MB {'kl_1step': 0.00814, 'agree_1step': 0.9664, 'kl_mid': 0.0091, 'agree_mid': 0.9599}
+[16:20:10] [screen] block9                           size=  313.9MB {'kl_1step': 0.00653, 'agree_1step': 0.9679, 'kl_mid': 0.00914, 'agree_mid': 0.9593}
+[16:20:12] [screen] block10                          size=  313.9MB {'kl_1step': 0.00801, 'agree_1step': 0.9684, 'kl_mid': 0.00995, 'agree_mid': 0.9603}
+[16:20:14] [screen] block11                          size=  313.9MB {'kl_1step': 0.00742, 'agree_1step': 0.9683, 'kl_mid': 0.00976, 'agree_mid': 0.9617}
+[16:20:16] [screen] all_qkv                          size=  294.5MB {'kl_1step': 0.07389, 'agree_1step': 0.9042, 'kl_mid': 0.03918, 'agree_mid': 0.9212}
+[16:20:18] [screen] all_attn_out                     size=  313.9MB {'kl_1step': 0.02443, 'agree_1step': 0.943, 'kl_mid': 0.01148, 'agree_mid': 0.9534}
+[16:20:19] [screen] all_mlp_up                       size=  284.8MB {'kl_1step': 0.32414, 'agree_1step': 0.795, 'kl_mid': 0.13991, 'agree_mid': 0.8578}
+[16:20:21] [screen] all_mlp_down                     size=  284.8MB {'kl_1step': 0.13628, 'agree_1step': 0.8751, 'kl_mid': 0.05052, 'agree_mid': 0.9106}
+[16:20:23] [screen] head                             size=  270.7MB {'kl_1step': 0.07353, 'agree_1step': 0.8896, 'kl_mid': 0.04804, 'agree_mid': 0.9069}
+[16:20:25] [screen] embed                            size=  270.7MB {'kl_1step': 0.38457, 'agree_1step': 0.806, 'kl_mid': 0.0, 'agree_mid': 1.0}
+[16:20:27] [screen] block0                           size=  313.6MB {'kl_1step': 0.96909, 'agree_1step': 0.6974, 'kl_mid': 0.33413, 'agree_mid': 0.8033}
+[16:20:28] [screen] block1                           size=  313.6MB {'kl_1step': 0.25903, 'agree_1step': 0.8331, 'kl_mid': 0.04664, 'agree_mid': 0.9211}
+[16:20:30] [screen] block2                           size=  313.6MB {'kl_1step': 0.44978, 'agree_1step': 0.7739, 'kl_mid': 0.12868, 'agree_mid': 0.876}
+[16:20:32] [screen] block3                           size=  313.6MB {'kl_1step': 0.37717, 'agree_1step': 0.7886, 'kl_mid': 0.14733, 'agree_mid': 0.8584}
+[16:20:34] [screen] block4                           size=  313.6MB {'kl_1step': 0.76774, 'agree_1step': 0.6954, 'kl_mid': 0.28645, 'agree_mid': 0.8065}
+[16:20:36] [screen] block5                           size=  313.6MB {'kl_1step': 0.10956, 'agree_1step': 0.8783, 'kl_mid': 0.06036, 'agree_mid': 0.9062}
+[16:20:37] [screen] block6                           size=  313.6MB {'kl_1step': 0.03994, 'agree_1step': 0.9207, 'kl_mid': 0.05785, 'agree_mid': 0.9091}
+[16:20:39] [screen] block7                           size=  313.6MB {'kl_1step': 0.03979, 'agree_1step': 0.9247, 'kl_mid': 0.05161, 'agree_mid': 0.9126}
+[16:20:41] [screen] block8                           size=  313.6MB {'kl_1step': 0.03109, 'agree_1step': 0.9298, 'kl_mid': 0.04132, 'agree_mid': 0.9227}
+[16:20:43] [screen] block9                           size=  313.6MB {'kl_1step': 0.0301, 'agree_1step': 0.9364, 'kl_mid': 0.03735, 'agree_mid': 0.9267}
+[16:20:44] [screen] block10                          size=  313.6MB {'kl_1step': 0.03339, 'agree_1step': 0.9342, 'kl_mid': 0.04284, 'agree_mid': 0.9227}
+[16:20:46] [screen] block11                          size=  313.6MB {'kl_1step': 0.02888, 'agree_1step': 0.9391, 'kl_mid': 0.035, 'agree_mid': 0.9281}
+[16:20:48] [screen] all_qkv                          size=  293.6MB {'kl_1step': 0.26111, 'agree_1step': 0.8306, 'kl_mid': 0.13369, 'agree_mid': 0.865}
+[16:20:49] [screen] all_attn_out                     size=  313.6MB {'kl_1step': 0.0378, 'agree_1step': 0.9227, 'kl_mid': 0.0202, 'agree_mid': 0.939}
+[16:20:51] [screen] all_mlp_up                       size=  283.6MB {'kl_1step': 1.74236, 'agree_1step': 0.5565, 'kl_mid': 0.85176, 'agree_mid': 0.6919}
+[16:20:53] [screen] all_mlp_down                     size=  283.6MB {'kl_1step': 1.39466, 'agree_1step': 0.6465, 'kl_mid': 0.31609, 'agree_mid': 0.8023}
+[16:20:55] [screen] head                             size=  269.0MB {'kl_1step': 0.74278, 'agree_1step': 0.7083, 'kl_mid': 0.41316, 'agree_mid': 0.7732}
+[16:20:57] [screen] embed                            size=  269.0MB {'kl_1step': 0.34832, 'agree_1step': 0.8043, 'kl_mid': 0.0, 'agree_mid': 1.0}
+[16:20:57] SCREEN_DONE

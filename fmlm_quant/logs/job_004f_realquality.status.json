@@ -1,0 +1,13 @@
+{
+ "job": "job_004f_realquality",
+ "start": "2026-11-17T16:38:28",
+ "state": "failed",
+ "cmd": [
+  "F:\\fmlm_quant\\.venv\\Scripts\\python.exe",
+  "-u",
+  "F:\\fmlm_quant\\jobs\\done\\job_004f_realquality.py"
+ ],
+ "rc": 1,
+ "end": "2026-11-17T16:46:48",
+ "seconds": 500.5
+}

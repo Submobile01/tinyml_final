@@ -1,0 +1,46 @@
+F:\fmlm_quant\.venv\Lib\site-packages\triton\knobs.py:524: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[19:14:04] [gptq] blocks.0.attn_qkv            held-out rel. output error RTN 0.0853 -> GPTQ(damp=0.01) 0.0806
+[19:14:05] [gptq] blocks.0.attn_out            held-out rel. output error RTN 0.0634 -> GPTQ(damp=0.01) 0.0488
+[19:14:06] [gptq] blocks.1.attn_qkv            held-out rel. output error RTN 0.0378 -> GPTQ(damp=0.01) 0.0276
+[19:14:07] [gptq] blocks.1.attn_out            held-out rel. output error RTN 0.0685 -> GPTQ(damp=0.01) 0.0384
+[19:14:08] [gptq] blocks.2.attn_out            held-out rel. output error RTN 0.0917 -> GPTQ(damp=0.01) 0.0668
+[19:14:09] [gptq] blocks.3.attn_out            held-out rel. output error RTN 0.1188 -> GPTQ(damp=0.01) 0.0828
+[19:14:10] [gptq] blocks.4.attn_out            held-out rel. output error RTN 0.1314 -> GPTQ(damp=0.01) 0.0915
+[19:14:11] [gptq] blocks.5.attn_out            held-out rel. output error RTN 0.1169 -> GPTQ(damp=0.01) 0.0910
+[19:14:15] [gptq] blocks.5.mlp.2               held-out rel. output error RTN 0.0382 -> GPTQ(damp=0.01) 0.0217
+[19:14:16] [gptq] blocks.6.attn_qkv            held-out rel. output error RTN 0.0572 -> GPTQ(damp=0.01) 0.0458
+[19:14:17] [gptq] blocks.6.attn_out            held-out rel. output error RTN 0.1141 -> GPTQ(damp=0.01) 0.0915
+[19:14:18] [gptq] blocks.6.mlp.0               held-out rel. output error RTN 0.0575 -> GPTQ(damp=0.01) 0.0366
+[19:14:22] [gptq] blocks.6.mlp.2               held-out rel. output error RTN 0.1155 -> GPTQ(damp=0.01) 0.0772
+[19:14:23] [gptq] blocks.7.attn_out            held-out rel. output error RTN 0.1297 -> GPTQ(damp=0.01) 0.0940
+[19:14:24] [gptq] blocks.7.mlp.0               held-out rel. output error RTN 0.0632 -> GPTQ(damp=0.01) 0.0382
+[19:14:28] [gptq] blocks.7.mlp.2               held-out rel. output error RTN 0.0759 -> GPTQ(damp=0.01) 0.0532
+[19:14:29] [gptq] blocks.8.attn_qkv            held-out rel. output error RTN 0.0638 -> GPTQ(damp=0.01) 0.0498
+[19:14:30] [gptq] blocks.8.attn_out            held-out rel. output error RTN 0.1064 -> GPTQ(damp=0.01) 0.0824
+[19:14:31] [gptq] blocks.8.mlp.0               held-out rel. output error RTN 0.0615 -> GPTQ(damp=0.01) 0.0375
+[19:14:35] [gptq] blocks.8.mlp.2               held-out rel. output error RTN 0.0746 -> GPTQ(damp=0.01) 0.0417
+[19:14:36] [gptq] blocks.9.attn_qkv            held-out rel. output error RTN 0.0674 -> GPTQ(damp=0.01) 0.0509
+[19:14:37] [gptq] blocks.9.attn_out            held-out rel. output error RTN 0.1094 -> GPTQ(damp=0.01) 0.0828
+[19:14:38] [gptq] blocks.9.mlp.0               held-out rel. output error RTN 0.0643 -> GPTQ(damp=0.01) 0.0429
+[19:14:42] [gptq] blocks.9.mlp.2               held-out rel. output error RTN 0.1218 -> GPTQ(damp=0.01) 0.0869
+[19:14:43] [gptq] blocks.10.attn_qkv           held-out rel. output error RTN 0.0707 -> GPTQ(damp=0.01) 0.0538
+[19:14:44] [gptq] blocks.10.attn_out           held-out rel. output error RTN 0.1019 -> GPTQ(damp=0.01) 0.0746
+[19:14:44] [gptq] blocks.10.mlp.0              held-out rel. output error RTN 0.0664 -> GPTQ(damp=0.01) 0.0394
+[19:14:48] [gptq] blocks.10.mlp.2              held-out rel. output error RTN 0.1114 -> GPTQ(damp=0.01) 0.0640
+[19:14:49] [gptq] blocks.11.attn_qkv           held-out rel. output error RTN 0.0699 -> GPTQ(damp=0.01) 0.0496
+[19:14:49] [gptq] blocks.11.attn_out           held-out rel. output error RTN 0.1208 -> GPTQ(damp=0.01) 0.0784
+[19:14:50] [gptq] blocks.11.mlp.0              held-out rel. output error RTN 0.0850 -> GPTQ(damp=0.01) 0.0506
+[19:14:54] [gptq] blocks.11.mlp.2              held-out rel. output error RTN 0.1781 -> GPTQ(damp=0.01) 0.0800
+[19:16:15] [MP-alloc-top16FP8-GPTQ] steps=1 GenPPL=175.91 entropy=5.158 14.3 ms/sample peak=8.754GB
+[19:17:59] [MP-alloc-top16FP8-GPTQ] steps=2 GenPPL=142.32 entropy=5.283 36.7 ms/sample peak=8.903GB
+[19:20:28] [MP-alloc-top16FP8-GPTQ] steps=4 GenPPL=119.19 entropy=5.358 81.6 ms/sample peak=8.903GB
+[19:22:37] [deploy:MP-alloc-top16FP8-GPTQ] steps=1 GenPPL=175.97 entropy=5.163 2.5 ms/sample peak=4.227GB
+[19:23:58] [deploy:MP-alloc-top16FP8-GPTQ] steps=4 GenPPL=118.17 entropy=5.359 14.7 ms/sample peak=4.626GB
+[19:24:55] {'config': 'MP-alloc-top16-T: NVFP4 body (traced; 16 most sensitive linears FP8) + FP8 vocab, Flex + compile + fused', 'mode': 'fast', 'attn': 'flex', 'compiled': True, 'fused': True, 'steps': 1, 'batch': 1, 'weight_mib': 152.8, 'embed_mib': 36.8, 'first_call_s': 55.13, 'ms_per_batch': 11.39, 'ms_per_sample': 11.387, 'samples_per_s': 87.82, 'peak_gib': 0.303, 'activation_gib': 0.108}
+[19:24:56] {'config': 'MP-alloc-top16-T: NVFP4 body (traced; 16 most sensitive linears FP8) + FP8 vocab, Flex + compile + fused', 'mode': 'fast', 'attn': 'flex', 'compiled': True, 'fused': True, 'steps': 4, 'batch': 1, 'weight_mib': 152.8, 'embed_mib': 36.8, 'first_call_s': 0.24, 'ms_per_batch': 44.36, 'ms_per_sample': 44.356, 'samples_per_s': 22.54, 'peak_gib': 0.519, 'activation_gib': 0.324}
+[19:25:57] {'config': 'MP-alloc-top16-T: NVFP4 body (traced; 16 most sensitive linears FP8) + FP8 vocab, Flex + compile + fused', 'mode': 'fast', 'attn': 'flex', 'compiled': True, 'fused': True, 'steps': 1, 'batch': 16, 'weight_mib': 152.8, 'embed_mib': 36.8, 'first_call_s': 61.06, 'ms_per_batch': 39.28, 'ms_per_sample': 2.455, 'samples_per_s': 407.37, 'peak_gib': 0.724, 'activation_gib': 0.529}
+[19:25:59] {'config': 'MP-alloc-top16-T: NVFP4 body (traced; 16 most sensitive linears FP8) + FP8 vocab, Flex + compile + fused', 'mode': 'fast', 'attn': 'flex', 'compiled': True, 'fused': True, 'steps': 4, 'batch': 16, 'weight_mib': 152.8, 'embed_mib': 36.8, 'first_call_s': 0.42, 'ms_per_batch': 227.61, 'ms_per_sample': 14.226, 'samples_per_s': 70.29, 'peak_gib': 1.193, 'activation_gib': 0.998}
+[19:27:01] {'config': 'MP-alloc-top16-T: NVFP4 body (traced; 16 most sensitive linears FP8) + FP8 vocab, Flex + compile + fused', 'mode': 'fast', 'attn': 'flex', 'compiled': True, 'fused': True, 'steps': 1, 'batch': 64, 'weight_mib': 152.8, 'embed_mib': 36.8, 'first_call_s': 60.75, 'ms_per_batch': 157.48, 'ms_per_sample': 2.461, 'samples_per_s': 406.41, 'peak_gib': 2.269, 'activation_gib': 2.074}
+[19:27:06] {'config': 'MP-alloc-top16-T: NVFP4 body (traced; 16 most sensitive linears FP8) + FP8 vocab, Flex + compile + fused', 'mode': 'fast', 'attn': 'flex', 'compiled': True, 'fused': True, 'steps': 4, 'batch': 64, 'weight_mib': 152.8, 'embed_mib': 36.8, 'first_call_s': 1.0, 'ms_per_batch': 919.35, 'ms_per_sample': 14.365, 'samples_per_s': 69.61, 'peak_gib': 3.044, 'activation_gib': 2.85}
+[19:27:06] TOP16_DONE

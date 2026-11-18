@@ -1,0 +1,10 @@
+{
+ "job": "job_010_publish_github",
+ "start": "2026-11-17T22:53:00",
+ "state": "running",
+ "cmd": [
+  "F:\\fmlm_quant\\.venv\\Scripts\\python.exe",
+  "-u",
+  "F:\\fmlm_quant\\jobs\\done\\job_010_publish_github.py"
+ ]
+}
