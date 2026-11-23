@@ -2,7 +2,7 @@
 
 Reproduce ELF-B text generation, then measure how quantization changes quality,
 model size, GPU memory, and latency. The unquantized baseline is complete;
-quantization experiments are next.
+initial dense INT8 quantization experiments are implemented.
 
 ## Baseline result
 
@@ -62,6 +62,15 @@ For quantization comparisons, keep the checkpoint, seed, sampler, sample count,
 batch sizes, and evaluator fixed. Compare perplexity and entropy together;
 lower perplexity alone does not establish better text quality.
 See [evaluation details](ELF/EVALUATION.md) for the full protocol.
+
+For opt-in weight-only INT8 and dynamic W8A8 experiments, including paired velocity
+error and trajectory drift, see [quantization instructions](ELF/QUANTIZATION.md).
+The portable backends dequantize INT8 values for floating-point compute. W8A8 also
+supports an opt-in native CUDA INT8 matrix multiplication backend:
+`-Quantization w8a8 -QuantBackend native`.
+
+For the static-calibration TensorRT velocity-network experiment, see
+[TensorRT instructions](ELF/TENSORRT.md).
 
 ## Source and repository contents
 

@@ -64,6 +64,8 @@ def _generate_samples_single_batch(
     sampling_config: SamplingConfig,
     cfg_scale: float,
     self_cond_cfg_scale: float,
+    velocity_observer=None,
+    trajectory_observer=None,
 ) -> torch.Tensor:
     """Generate samples for a single batch (PyTorch Euler / SDE rollout)."""
     method = sampling_config.sampling_method
@@ -76,6 +78,7 @@ def _generate_samples_single_batch(
         model=model, config=config,
         cfg_scale=cfg_scale, self_cond_cfg_scale=self_cond_cfg_scale,
         cond_seq=cond_seq, cond_seq_mask=cond_seq_mask,
+        observer=velocity_observer,
     )
 
     z = restore_cond(z, cond_seq, cond_seq_mask)
@@ -98,11 +101,15 @@ def _generate_samples_single_batch(
                 z, x_pred = _ode_step(z=z, t=t, t_next=t_next, x_pred_prev=x_pred, **step_kwargs)
             else:
                 raise ValueError(f"Invalid sampling method: {method}")
+            if trajectory_observer is not None:
+                trajectory_observer(i, z, x_pred)
 
         # Last step always with ODE.
         t = t_steps[-2].item()
         t_next = t_steps[-1].item()
         z, x_pred = _ode_step(z=z, t=t, t_next=t_next, x_pred_prev=x_pred, **step_kwargs)
+        if trajectory_observer is not None:
+            trajectory_observer(n - 2, z, x_pred)
     return z
 
 

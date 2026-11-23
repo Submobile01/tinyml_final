@@ -211,7 +211,7 @@ def _forward_sample(
 def _ode_step(
     model, z, t, t_next, x_pred_prev,
     config, cfg_scale, self_cond_cfg_scale,
-    cond_seq, cond_seq_mask,
+    cond_seq, cond_seq_mask, observer=None,
 ):
     """Single ODE (Euler) step for sampling."""
     t_batch = torch.full((z.shape[0],), float(t), dtype=z.dtype, device=z.device)
@@ -220,13 +220,15 @@ def _ode_step(
         config=config, cfg_scale=cfg_scale, self_cond_cfg_scale=self_cond_cfg_scale,
         cond_seq=cond_seq, cond_seq_mask=cond_seq_mask,
     )
+    if observer is not None:
+        observer(z, t_batch, x_pred_prev, v_pred, x_pred)
     return z + (t_next - t) * v_pred, x_pred
 
 
 def _sde_step(
     model, z, t, t_next, x_pred_prev,
     config, cfg_scale, self_cond_cfg_scale,
-    cond_seq, cond_seq_mask, gamma, generator,
+    cond_seq, cond_seq_mask, gamma, generator, observer=None,
 ):
     """Per-step SDE-style sampler with hybrid (t-and-step) noise scaling.
 
@@ -248,4 +250,6 @@ def _sde_step(
         config=config, cfg_scale=cfg_scale, self_cond_cfg_scale=self_cond_cfg_scale,
         cond_seq=cond_seq, cond_seq_mask=cond_seq_mask,
     )
+    if observer is not None:
+        observer(z_back, t_batch, x_pred_prev, v_pred, x_pred)
     return z_back + (t_next - t_back) * v_pred, x_pred

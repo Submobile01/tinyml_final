@@ -11,12 +11,13 @@ os.environ.setdefault("HF_HOME", str(ROOT.parent / ".cache" / "huggingface"))
 sys.path.insert(0, str(ROOT / "src"))
 
 import torch
-from huggingface_hub import hf_hub_download, list_repo_files
+from huggingface_hub import hf_hub_download
 from transformers import AutoTokenizer
 from configs.config import load_config_from_yaml, load_sampling_configs
 from modules.model import ELF_models
 from utils.generation_utils import _generate_samples_single_batch, _dlm_decode_batch, mask_after_eos
 from utils.sampling_utils import get_sampling_steps
+from utils.quantization import export_int8, load_int8
 
 
 def main():
@@ -30,8 +31,25 @@ def main():
     parser.add_argument("--steps", type=int, default=32)
     parser.add_argument("--quiet", action="store_true", help="Print progress instead of full sample text")
     parser.add_argument("--reference-seed", action="store_true", help="Reset RNG after model setup, as upstream eval.py does")
+    parser.add_argument("--quantization", choices=["none", "w8", "w8a8"], default="none")
+    parser.add_argument("--quant-backend", choices=["dequant", "native"], default=None)
+    parser.add_argument("--quantized-checkpoint", type=Path, help="Reload a previously exported INT8 checkpoint")
+    parser.add_argument("--export-quantized", type=Path, help="Export INT8 inference state, then reload it before sampling")
+    parser.add_argument("--tensorrt-engine", type=Path, help="Optional fixed-shape TensorRT velocity engine; retain PyTorch decoding")
     parser.add_argument("--output", type=Path, default=ROOT / "outputs" / "inference_smoke")
     args = parser.parse_args()
+    if args.tensorrt_engine and (args.quantization != "none" or args.batch_size != 1):
+        parser.error("TensorRT requires batch-size 1 and cannot combine with --quantization")
+    if args.quant_backend == "native" and args.quantization != "w8a8":
+        parser.error("--quant-backend native requires --quantization w8a8")
+    if args.quantization == "none" and (args.quantized_checkpoint or args.export_quantized):
+        parser.error("Specify --quantization w8 or w8a8 for INT8 checkpoints")
+    if args.quantized_checkpoint and args.export_quantized:
+        parser.error("Choose reload or export, not both")
+    for field in ("output", "quantized_checkpoint", "export_quantized", "tensorrt_engine"):
+        value = getattr(args, field)
+        if value is not None:
+            setattr(args, field, value.resolve())
     if args.samples < 1 or args.steps < 1 or args.batch_size < 1:
         parser.error("samples, steps and batch-size must be positive")
     if not torch.cuda.is_available():
@@ -52,16 +70,13 @@ def main():
     print("Loading tokenizer and pretrained ELF-B checkpoint...", flush=True)
     tokenizer = AutoTokenizer.from_pretrained(config.encoder_model_name)
     repo = "embedded-language-flows/ELF-B-owt-torch"
-    files = list_repo_files(repo)
-    checkpoints = [f for f in files if Path(f).name.startswith("checkpoint_")]
-    if not checkpoints:
-        raise RuntimeError(f"No checkpoint found in {repo}: {files}")
-    filename = max(checkpoints, key=lambda f: int(Path(f).name.split("_")[-1]))
-    checkpoint_path = hf_hub_download(repo, filename)
+    filename = "checkpoint_95085"
+    checkpoint_path = args.quantized_checkpoint or hf_hub_download(repo, filename)
     load_start = time.perf_counter()
     print(f"Loading checkpoint from disk ({Path(checkpoint_path).stat().st_size / 2**20:.0f} MiB)...", flush=True)
-    checkpoint = torch.load(checkpoint_path, map_location="cpu", weights_only=True, mmap=True)
-    weights = checkpoint.get("ema_params1") or checkpoint["params"]
+    if not args.quantized_checkpoint:
+        checkpoint = torch.load(checkpoint_path, map_location="cpu", weights_only=True, mmap=True)
+        weights = checkpoint.get("ema_params1") or checkpoint["params"]
     print("Building ELF-B and copying pretrained weights...", flush=True)
     model = ELF_models[config.model](
         text_encoder_dim=512, max_length=config.max_length,
@@ -72,10 +87,23 @@ def main():
         num_model_mode_tokens=config.num_model_mode_tokens,
         bottleneck_dim=config.bottleneck_dim,
     )
-    model.load_state_dict(weights, strict=True)
-    del weights, checkpoint
+    if not args.quantized_checkpoint:
+        model.load_state_dict(weights, strict=True)
+        del weights, checkpoint
+    quant_metadata = None
+    if args.quantization != "none":
+        quant_path = args.quantized_checkpoint or args.export_quantized or (args.output / f"{args.quantization}.pt")
+        if not args.quantized_checkpoint:
+            export_int8(model, quant_path, args.quantization,
+                        source=dict(repo=repo, filename=filename, snapshot=Path(checkpoint_path).parent.name),
+                        backend=args.quant_backend or "dequant")
+        quant_metadata = load_int8(model, quant_path, expected_mode=args.quantization, backend=args.quant_backend)
+        print(f"Quantization: {args.quantization}; backend: {quant_metadata['backend']}", flush=True)
     model = model.to(device).eval()
     model.requires_grad_(False)
+    if args.tensorrt_engine:
+        from utils.tensorrt_backend import TensorRTVelocity
+        model = TensorRTVelocity(model, args.tensorrt_engine)
     if args.reference_seed:
         torch.manual_seed(args.seed)
         torch.cuda.manual_seed_all(args.seed)
@@ -117,12 +145,14 @@ def main():
                     output.write(json.dumps(record, ensure_ascii=False) + "\n")
     partial_samples.replace(args.output / "samples.jsonl")
     metadata = dict(checkpoint_repo=repo, checkpoint_file=filename,
-        checkpoint_snapshot=Path(checkpoint_path).parent.name,
+        checkpoint_snapshot=(quant_metadata.get("source") or {}).get("snapshot") if quant_metadata else Path(checkpoint_path).parent.name,
         seed=args.seed, reference_seed=args.reference_seed, samples=args.samples, steps=args.steps,
         max_length=config.max_length, batch_size=args.batch_size, sampling_method=sc.sampling_method,
         time_schedule=sc.time_schedule, sde_gamma=sc.sde_gamma, self_cond_cfg_scale=3,
         torch_version=torch.__version__, cuda_version=torch.version.cuda,
-        gpu=torch.cuda.get_device_name(), precision="FP32 weights, BF16 autocast",
+        gpu=torch.cuda.get_device_name(), precision=("TensorRT velocity engine / PyTorch floating decoder" if args.tensorrt_engine else ("FP32 weights, BF16 autocast" if quant_metadata is None else quant_metadata["backend"])),
+        quantization=quant_metadata,
+        tensorrt_engine=str(args.tensorrt_engine) if args.tensorrt_engine else None,
         timing_note="Synchronized sampling plus final token decoding; excludes loading and tokenizer. Per-sample time is batch time divided by batch size. First batch includes cold-start overhead.")
     (args.output / "run.json").write_text(json.dumps(metadata, indent=2), encoding="utf-8")
     print(f"\nSaved results to {args.output}", flush=True)
