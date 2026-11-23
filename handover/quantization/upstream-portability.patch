@@ -1,0 +1,18 @@
+diff --git a/models/dit.py b/models/dit.py
+index b145233..bf95bf9 100644
+--- a/models/dit.py
++++ b/models/dit.py
+@@ -2,8 +2,11 @@ import math
+ import typing
+ 
+ import einops
+-import flash_attn
+-import flash_attn.layers.rotary
++try:
++    import flash_attn
++    import flash_attn.layers.rotary
++except ImportError:
++    flash_attn = None  # Portable inference uses the existing use_jvp_attn path.
+ import huggingface_hub
+ import omegaconf
+ import torch

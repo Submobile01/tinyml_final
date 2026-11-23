@@ -1,0 +1,18 @@
+{
+  "source_repository": "https://github.com/Submobile01/tinyml_final",
+  "commit": "38b91df8b8b06e9a706c10eacf81a301e832b542",
+  "files": {
+    "fq\\calib.py": "0235f66dff6ee7f1d15258448b8ae0fe909433a301d9a424e3b4b3cceb4a934d",
+    "fq\\common.py": "a85055763a0e292df90aa998cc7299d8aba0b7a293efe9d365922c094d1ecf06",
+    "fq\\genppl.py": "b0fe0523ef5a5f7ba4b38c822dda314d5b3e868e84227d87e7f2153fe094e103",
+    "fq\\gptq.py": "0b869fd04411a76569eb78b8970907cd2086682d6a35c9a55f9b39318d67cf4d",
+    "fq\\luts.py": "033b502e3ac249761d735f5dee65d57447692408d85a18d51f5dd019327533dc",
+    "fq\\model.py": "6e1a64a437c7b9b8fc644e202406702d9cbfc49e2568fbe2357b5fd30529b685",
+    "fq\\plans.py": "18b08d90c7e13b5ffa9a660f86fb557ef4948f2eef6a63840b6346d1672500aa",
+    "fq\\quant.py": "48072420404c521c3e75cf57bcada69822d08e26caf77027796ee9ca58b14789",
+    "fq\\sampler.py": "22804db44b114f1a74971523c7ad2a3ad1d93c27b2d63cae48f0f07f62e72ad6",
+    "fq\\screen.py": "2ce9a7922fe5f7b62d0338ea5600c74edb0a7b101375dcb290f37294e7836b89",
+    "fq\\__init__.py": "2dec980db169a5eb50c497ae81bd560252b50f57d3f1762ea721f885c8844f78"
+  },
+  "modifications": "None; adapters live outside vendor directory"
+}

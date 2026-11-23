@@ -6,3 +6,12 @@ __pycache__/
 ELF/outputs/
 .env
 .env.*
+
+# Local experiment environments, upstream checkout, and generated artifacts.
+/.venv-*/
+/flm/
+/tmp/
+/results/
+/flm_experiments/vendor/teammate_38b91df/results/
+/*.log
+/*_jobs.json
