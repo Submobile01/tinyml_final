@@ -1,0 +1,590 @@
+[
+ {
+  "name": "blocks.0.attn_qkv",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.08454,
+  "gptq_rel_err": 0.08132,
+  "reduction": 0.0381,
+  "all_errs": {
+   "RTN": 0.08454,
+   "GPTQ(damp=0.01)": 0.08151,
+   "GPTQ(damp=0.1)": 0.08132
+  }
+ },
+ {
+  "name": "blocks.0.attn_out",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.06443,
+  "gptq_rel_err": 0.05329,
+  "reduction": 0.1728,
+  "all_errs": {
+   "RTN": 0.06443,
+   "GPTQ(damp=0.01)": 0.05419,
+   "GPTQ(damp=0.1)": 0.05329
+  }
+ },
+ {
+  "name": "blocks.0.mlp.0",
+  "chosen": "GPTQ(damp=0.01)",
+  "rtn_rel_err": 0.04697,
+  "gptq_rel_err": 0.02575,
+  "reduction": 0.4518,
+  "all_errs": {
+   "RTN": 0.04697,
+   "GPTQ(damp=0.01)": 0.02575,
+   "GPTQ(damp=0.1)": 0.02576
+  }
+ },
+ {
+  "name": "blocks.0.mlp.2",
+  "chosen": "GPTQ(damp=0.01)",
+  "rtn_rel_err": 0.12753,
+  "gptq_rel_err": 0.06718,
+  "reduction": 0.4732,
+  "all_errs": {
+   "RTN": 0.12753,
+   "GPTQ(damp=0.01)": 0.06718,
+   "GPTQ(damp=0.1)": 0.06851
+  }
+ },
+ {
+  "name": "blocks.1.attn_qkv",
+  "chosen": "GPTQ(damp=0.01)",
+  "rtn_rel_err": 0.03669,
+  "gptq_rel_err": 0.02573,
+  "reduction": 0.2989,
+  "all_errs": {
+   "RTN": 0.03669,
+   "GPTQ(damp=0.01)": 0.02573,
+   "GPTQ(damp=0.1)": 0.02587
+  }
+ },
+ {
+  "name": "blocks.1.attn_out",
+  "chosen": "GPTQ(damp=0.01)",
+  "rtn_rel_err": 0.06586,
+  "gptq_rel_err": 0.03724,
+  "reduction": 0.4345,
+  "all_errs": {
+   "RTN": 0.06586,
+   "GPTQ(damp=0.01)": 0.03724,
+   "GPTQ(damp=0.1)": 0.03814
+  }
+ },
+ {
+  "name": "blocks.1.mlp.0",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.03047,
+  "gptq_rel_err": 0.02093,
+  "reduction": 0.3132,
+  "all_errs": {
+   "RTN": 0.03047,
+   "GPTQ(damp=0.01)": 0.021,
+   "GPTQ(damp=0.1)": 0.02093
+  }
+ },
+ {
+  "name": "blocks.1.mlp.2",
+  "chosen": "GPTQ(damp=0.01)",
+  "rtn_rel_err": 0.14089,
+  "gptq_rel_err": 0.09293,
+  "reduction": 0.3404,
+  "all_errs": {
+   "RTN": 0.14089,
+   "GPTQ(damp=0.01)": 0.09293,
+   "GPTQ(damp=0.1)": 0.09573
+  }
+ },
+ {
+  "name": "blocks.2.attn_qkv",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.03715,
+  "gptq_rel_err": 0.02902,
+  "reduction": 0.2188,
+  "all_errs": {
+   "RTN": 0.03715,
+   "GPTQ(damp=0.01)": 0.0291,
+   "GPTQ(damp=0.1)": 0.02902
+  }
+ },
+ {
+  "name": "blocks.2.attn_out",
+  "chosen": "GPTQ(damp=0.01)",
+  "rtn_rel_err": 0.08354,
+  "gptq_rel_err": 0.05863,
+  "reduction": 0.2982,
+  "all_errs": {
+   "RTN": 0.08354,
+   "GPTQ(damp=0.01)": 0.05863,
+   "GPTQ(damp=0.1)": 0.0591
+  }
+ },
+ {
+  "name": "blocks.2.mlp.0",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.03201,
+  "gptq_rel_err": 0.02098,
+  "reduction": 0.3447,
+  "all_errs": {
+   "RTN": 0.03201,
+   "GPTQ(damp=0.01)": 0.02109,
+   "GPTQ(damp=0.1)": 0.02098
+  }
+ },
+ {
+  "name": "blocks.2.mlp.2",
+  "chosen": "GPTQ(damp=0.01)",
+  "rtn_rel_err": 0.19259,
+  "gptq_rel_err": 0.13504,
+  "reduction": 0.2988,
+  "all_errs": {
+   "RTN": 0.19259,
+   "GPTQ(damp=0.01)": 0.13504,
+   "GPTQ(damp=0.1)": 0.13686
+  }
+ },
+ {
+  "name": "blocks.3.attn_qkv",
+  "chosen": "GPTQ(damp=0.01)",
+  "rtn_rel_err": 0.05454,
+  "gptq_rel_err": 0.04567,
+  "reduction": 0.1626,
+  "all_errs": {
+   "RTN": 0.05454,
+   "GPTQ(damp=0.01)": 0.04567,
+   "GPTQ(damp=0.1)": 0.04586
+  }
+ },
+ {
+  "name": "blocks.3.attn_out",
+  "chosen": "GPTQ(damp=0.01)",
+  "rtn_rel_err": 0.1052,
+  "gptq_rel_err": 0.06681,
+  "reduction": 0.3649,
+  "all_errs": {
+   "RTN": 0.1052,
+   "GPTQ(damp=0.01)": 0.06681,
+   "GPTQ(damp=0.1)": 0.06709
+  }
+ },
+ {
+  "name": "blocks.3.mlp.0",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.0407,
+  "gptq_rel_err": 0.02031,
+  "reduction": 0.5011,
+  "all_errs": {
+   "RTN": 0.0407,
+   "GPTQ(damp=0.01)": 0.02032,
+   "GPTQ(damp=0.1)": 0.02031
+  }
+ },
+ {
+  "name": "blocks.3.mlp.2",
+  "chosen": "GPTQ(damp=0.01)",
+  "rtn_rel_err": 0.12563,
+  "gptq_rel_err": 0.0634,
+  "reduction": 0.4953,
+  "all_errs": {
+   "RTN": 0.12563,
+   "GPTQ(damp=0.01)": 0.0634,
+   "GPTQ(damp=0.1)": 0.06355
+  }
+ },
+ {
+  "name": "blocks.4.attn_qkv",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.0582,
+  "gptq_rel_err": 0.04635,
+  "reduction": 0.2036,
+  "all_errs": {
+   "RTN": 0.0582,
+   "GPTQ(damp=0.01)": 0.04637,
+   "GPTQ(damp=0.1)": 0.04635
+  }
+ },
+ {
+  "name": "blocks.4.attn_out",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.12103,
+  "gptq_rel_err": 0.06461,
+  "reduction": 0.4662,
+  "all_errs": {
+   "RTN": 0.12103,
+   "GPTQ(damp=0.01)": 0.06471,
+   "GPTQ(damp=0.1)": 0.06461
+  }
+ },
+ {
+  "name": "blocks.4.mlp.0",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.04893,
+  "gptq_rel_err": 0.02991,
+  "reduction": 0.3886,
+  "all_errs": {
+   "RTN": 0.04893,
+   "GPTQ(damp=0.01)": 0.03008,
+   "GPTQ(damp=0.1)": 0.02991
+  }
+ },
+ {
+  "name": "blocks.4.mlp.2",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.11726,
+  "gptq_rel_err": 0.09086,
+  "reduction": 0.2251,
+  "all_errs": {
+   "RTN": 0.11726,
+   "GPTQ(damp=0.01)": 0.09208,
+   "GPTQ(damp=0.1)": 0.09086
+  }
+ },
+ {
+  "name": "blocks.5.attn_qkv",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.05773,
+  "gptq_rel_err": 0.04578,
+  "reduction": 0.207,
+  "all_errs": {
+   "RTN": 0.05773,
+   "GPTQ(damp=0.01)": 0.04582,
+   "GPTQ(damp=0.1)": 0.04578
+  }
+ },
+ {
+  "name": "blocks.5.attn_out",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.11856,
+  "gptq_rel_err": 0.08249,
+  "reduction": 0.3042,
+  "all_errs": {
+   "RTN": 0.11856,
+   "GPTQ(damp=0.01)": 0.08318,
+   "GPTQ(damp=0.1)": 0.08249
+  }
+ },
+ {
+  "name": "blocks.5.mlp.0",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.03583,
+  "gptq_rel_err": 0.02076,
+  "reduction": 0.4206,
+  "all_errs": {
+   "RTN": 0.03583,
+   "GPTQ(damp=0.01)": 0.02082,
+   "GPTQ(damp=0.1)": 0.02076
+  }
+ },
+ {
+  "name": "blocks.5.mlp.2",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.05524,
+  "gptq_rel_err": 0.03211,
+  "reduction": 0.4188,
+  "all_errs": {
+   "RTN": 0.05524,
+   "GPTQ(damp=0.01)": 0.03261,
+   "GPTQ(damp=0.1)": 0.03211
+  }
+ },
+ {
+  "name": "blocks.6.attn_qkv",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.05582,
+  "gptq_rel_err": 0.04702,
+  "reduction": 0.1575,
+  "all_errs": {
+   "RTN": 0.05582,
+   "GPTQ(damp=0.01)": 0.04718,
+   "GPTQ(damp=0.1)": 0.04702
+  }
+ },
+ {
+  "name": "blocks.6.attn_out",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.11284,
+  "gptq_rel_err": 0.08835,
+  "reduction": 0.217,
+  "all_errs": {
+   "RTN": 0.11284,
+   "GPTQ(damp=0.01)": 0.08918,
+   "GPTQ(damp=0.1)": 0.08835
+  }
+ },
+ {
+  "name": "blocks.6.mlp.0",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.06221,
+  "gptq_rel_err": 0.04158,
+  "reduction": 0.3315,
+  "all_errs": {
+   "RTN": 0.06221,
+   "GPTQ(damp=0.01)": 0.04178,
+   "GPTQ(damp=0.1)": 0.04158
+  }
+ },
+ {
+  "name": "blocks.6.mlp.2",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.1185,
+  "gptq_rel_err": 0.08638,
+  "reduction": 0.2711,
+  "all_errs": {
+   "RTN": 0.1185,
+   "GPTQ(damp=0.01)": 0.08842,
+   "GPTQ(damp=0.1)": 0.08638
+  }
+ },
+ {
+  "name": "blocks.7.attn_qkv",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.05982,
+  "gptq_rel_err": 0.04962,
+  "reduction": 0.1706,
+  "all_errs": {
+   "RTN": 0.05982,
+   "GPTQ(damp=0.01)": 0.04967,
+   "GPTQ(damp=0.1)": 0.04962
+  }
+ },
+ {
+  "name": "blocks.7.attn_out",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.12543,
+  "gptq_rel_err": 0.09255,
+  "reduction": 0.2621,
+  "all_errs": {
+   "RTN": 0.12543,
+   "GPTQ(damp=0.01)": 0.09437,
+   "GPTQ(damp=0.1)": 0.09255
+  }
+ },
+ {
+  "name": "blocks.7.mlp.0",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.06727,
+  "gptq_rel_err": 0.04414,
+  "reduction": 0.3439,
+  "all_errs": {
+   "RTN": 0.06727,
+   "GPTQ(damp=0.01)": 0.04432,
+   "GPTQ(damp=0.1)": 0.04414
+  }
+ },
+ {
+  "name": "blocks.7.mlp.2",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.06321,
+  "gptq_rel_err": 0.04695,
+  "reduction": 0.2573,
+  "all_errs": {
+   "RTN": 0.06321,
+   "GPTQ(damp=0.01)": 0.04822,
+   "GPTQ(damp=0.1)": 0.04695
+  }
+ },
+ {
+  "name": "blocks.8.attn_qkv",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.06145,
+  "gptq_rel_err": 0.05183,
+  "reduction": 0.1565,
+  "all_errs": {
+   "RTN": 0.06145,
+   "GPTQ(damp=0.01)": 0.05197,
+   "GPTQ(damp=0.1)": 0.05183
+  }
+ },
+ {
+  "name": "blocks.8.attn_out",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.109,
+  "gptq_rel_err": 0.08664,
+  "reduction": 0.2051,
+  "all_errs": {
+   "RTN": 0.109,
+   "GPTQ(damp=0.01)": 0.08798,
+   "GPTQ(damp=0.1)": 0.08664
+  }
+ },
+ {
+  "name": "blocks.8.mlp.0",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.06203,
+  "gptq_rel_err": 0.04338,
+  "reduction": 0.3007,
+  "all_errs": {
+   "RTN": 0.06203,
+   "GPTQ(damp=0.01)": 0.04351,
+   "GPTQ(damp=0.1)": 0.04338
+  }
+ },
+ {
+  "name": "blocks.8.mlp.2",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.0738,
+  "gptq_rel_err": 0.04357,
+  "reduction": 0.4096,
+  "all_errs": {
+   "RTN": 0.0738,
+   "GPTQ(damp=0.01)": 0.04464,
+   "GPTQ(damp=0.1)": 0.04357
+  }
+ },
+ {
+  "name": "blocks.9.attn_qkv",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.06597,
+  "gptq_rel_err": 0.05435,
+  "reduction": 0.1761,
+  "all_errs": {
+   "RTN": 0.06597,
+   "GPTQ(damp=0.01)": 0.05458,
+   "GPTQ(damp=0.1)": 0.05435
+  }
+ },
+ {
+  "name": "blocks.9.attn_out",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.10494,
+  "gptq_rel_err": 0.08255,
+  "reduction": 0.2133,
+  "all_errs": {
+   "RTN": 0.10494,
+   "GPTQ(damp=0.01)": 0.08401,
+   "GPTQ(damp=0.1)": 0.08255
+  }
+ },
+ {
+  "name": "blocks.9.mlp.0",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.06448,
+  "gptq_rel_err": 0.04779,
+  "reduction": 0.2589,
+  "all_errs": {
+   "RTN": 0.06448,
+   "GPTQ(damp=0.01)": 0.04822,
+   "GPTQ(damp=0.1)": 0.04779
+  }
+ },
+ {
+  "name": "blocks.9.mlp.2",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.12287,
+  "gptq_rel_err": 0.08608,
+  "reduction": 0.2994,
+  "all_errs": {
+   "RTN": 0.12287,
+   "GPTQ(damp=0.01)": 0.08853,
+   "GPTQ(damp=0.1)": 0.08608
+  }
+ },
+ {
+  "name": "blocks.10.attn_qkv",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.06906,
+  "gptq_rel_err": 0.05793,
+  "reduction": 0.1612,
+  "all_errs": {
+   "RTN": 0.06906,
+   "GPTQ(damp=0.01)": 0.05821,
+   "GPTQ(damp=0.1)": 0.05793
+  }
+ },
+ {
+  "name": "blocks.10.attn_out",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.0899,
+  "gptq_rel_err": 0.07277,
+  "reduction": 0.1905,
+  "all_errs": {
+   "RTN": 0.0899,
+   "GPTQ(damp=0.01)": 0.07468,
+   "GPTQ(damp=0.1)": 0.07277
+  }
+ },
+ {
+  "name": "blocks.10.mlp.0",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.06527,
+  "gptq_rel_err": 0.04557,
+  "reduction": 0.3019,
+  "all_errs": {
+   "RTN": 0.06527,
+   "GPTQ(damp=0.01)": 0.04603,
+   "GPTQ(damp=0.1)": 0.04557
+  }
+ },
+ {
+  "name": "blocks.10.mlp.2",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.10808,
+  "gptq_rel_err": 0.07174,
+  "reduction": 0.3363,
+  "all_errs": {
+   "RTN": 0.10808,
+   "GPTQ(damp=0.01)": 0.0738,
+   "GPTQ(damp=0.1)": 0.07174
+  }
+ },
+ {
+  "name": "blocks.11.attn_qkv",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.06934,
+  "gptq_rel_err": 0.05712,
+  "reduction": 0.1762,
+  "all_errs": {
+   "RTN": 0.06934,
+   "GPTQ(damp=0.01)": 0.05761,
+   "GPTQ(damp=0.1)": 0.05712
+  }
+ },
+ {
+  "name": "blocks.11.attn_out",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.08911,
+  "gptq_rel_err": 0.06483,
+  "reduction": 0.2724,
+  "all_errs": {
+   "RTN": 0.08911,
+   "GPTQ(damp=0.01)": 0.06863,
+   "GPTQ(damp=0.1)": 0.06483
+  }
+ },
+ {
+  "name": "blocks.11.mlp.0",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.07648,
+  "gptq_rel_err": 0.0611,
+  "reduction": 0.2011,
+  "all_errs": {
+   "RTN": 0.07648,
+   "GPTQ(damp=0.01)": 0.06264,
+   "GPTQ(damp=0.1)": 0.0611
+  }
+ },
+ {
+  "name": "blocks.11.mlp.2",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.14927,
+  "gptq_rel_err": 0.08399,
+  "reduction": 0.4373,
+  "all_errs": {
+   "RTN": 0.14927,
+   "GPTQ(damp=0.01)": 0.08784,
+   "GPTQ(damp=0.1)": 0.08399
+  }
+ },
+ {
+  "name": "output_layer.linear",
+  "chosen": "GPTQ(damp=0.1)",
+  "rtn_rel_err": 0.0601,
+  "gptq_rel_err": 0.04219,
+  "reduction": 0.298,
+  "all_errs": {
+   "RTN": 0.0601,
+   "GPTQ(damp=0.01)": 0.04296,
+   "GPTQ(damp=0.1)": 0.04219
+  }
+ }
+]

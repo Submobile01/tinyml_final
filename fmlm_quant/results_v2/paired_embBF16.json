@@ -1,0 +1,282 @@
+[
+ {
+  "variant": "GPTQ-orig",
+  "embed": "bf16",
+  "seed": 1,
+  "steps": 4,
+  "samples": 1024,
+  "gen_ppl": 140.47,
+  "bf16_gen_ppl": 110.68,
+  "loss": 0.26914,
+  "loss_ci": [
+   0.26045,
+   0.27775
+  ],
+  "vs_rec": 0.11599,
+  "vs_rec_ci": [
+   0.10821,
+   0.12381
+  ],
+  "entropy": 5.3969,
+  "entropy_delta": 0.0345,
+  "entropy_delta_ci": [
+   0.03176,
+   0.03728
+  ]
+ },
+ {
+  "variant": "DC+AWQ3+SYM",
+  "embed": "bf16",
+  "seed": 1,
+  "steps": 4,
+  "samples": 1024,
+  "gen_ppl": 125.87,
+  "bf16_gen_ppl": 110.68,
+  "loss": 0.13723,
+  "loss_ci": [
+   0.12953,
+   0.14475
+  ],
+  "vs_gptq": -0.10394,
+  "vs_gptq_ci": [
+   -0.11017,
+   -0.09764
+  ],
+  "entropy": 5.3627,
+  "entropy_delta": 0.0003,
+  "entropy_delta_ci": [
+   -0.00218,
+   0.00272
+  ]
+ },
+ {
+  "variant": "DC+AWQ3+SYM+BC",
+  "embed": "bf16",
+  "seed": 1,
+  "steps": 4,
+  "samples": 1024,
+  "gen_ppl": 125.29,
+  "bf16_gen_ppl": 110.68,
+  "loss": 0.13202,
+  "loss_ci": [
+   0.12472,
+   0.13971
+  ],
+  "vs_gptq": -0.10804,
+  "vs_gptq_ci": [
+   -0.11427,
+   -0.10154
+  ],
+  "vs_rec": -0.00458,
+  "vs_rec_ci": [
+   -0.01111,
+   0.00162
+  ],
+  "entropy": 5.3644,
+  "entropy_delta": 0.002,
+  "entropy_delta_ci": [
+   -0.00052,
+   0.00445
+  ]
+ },
+ {
+  "variant": "GPTQ-orig+BC",
+  "embed": "bf16",
+  "seed": 1,
+  "steps": 4,
+  "samples": 1024,
+  "gen_ppl": 138.65,
+  "bf16_gen_ppl": 110.68,
+  "loss": 0.25266,
+  "loss_ci": [
+   0.24365,
+   0.2614
+  ],
+  "vs_gptq": -0.01299,
+  "vs_gptq_ci": [
+   -0.01944,
+   -0.00645
+  ],
+  "vs_rec": 0.1015,
+  "vs_rec_ci": [
+   0.09378,
+   0.10879
+  ],
+  "entropy": 5.3858,
+  "entropy_delta": 0.0234,
+  "entropy_delta_ci": [
+   0.02066,
+   0.02628
+  ]
+ },
+ {
+  "variant": "HAD+SYM",
+  "embed": "bf16",
+  "seed": 1,
+  "steps": 4,
+  "samples": 1024,
+  "gen_ppl": 212.07,
+  "bf16_gen_ppl": 110.68,
+  "loss": 0.91598,
+  "loss_ci": [
+   0.90091,
+   0.93062
+  ],
+  "vs_gptq": 0.50966,
+  "vs_gptq_ci": [
+   0.49768,
+   0.52199
+  ],
+  "vs_rec": 0.68477,
+  "vs_rec_ci": [
+   0.6716,
+   0.69826
+  ],
+  "entropy": 5.3116,
+  "entropy_delta": -0.0508,
+  "entropy_delta_ci": [
+   -0.05486,
+   -0.04678
+  ]
+ },
+ {
+  "variant": "DC+AWQ3+BR16+SYM",
+  "embed": "bf16",
+  "seed": 1,
+  "steps": 4,
+  "samples": 1024,
+  "gen_ppl": 184.58,
+  "bf16_gen_ppl": 110.68,
+  "loss": 0.66763,
+  "loss_ci": [
+   0.65563,
+   0.67911
+  ],
+  "vs_gptq": 0.31398,
+  "vs_gptq_ci": [
+   0.30422,
+   0.32345
+  ],
+  "vs_rec": 0.46639,
+  "vs_rec_ci": [
+   0.45577,
+   0.47672
+  ],
+  "entropy": 5.4035,
+  "entropy_delta": 0.0411,
+  "entropy_delta_ci": [
+   0.03737,
+   0.04459
+  ]
+ },
+ {
+  "variant": "GPTQ-orig",
+  "embed": "bf16",
+  "seed": 1,
+  "steps": 8,
+  "samples": 1024,
+  "gen_ppl": 121.48,
+  "bf16_gen_ppl": 86.81,
+  "loss": 0.39942,
+  "loss_ci": [
+   0.38811,
+   0.41073
+  ],
+  "vs_rec": 0.20248,
+  "vs_rec_ci": [
+   0.19163,
+   0.2129
+  ],
+  "entropy": 5.4156,
+  "entropy_delta": 0.0549,
+  "entropy_delta_ci": [
+   0.05156,
+   0.05844
+  ]
+ },
+ {
+  "variant": "DC+AWQ3+SYM",
+  "embed": "bf16",
+  "seed": 1,
+  "steps": 8,
+  "samples": 1024,
+  "gen_ppl": 101.03,
+  "bf16_gen_ppl": 86.81,
+  "loss": 0.16377,
+  "loss_ci": [
+   0.15492,
+   0.1727
+  ],
+  "vs_gptq": -0.16839,
+  "vs_gptq_ci": [
+   -0.17553,
+   -0.16081
+  ],
+  "entropy": 5.3675,
+  "entropy_delta": 0.0068,
+  "entropy_delta_ci": [
+   0.00355,
+   0.01003
+  ]
+ },
+ {
+  "variant": "DC+AWQ3+SYM+BC",
+  "embed": "bf16",
+  "seed": 1,
+  "steps": 8,
+  "samples": 1024,
+  "gen_ppl": 98.8,
+  "bf16_gen_ppl": 86.81,
+  "loss": 0.13815,
+  "loss_ci": [
+   0.12997,
+   0.14628
+  ],
+  "vs_gptq": -0.1867,
+  "vs_gptq_ci": [
+   -0.19366,
+   -0.17945
+  ],
+  "vs_rec": -0.02202,
+  "vs_rec_ci": [
+   -0.02988,
+   -0.01408
+  ],
+  "entropy": 5.3624,
+  "entropy_delta": 0.0017,
+  "entropy_delta_ci": [
+   -0.00158,
+   0.00505
+  ]
+ },
+ {
+  "variant": "GPTQ-orig+BC",
+  "embed": "bf16",
+  "seed": 1,
+  "steps": 8,
+  "samples": 1024,
+  "gen_ppl": 116.94,
+  "bf16_gen_ppl": 86.81,
+  "loss": 0.34704,
+  "loss_ci": [
+   0.33609,
+   0.35728
+  ],
+  "vs_gptq": -0.03743,
+  "vs_gptq_ci": [
+   -0.04516,
+   -0.02949
+  ],
+  "vs_rec": 0.15748,
+  "vs_rec_ci": [
+   0.14775,
+   0.16807
+  ],
+  "entropy": 5.3966,
+  "entropy_delta": 0.0359,
+  "entropy_delta_ci": [
+   0.03232,
+   0.03952
+  ]
+ }
+]

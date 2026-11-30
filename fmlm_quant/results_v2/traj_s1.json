@@ -1,0 +1,109 @@
+{
+ "model": "fmlm",
+ "steps": 1,
+ "trajectories": 64,
+ "batch": 16,
+ "embed": "bf16",
+ "variants": {
+  "GPTQ-orig": {
+   "rows": [
+    {
+     "tau": 0.0,
+     "kl": 0.397056,
+     "disagree_local": 0.223663,
+     "disagree_traj": 0.223663,
+     "marg_local": 0.0065685,
+     "marg_traj": 0.0065685,
+     "marg_floor": 0.0312748,
+     "inj_rms": 29.169422,
+     "inj_bias_share": 0.000114,
+     "dev_rms": 0.0,
+     "ref_rms": 1707.363473,
+     "lin_rms": 0.0,
+     "dev_bias_share": null,
+     "amp": null
+    }
+   ],
+   "kl_sum": 0.39706,
+   "marg_local_sum": 0.006568,
+   "cos_adjacent": null,
+   "cos_mean": null,
+   "final_disagree": 0.223663
+  },
+  "GPTQ-orig+BC": {
+   "rows": [
+    {
+     "tau": 0.0,
+     "kl": 0.402125,
+     "disagree_local": 0.222244,
+     "disagree_traj": 0.222244,
+     "marg_local": 0.0059507,
+     "marg_traj": 0.0059507,
+     "marg_floor": 0.0312748,
+     "inj_rms": 29.300543,
+     "inj_bias_share": 0.000105,
+     "dev_rms": 0.0,
+     "ref_rms": 1707.363473,
+     "lin_rms": 0.0,
+     "dev_bias_share": null,
+     "amp": null
+    }
+   ],
+   "kl_sum": 0.40213,
+   "marg_local_sum": 0.005951,
+   "cos_adjacent": null,
+   "cos_mean": null,
+   "final_disagree": 0.222244
+  },
+  "DC+AWQ3+SYM": {
+   "rows": [
+    {
+     "tau": 0.0,
+     "kl": 0.273298,
+     "disagree_local": 0.182465,
+     "disagree_traj": 0.182465,
+     "marg_local": 0.0041109,
+     "marg_traj": 0.0041109,
+     "marg_floor": 0.0312748,
+     "inj_rms": 25.07796,
+     "inj_bias_share": 0.000188,
+     "dev_rms": 0.0,
+     "ref_rms": 1707.363473,
+     "lin_rms": 0.0,
+     "dev_bias_share": null,
+     "amp": null
+    }
+   ],
+   "kl_sum": 0.2733,
+   "marg_local_sum": 0.004111,
+   "cos_adjacent": null,
+   "cos_mean": null,
+   "final_disagree": 0.182465
+  },
+  "DC+AWQ3+SYM+BC": {
+   "rows": [
+    {
+     "tau": 0.0,
+     "kl": 0.267591,
+     "disagree_local": 0.181564,
+     "disagree_traj": 0.181564,
+     "marg_local": 0.0036934,
+     "marg_traj": 0.0036934,
+     "marg_floor": 0.0312748,
+     "inj_rms": 25.025024,
+     "inj_bias_share": 9.4e-05,
+     "dev_rms": 0.0,
+     "ref_rms": 1707.363473,
+     "lin_rms": 0.0,
+     "dev_bias_share": null,
+     "amp": null
+    }
+   ],
+   "kl_sum": 0.26759,
+   "marg_local_sum": 0.003693,
+   "cos_adjacent": null,
+   "cos_mean": null,
+   "final_disagree": 0.181564
+  }
+ }
+}

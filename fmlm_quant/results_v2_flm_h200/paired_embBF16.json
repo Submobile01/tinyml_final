@@ -1,0 +1,112 @@
+[
+ {
+  "variant": "GPTQ-orig",
+  "embed": "bf16",
+  "seed": 1,
+  "steps": 128,
+  "samples": 1024,
+  "gen_ppl": 173.3,
+  "bf16_gen_ppl": 105.52,
+  "loss": 0.64238,
+  "loss_ci": [
+   0.62584,
+   0.65844
+  ],
+  "vs_rec": 0.18353,
+  "vs_rec_ci": [
+   0.1721,
+   0.19563
+  ],
+  "entropy": 5.6777,
+  "entropy_delta": 0.0839,
+  "entropy_delta_ci": [
+   0.07823,
+   0.0895
+  ]
+ },
+ {
+  "variant": "GPTQ-orig+BC",
+  "embed": "bf16",
+  "seed": 1,
+  "steps": 128,
+  "samples": 1024,
+  "gen_ppl": 140.1,
+  "bf16_gen_ppl": 105.52,
+  "loss": 0.32772,
+  "loss_ci": [
+   0.3171,
+   0.33844
+  ],
+  "vs_gptq": -0.19159,
+  "vs_gptq_ci": [
+   -0.19896,
+   -0.18418
+  ],
+  "vs_rec": -0.04322,
+  "vs_rec_ci": [
+   -0.05082,
+   -0.03529
+  ],
+  "entropy": 5.6053,
+  "entropy_delta": 0.0115,
+  "entropy_delta_ci": [
+   0.00771,
+   0.01533
+  ]
+ },
+ {
+  "variant": "DC+AWQ3+SYM",
+  "embed": "bf16",
+  "seed": 1,
+  "steps": 128,
+  "samples": 1024,
+  "gen_ppl": 146.43,
+  "bf16_gen_ppl": 105.52,
+  "loss": 0.38769,
+  "loss_ci": [
+   0.37682,
+   0.39847
+  ],
+  "vs_gptq": -0.15507,
+  "vs_gptq_ci": [
+   -0.16362,
+   -0.14683
+  ],
+  "entropy": 5.6526,
+  "entropy_delta": 0.0588,
+  "entropy_delta_ci": [
+   0.0548,
+   0.06263
+  ]
+ },
+ {
+  "variant": "DC+AWQ3+SYM+BC",
+  "embed": "bf16",
+  "seed": 1,
+  "steps": 128,
+  "samples": 1024,
+  "gen_ppl": 122.39,
+  "bf16_gen_ppl": 105.52,
+  "loss": 0.15991,
+  "loss_ci": [
+   0.15153,
+   0.16886
+  ],
+  "vs_gptq": -0.29377,
+  "vs_gptq_ci": [
+   -0.301,
+   -0.28679
+  ],
+  "vs_rec": -0.16415,
+  "vs_rec_ci": [
+   -0.16979,
+   -0.15807
+  ],
+  "entropy": 5.5832,
+  "entropy_delta": -0.0106,
+  "entropy_delta_ci": [
+   -0.01413,
+   -0.00683
+  ]
+ }
+]

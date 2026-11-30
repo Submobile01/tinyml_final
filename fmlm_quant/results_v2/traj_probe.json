@@ -1,0 +1,339 @@
+{
+ "model": "fmlm",
+ "trajectories": {
+  "8": 16
+ },
+ "times": [
+  0.0,
+  0.125,
+  0.25,
+  0.375,
+  0.5,
+  0.625,
+  0.75,
+  0.875
+ ],
+ "mean_by_type": {
+  "attn_qkv": {
+   "static": 0.1659,
+   "pertime": 0.1722,
+   "moving": 0.0083
+  },
+  "mlp.0": {
+   "static": 0.4599,
+   "pertime": 0.4804,
+   "moving": 0.0373
+  },
+  "output_layer.linear": {
+   "static": 0.0826,
+   "pertime": 0.0966,
+   "moving": 0.0152
+  },
+  "attn_out": {
+   "static": 0.089,
+   "pertime": 0.105,
+   "moving": 0.0177
+  },
+  "mlp.2": {
+   "static": 0.1753,
+   "pertime": 0.1928,
+   "moving": 0.0253
+  }
+ },
+ "layers": [
+  {
+   "layer": "blocks.0.attn_qkv",
+   "static": 0.0132,
+   "pertime": 0.0141,
+   "moving": 0.0009
+  },
+  {
+   "layer": "blocks.0.attn_out",
+   "static": 0.0334,
+   "pertime": 0.0706,
+   "moving": 0.0385
+  },
+  {
+   "layer": "blocks.0.mlp.0",
+   "static": 0.6293,
+   "pertime": 0.6364,
+   "moving": 0.019
+  },
+  {
+   "layer": "blocks.0.mlp.2",
+   "static": 0.7993,
+   "pertime": 0.8125,
+   "moving": 0.0657
+  },
+  {
+   "layer": "blocks.1.attn_qkv",
+   "static": 0.5364,
+   "pertime": 0.546,
+   "moving": 0.0208
+  },
+  {
+   "layer": "blocks.1.attn_out",
+   "static": 0.4361,
+   "pertime": 0.4473,
+   "moving": 0.0198
+  },
+  {
+   "layer": "blocks.1.mlp.0",
+   "static": 0.4612,
+   "pertime": 0.4825,
+   "moving": 0.0394
+  },
+  {
+   "layer": "blocks.1.mlp.2",
+   "static": 0.0649,
+   "pertime": 0.0808,
+   "moving": 0.0169
+  },
+  {
+   "layer": "blocks.2.attn_qkv",
+   "static": 0.162,
+   "pertime": 0.1688,
+   "moving": 0.0081
+  },
+  {
+   "layer": "blocks.2.attn_out",
+   "static": 0.0687,
+   "pertime": 0.0776,
+   "moving": 0.0096
+  },
+  {
+   "layer": "blocks.2.mlp.0",
+   "static": 0.4727,
+   "pertime": 0.4914,
+   "moving": 0.0355
+  },
+  {
+   "layer": "blocks.2.mlp.2",
+   "static": 0.0391,
+   "pertime": 0.0508,
+   "moving": 0.0122
+  },
+  {
+   "layer": "blocks.3.attn_qkv",
+   "static": 0.1064,
+   "pertime": 0.1108,
+   "moving": 0.005
+  },
+  {
+   "layer": "blocks.3.attn_out",
+   "static": 0.0501,
+   "pertime": 0.0562,
+   "moving": 0.0064
+  },
+  {
+   "layer": "blocks.3.mlp.0",
+   "static": 0.755,
+   "pertime": 0.7672,
+   "moving": 0.05
+  },
+  {
+   "layer": "blocks.3.mlp.2",
+   "static": 0.0398,
+   "pertime": 0.0475,
+   "moving": 0.008
+  },
+  {
+   "layer": "blocks.4.attn_qkv",
+   "static": 0.093,
+   "pertime": 0.1001,
+   "moving": 0.0078
+  },
+  {
+   "layer": "blocks.4.attn_out",
+   "static": 0.0488,
+   "pertime": 0.0583,
+   "moving": 0.0099
+  },
+  {
+   "layer": "blocks.4.mlp.0",
+   "static": 0.4703,
+   "pertime": 0.4939,
+   "moving": 0.0446
+  },
+  {
+   "layer": "blocks.4.mlp.2",
+   "static": 0.0642,
+   "pertime": 0.0924,
+   "moving": 0.0301
+  },
+  {
+   "layer": "blocks.5.attn_qkv",
+   "static": 0.1017,
+   "pertime": 0.1083,
+   "moving": 0.0074
+  },
+  {
+   "layer": "blocks.5.attn_out",
+   "static": 0.0533,
+   "pertime": 0.0666,
+   "moving": 0.0141
+  },
+  {
+   "layer": "blocks.5.mlp.0",
+   "static": 0.5115,
+   "pertime": 0.523,
+   "moving": 0.0236
+  },
+  {
+   "layer": "blocks.5.mlp.2",
+   "static": 0.3614,
+   "pertime": 0.3978,
+   "moving": 0.0569
+  },
+  {
+   "layer": "blocks.6.attn_qkv",
+   "static": 0.1073,
+   "pertime": 0.1136,
+   "moving": 0.0071
+  },
+  {
+   "layer": "blocks.6.attn_out",
+   "static": 0.0369,
+   "pertime": 0.0472,
+   "moving": 0.0108
+  },
+  {
+   "layer": "blocks.6.mlp.0",
+   "static": 0.3858,
+   "pertime": 0.4076,
+   "moving": 0.0354
+  },
+  {
+   "layer": "blocks.6.mlp.2",
+   "static": 0.0671,
+   "pertime": 0.0869,
+   "moving": 0.0212
+  },
+  {
+   "layer": "blocks.7.attn_qkv",
+   "static": 0.1063,
+   "pertime": 0.1123,
+   "moving": 0.0067
+  },
+  {
+   "layer": "blocks.7.attn_out",
+   "static": 0.0469,
+   "pertime": 0.0563,
+   "moving": 0.0099
+  },
+  {
+   "layer": "blocks.7.mlp.0",
+   "static": 0.4831,
+   "pertime": 0.4957,
+   "moving": 0.0243
+  },
+  {
+   "layer": "blocks.7.mlp.2",
+   "static": 0.0502,
+   "pertime": 0.0606,
+   "moving": 0.0109
+  },
+  {
+   "layer": "blocks.8.attn_qkv",
+   "static": 0.1279,
+   "pertime": 0.1327,
+   "moving": 0.0054
+  },
+  {
+   "layer": "blocks.8.attn_out",
+   "static": 0.0444,
+   "pertime": 0.0608,
+   "moving": 0.0171
+  },
+  {
+   "layer": "blocks.8.mlp.0",
+   "static": 0.4221,
+   "pertime": 0.4445,
+   "moving": 0.0387
+  },
+  {
+   "layer": "blocks.8.mlp.2",
+   "static": 0.0454,
+   "pertime": 0.053,
+   "moving": 0.0079
+  },
+  {
+   "layer": "blocks.9.attn_qkv",
+   "static": 0.202,
+   "pertime": 0.2076,
+   "moving": 0.0071
+  },
+  {
+   "layer": "blocks.9.attn_out",
+   "static": 0.0601,
+   "pertime": 0.074,
+   "moving": 0.0148
+  },
+  {
+   "layer": "blocks.9.mlp.0",
+   "static": 0.3304,
+   "pertime": 0.3484,
+   "moving": 0.0269
+  },
+  {
+   "layer": "blocks.9.mlp.2",
+   "static": 0.0647,
+   "pertime": 0.0769,
+   "moving": 0.013
+  },
+  {
+   "layer": "blocks.10.attn_qkv",
+   "static": 0.1929,
+   "pertime": 0.1986,
+   "moving": 0.0071
+  },
+  {
+   "layer": "blocks.10.attn_out",
+   "static": 0.078,
+   "pertime": 0.1006,
+   "moving": 0.0245
+  },
+  {
+   "layer": "blocks.10.mlp.0",
+   "static": 0.3237,
+   "pertime": 0.3569,
+   "moving": 0.0492
+  },
+  {
+   "layer": "blocks.10.mlp.2",
+   "static": 0.1665,
+   "pertime": 0.197,
+   "moving": 0.0366
+  },
+  {
+   "layer": "blocks.11.attn_qkv",
+   "static": 0.2417,
+   "pertime": 0.254,
+   "moving": 0.0162
+  },
+  {
+   "layer": "blocks.11.attn_out",
+   "static": 0.1118,
+   "pertime": 0.1442,
+   "moving": 0.0364
+  },
+  {
+   "layer": "blocks.11.mlp.0",
+   "static": 0.2735,
+   "pertime": 0.3177,
+   "moving": 0.0608
+  },
+  {
+   "layer": "blocks.11.mlp.2",
+   "static": 0.3415,
+   "pertime": 0.3575,
+   "moving": 0.0244
+  },
+  {
+   "layer": "output_layer.linear",
+   "static": 0.0826,
+   "pertime": 0.0966,
+   "moving": 0.0152
+  }
+ ]
+}

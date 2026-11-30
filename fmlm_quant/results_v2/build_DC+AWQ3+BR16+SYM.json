@@ -1,0 +1,688 @@
+[
+ {
+  "name": "blocks.0.attn_qkv",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.10436,
+   "GPTQ(Htt)": 0.09711
+  },
+  "diag": {
+   "fp_weights": 0.0737,
+   "continuous_optimum": 0.07363,
+   "weight_error": 0.06333
+  }
+ },
+ {
+  "name": "blocks.0.attn_out",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.16907,
+   "GPTQ(Htt)": 0.16429
+  },
+  "diag": {
+   "fp_weights": 0.15749,
+   "continuous_optimum": 0.15555,
+   "weight_error": 0.04713
+  }
+ },
+ {
+  "name": "blocks.0.mlp.0",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.12016,
+   "GPTQ(Htt)": 0.11487
+  },
+  "diag": {
+   "fp_weights": 0.08504,
+   "continuous_optimum": 0.08477,
+   "weight_error": 0.07748
+  }
+ },
+ {
+  "name": "blocks.0.mlp.2",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.26092,
+   "GPTQ(Htt)": 0.18548
+  },
+  "diag": {
+   "fp_weights": 0.18,
+   "continuous_optimum": 0.12227,
+   "weight_error": 0.04725
+  }
+ },
+ {
+  "name": "blocks.1.attn_qkv",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.30114,
+   "GPTQ(Htt)": 0.29925
+  },
+  "diag": {
+   "fp_weights": 0.29644,
+   "continuous_optimum": 0.22328,
+   "weight_error": 0.04376
+  }
+ },
+ {
+  "name": "blocks.1.attn_out",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.32719,
+   "GPTQ(Htt)": 0.32036
+  },
+  "diag": {
+   "fp_weights": 0.31831,
+   "continuous_optimum": 0.25908,
+   "weight_error": 0.03768
+  }
+ },
+ {
+  "name": "blocks.1.mlp.0",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.22611,
+   "GPTQ(Htt)": 0.22286
+  },
+  "diag": {
+   "fp_weights": 0.21257,
+   "continuous_optimum": 0.17988,
+   "weight_error": 0.06814
+  }
+ },
+ {
+  "name": "blocks.1.mlp.2",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.33916,
+   "GPTQ(Htt)": 0.29711
+  },
+  "diag": {
+   "fp_weights": 0.28945,
+   "continuous_optimum": 0.22618,
+   "weight_error": 0.06918
+  }
+ },
+ {
+  "name": "blocks.2.attn_qkv",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.36285,
+   "GPTQ(Htt)": 0.36121
+  },
+  "diag": {
+   "fp_weights": 0.35985,
+   "continuous_optimum": 0.29826,
+   "weight_error": 0.03634
+  }
+ },
+ {
+  "name": "blocks.2.attn_out",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.44013,
+   "GPTQ(Htt)": 0.43552
+  },
+  "diag": {
+   "fp_weights": 0.43066,
+   "continuous_optimum": 0.35025,
+   "weight_error": 0.06857
+  }
+ },
+ {
+  "name": "blocks.2.mlp.0",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.22673,
+   "GPTQ(Htt)": 0.2238
+  },
+  "diag": {
+   "fp_weights": 0.21427,
+   "continuous_optimum": 0.19689,
+   "weight_error": 0.06568
+  }
+ },
+ {
+  "name": "blocks.2.mlp.2",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.49993,
+   "GPTQ(Htt)": 0.42242
+  },
+  "diag": {
+   "fp_weights": 0.40249,
+   "continuous_optimum": 0.27809,
+   "weight_error": 0.1281
+  }
+ },
+ {
+  "name": "blocks.3.attn_qkv",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.74365,
+   "GPTQ(Htt)": 0.74397
+  },
+  "diag": {
+   "fp_weights": 0.7437,
+   "continuous_optimum": 0.47656,
+   "weight_error": 0.04405
+  }
+ },
+ {
+  "name": "blocks.3.attn_out",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.99845,
+   "GPTQ(Htt)": 0.995
+  },
+  "diag": {
+   "fp_weights": 0.99222,
+   "continuous_optimum": 0.6448,
+   "weight_error": 0.09674
+  }
+ },
+ {
+  "name": "blocks.3.mlp.0",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.54606,
+   "GPTQ(Htt)": 0.545
+  },
+  "diag": {
+   "fp_weights": 0.54245,
+   "continuous_optimum": 0.3996,
+   "weight_error": 0.05925
+  }
+ },
+ {
+  "name": "blocks.3.mlp.2",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.74412,
+   "GPTQ(Htt)": 0.7177
+  },
+  "diag": {
+   "fp_weights": 0.71359,
+   "continuous_optimum": 0.47702,
+   "weight_error": 0.08183
+  }
+ },
+ {
+  "name": "blocks.4.attn_qkv",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.63212,
+   "GPTQ(Htt)": 0.6314
+  },
+  "diag": {
+   "fp_weights": 0.62988,
+   "continuous_optimum": 0.49612,
+   "weight_error": 0.05344
+  }
+ },
+ {
+  "name": "blocks.4.attn_out",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.93179,
+   "GPTQ(Htt)": 0.92703
+  },
+  "diag": {
+   "fp_weights": 0.92382,
+   "continuous_optimum": 0.68268,
+   "weight_error": 0.0947
+  }
+ },
+ {
+  "name": "blocks.4.mlp.0",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.44535,
+   "GPTQ(Htt)": 0.44378
+  },
+  "diag": {
+   "fp_weights": 0.43715,
+   "continuous_optimum": 0.34649,
+   "weight_error": 0.08051
+  }
+ },
+ {
+  "name": "blocks.4.mlp.2",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.57395,
+   "GPTQ(Htt)": 0.56565
+  },
+  "diag": {
+   "fp_weights": 0.56058,
+   "continuous_optimum": 0.47351,
+   "weight_error": 0.08063
+  }
+ },
+ {
+  "name": "blocks.5.attn_qkv",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.55478,
+   "GPTQ(Htt)": 0.55321
+  },
+  "diag": {
+   "fp_weights": 0.54997,
+   "continuous_optimum": 0.46628,
+   "weight_error": 0.06583
+  }
+ },
+ {
+  "name": "blocks.5.attn_out",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.72941,
+   "GPTQ(Htt)": 0.72675
+  },
+  "diag": {
+   "fp_weights": 0.72245,
+   "continuous_optimum": 0.5922,
+   "weight_error": 0.08821
+  }
+ },
+ {
+  "name": "blocks.5.mlp.0",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.54751,
+   "GPTQ(Htt)": 0.5472
+  },
+  "diag": {
+   "fp_weights": 0.54409,
+   "continuous_optimum": 0.4124,
+   "weight_error": 0.06394
+  }
+ },
+ {
+  "name": "blocks.5.mlp.2",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.21397,
+   "GPTQ(Htt)": 0.20076
+  },
+  "diag": {
+   "fp_weights": 0.19929,
+   "continuous_optimum": 0.17094,
+   "weight_error": 0.0271
+  }
+ },
+ {
+  "name": "blocks.6.attn_qkv",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.51501,
+   "GPTQ(Htt)": 0.51317
+  },
+  "diag": {
+   "fp_weights": 0.50972,
+   "continuous_optimum": 0.45913,
+   "weight_error": 0.06435
+  }
+ },
+ {
+  "name": "blocks.6.attn_out",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.6765,
+   "GPTQ(Htt)": 0.67328
+  },
+  "diag": {
+   "fp_weights": 0.66871,
+   "continuous_optimum": 0.58721,
+   "weight_error": 0.08756
+  }
+ },
+ {
+  "name": "blocks.6.mlp.0",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.50451,
+   "GPTQ(Htt)": 0.50269
+  },
+  "diag": {
+   "fp_weights": 0.49889,
+   "continuous_optimum": 0.43108,
+   "weight_error": 0.06559
+  }
+ },
+ {
+  "name": "blocks.6.mlp.2",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.54159,
+   "GPTQ(Htt)": 0.53453
+  },
+  "diag": {
+   "fp_weights": 0.53115,
+   "continuous_optimum": 0.46725,
+   "weight_error": 0.06672
+  }
+ },
+ {
+  "name": "blocks.7.attn_qkv",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.49237,
+   "GPTQ(Htt)": 0.49035
+  },
+  "diag": {
+   "fp_weights": 0.48674,
+   "continuous_optimum": 0.45188,
+   "weight_error": 0.06325
+  }
+ },
+ {
+  "name": "blocks.7.attn_out",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.6878,
+   "GPTQ(Htt)": 0.68257
+  },
+  "diag": {
+   "fp_weights": 0.67795,
+   "continuous_optimum": 0.60936,
+   "weight_error": 0.0884
+  }
+ },
+ {
+  "name": "blocks.7.mlp.0",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.49265,
+   "GPTQ(Htt)": 0.49094
+  },
+  "diag": {
+   "fp_weights": 0.48666,
+   "continuous_optimum": 0.43941,
+   "weight_error": 0.06854
+  }
+ },
+ {
+  "name": "blocks.7.mlp.2",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.35765,
+   "GPTQ(Htt)": 0.35234
+  },
+  "diag": {
+   "fp_weights": 0.35006,
+   "continuous_optimum": 0.31287,
+   "weight_error": 0.04387
+  }
+ },
+ {
+  "name": "blocks.8.attn_qkv",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.50273,
+   "GPTQ(Htt)": 0.50077
+  },
+  "diag": {
+   "fp_weights": 0.49696,
+   "continuous_optimum": 0.46751,
+   "weight_error": 0.0663
+  }
+ },
+ {
+  "name": "blocks.8.attn_out",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.6354,
+   "GPTQ(Htt)": 0.63215
+  },
+  "diag": {
+   "fp_weights": 0.62814,
+   "continuous_optimum": 0.58206,
+   "weight_error": 0.07672
+  }
+ },
+ {
+  "name": "blocks.8.mlp.0",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.48507,
+   "GPTQ(Htt)": 0.48307
+  },
+  "diag": {
+   "fp_weights": 0.47882,
+   "continuous_optimum": 0.4469,
+   "weight_error": 0.06766
+  }
+ },
+ {
+  "name": "blocks.8.mlp.2",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.43259,
+   "GPTQ(Htt)": 0.42619
+  },
+  "diag": {
+   "fp_weights": 0.42464,
+   "continuous_optimum": 0.37598,
+   "weight_error": 0.04065
+  }
+ },
+ {
+  "name": "blocks.9.attn_qkv",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.5021,
+   "GPTQ(Htt)": 0.50022
+  },
+  "diag": {
+   "fp_weights": 0.49653,
+   "continuous_optimum": 0.4712,
+   "weight_error": 0.06532
+  }
+ },
+ {
+  "name": "blocks.9.attn_out",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.59797,
+   "GPTQ(Htt)": 0.59489
+  },
+  "diag": {
+   "fp_weights": 0.5911,
+   "continuous_optimum": 0.55901,
+   "weight_error": 0.07033
+  }
+ },
+ {
+  "name": "blocks.9.mlp.0",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.49908,
+   "GPTQ(Htt)": 0.49698
+  },
+  "diag": {
+   "fp_weights": 0.49296,
+   "continuous_optimum": 0.46425,
+   "weight_error": 0.0673
+  }
+ },
+ {
+  "name": "blocks.9.mlp.2",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.61591,
+   "GPTQ(Htt)": 0.60834
+  },
+  "diag": {
+   "fp_weights": 0.60475,
+   "continuous_optimum": 0.56579,
+   "weight_error": 0.0732
+  }
+ },
+ {
+  "name": "blocks.10.attn_qkv",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.52424,
+   "GPTQ(Htt)": 0.52239
+  },
+  "diag": {
+   "fp_weights": 0.51848,
+   "continuous_optimum": 0.49404,
+   "weight_error": 0.06809
+  }
+ },
+ {
+  "name": "blocks.10.attn_out",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.56544,
+   "GPTQ(Htt)": 0.56263
+  },
+  "diag": {
+   "fp_weights": 0.55927,
+   "continuous_optimum": 0.51725,
+   "weight_error": 0.06562
+  }
+ },
+ {
+  "name": "blocks.10.mlp.0",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.51159,
+   "GPTQ(Htt)": 0.50966
+  },
+  "diag": {
+   "fp_weights": 0.50629,
+   "continuous_optimum": 0.47766,
+   "weight_error": 0.06109
+  }
+ },
+ {
+  "name": "blocks.10.mlp.2",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.52692,
+   "GPTQ(Htt)": 0.51655
+  },
+  "diag": {
+   "fp_weights": 0.51407,
+   "continuous_optimum": 0.47799,
+   "weight_error": 0.05622
+  }
+ },
+ {
+  "name": "blocks.11.attn_qkv",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.53268,
+   "GPTQ(Htt)": 0.53027
+  },
+  "diag": {
+   "fp_weights": 0.52634,
+   "continuous_optimum": 0.50342,
+   "weight_error": 0.06834
+  }
+ },
+ {
+  "name": "blocks.11.attn_out",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.6396,
+   "GPTQ(Htt)": 0.63551
+  },
+  "diag": {
+   "fp_weights": 0.63233,
+   "continuous_optimum": 0.58741,
+   "weight_error": 0.06718
+  }
+ },
+ {
+  "name": "blocks.11.mlp.0",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.51004,
+   "GPTQ(Htt)": 0.50782
+  },
+  "diag": {
+   "fp_weights": 0.50458,
+   "continuous_optimum": 0.47445,
+   "weight_error": 0.05995
+  }
+ },
+ {
+  "name": "blocks.11.mlp.2",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.61881,
+   "GPTQ(Htt)": 0.60077
+  },
+  "diag": {
+   "fp_weights": 0.59781,
+   "continuous_optimum": 0.54863,
+   "weight_error": 0.064
+  }
+ },
+ {
+  "name": "output_layer.linear",
+  "chosen": "GPTQ(Htt)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.43097,
+   "GPTQ(Htt)": 0.42981
+  },
+  "diag": {
+   "fp_weights": 0.42839,
+   "continuous_optimum": 0.35899,
+   "weight_error": 0.03664
+  }
+ }
+]

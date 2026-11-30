@@ -1,0 +1,590 @@
+[
+ {
+  "name": "blocks.0.attn_qkv",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.11968,
+   "GPTQ(Htt)": 0.1164,
+   "GPTQ-asym(lam=0.03)": 0.11569,
+   "GPTQ-asym(lam=0.3)": 0.1161,
+   "GPTQ-asym(lam=3)": 0.11625
+  }
+ },
+ {
+  "name": "blocks.0.attn_out",
+  "chosen": "GPTQ-asym(lam=0.3)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.21699,
+   "GPTQ(Htt)": 0.21353,
+   "GPTQ-asym(lam=0.03)": 0.20838,
+   "GPTQ-asym(lam=0.3)": 0.20805,
+   "GPTQ-asym(lam=3)": 0.20968
+  }
+ },
+ {
+  "name": "blocks.0.mlp.0",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.06718,
+   "GPTQ(Htt)": 0.04933,
+   "GPTQ-asym(lam=0.03)": 0.04561,
+   "GPTQ-asym(lam=0.3)": 0.04686,
+   "GPTQ-asym(lam=3)": 0.04854
+  }
+ },
+ {
+  "name": "blocks.0.mlp.2",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.19396,
+   "GPTQ(Htt)": 0.15718,
+   "GPTQ-asym(lam=0.03)": 0.14903,
+   "GPTQ-asym(lam=0.3)": 0.15029,
+   "GPTQ-asym(lam=3)": 0.15201
+  }
+ },
+ {
+  "name": "blocks.1.attn_qkv",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.08186,
+   "GPTQ(Htt)": 0.07759,
+   "GPTQ-asym(lam=0.03)": 0.07211,
+   "GPTQ-asym(lam=0.3)": 0.07339,
+   "GPTQ-asym(lam=3)": 0.07533
+  }
+ },
+ {
+  "name": "blocks.1.attn_out",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.20981,
+   "GPTQ(Htt)": 0.20159,
+   "GPTQ-asym(lam=0.03)": 0.19527,
+   "GPTQ-asym(lam=0.3)": 0.19667,
+   "GPTQ-asym(lam=3)": 0.19834
+  }
+ },
+ {
+  "name": "blocks.1.mlp.0",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.05542,
+   "GPTQ(Htt)": 0.04968,
+   "GPTQ-asym(lam=0.03)": 0.0471,
+   "GPTQ-asym(lam=0.3)": 0.0476,
+   "GPTQ-asym(lam=3)": 0.04879
+  }
+ },
+ {
+  "name": "blocks.1.mlp.2",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.23673,
+   "GPTQ(Htt)": 0.21344,
+   "GPTQ-asym(lam=0.03)": 0.20399,
+   "GPTQ-asym(lam=0.3)": 0.20504,
+   "GPTQ-asym(lam=3)": 0.20745
+  }
+ },
+ {
+  "name": "blocks.2.attn_qkv",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.1127,
+   "GPTQ(Htt)": 0.10965,
+   "GPTQ-asym(lam=0.03)": 0.10089,
+   "GPTQ-asym(lam=0.3)": 0.10245,
+   "GPTQ-asym(lam=3)": 0.10483
+  }
+ },
+ {
+  "name": "blocks.2.attn_out",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.27667,
+   "GPTQ(Htt)": 0.26934,
+   "GPTQ-asym(lam=0.03)": 0.26001,
+   "GPTQ-asym(lam=0.3)": 0.26113,
+   "GPTQ-asym(lam=3)": 0.26422
+  }
+ },
+ {
+  "name": "blocks.2.mlp.0",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.06078,
+   "GPTQ(Htt)": 0.05466,
+   "GPTQ-asym(lam=0.03)": 0.05232,
+   "GPTQ-asym(lam=0.3)": 0.05272,
+   "GPTQ-asym(lam=3)": 0.05384
+  }
+ },
+ {
+  "name": "blocks.2.mlp.2",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.29281,
+   "GPTQ(Htt)": 0.25442,
+   "GPTQ-asym(lam=0.03)": 0.23927,
+   "GPTQ-asym(lam=0.3)": 0.24063,
+   "GPTQ-asym(lam=3)": 0.2437
+  }
+ },
+ {
+  "name": "blocks.3.attn_qkv",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.19141,
+   "GPTQ(Htt)": 0.1886,
+   "GPTQ-asym(lam=0.03)": 0.17563,
+   "GPTQ-asym(lam=0.3)": 0.17764,
+   "GPTQ-asym(lam=3)": 0.18109
+  }
+ },
+ {
+  "name": "blocks.3.attn_out",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.42711,
+   "GPTQ(Htt)": 0.41936,
+   "GPTQ-asym(lam=0.03)": 0.40094,
+   "GPTQ-asym(lam=0.3)": 0.40338,
+   "GPTQ-asym(lam=3)": 0.41041
+  }
+ },
+ {
+  "name": "blocks.3.mlp.0",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.08278,
+   "GPTQ(Htt)": 0.07418,
+   "GPTQ-asym(lam=0.03)": 0.06902,
+   "GPTQ-asym(lam=0.3)": 0.0705,
+   "GPTQ-asym(lam=3)": 0.07278
+  }
+ },
+ {
+  "name": "blocks.3.mlp.2",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.31832,
+   "GPTQ(Htt)": 0.30182,
+   "GPTQ-asym(lam=0.03)": 0.27029,
+   "GPTQ-asym(lam=0.3)": 0.2729,
+   "GPTQ-asym(lam=3)": 0.2798
+  }
+ },
+ {
+  "name": "blocks.4.attn_qkv",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.18994,
+   "GPTQ(Htt)": 0.18697,
+   "GPTQ-asym(lam=0.03)": 0.17768,
+   "GPTQ-asym(lam=0.3)": 0.179,
+   "GPTQ-asym(lam=3)": 0.18202
+  }
+ },
+ {
+  "name": "blocks.4.attn_out",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.45577,
+   "GPTQ(Htt)": 0.44652,
+   "GPTQ-asym(lam=0.03)": 0.42781,
+   "GPTQ-asym(lam=0.3)": 0.43017,
+   "GPTQ-asym(lam=3)": 0.43806
+  }
+ },
+ {
+  "name": "blocks.4.mlp.0",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.09565,
+   "GPTQ(Htt)": 0.08721,
+   "GPTQ-asym(lam=0.03)": 0.08314,
+   "GPTQ-asym(lam=0.3)": 0.084,
+   "GPTQ-asym(lam=3)": 0.08599
+  }
+ },
+ {
+  "name": "blocks.4.mlp.2",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.33751,
+   "GPTQ(Htt)": 0.32996,
+   "GPTQ-asym(lam=0.03)": 0.317,
+   "GPTQ-asym(lam=0.3)": 0.3183,
+   "GPTQ-asym(lam=3)": 0.32321
+  }
+ },
+ {
+  "name": "blocks.5.attn_qkv",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.19206,
+   "GPTQ(Htt)": 0.1889,
+   "GPTQ-asym(lam=0.03)": 0.18105,
+   "GPTQ-asym(lam=0.3)": 0.18198,
+   "GPTQ-asym(lam=3)": 0.18476
+  }
+ },
+ {
+  "name": "blocks.5.attn_out",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.41101,
+   "GPTQ(Htt)": 0.40475,
+   "GPTQ-asym(lam=0.03)": 0.39541,
+   "GPTQ-asym(lam=0.3)": 0.39613,
+   "GPTQ-asym(lam=3)": 0.39997
+  }
+ },
+ {
+  "name": "blocks.5.mlp.0",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.09157,
+   "GPTQ(Htt)": 0.08652,
+   "GPTQ-asym(lam=0.03)": 0.08258,
+   "GPTQ-asym(lam=0.3)": 0.08344,
+   "GPTQ-asym(lam=3)": 0.08527
+  }
+ },
+ {
+  "name": "blocks.5.mlp.2",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.1668,
+   "GPTQ(Htt)": 0.16161,
+   "GPTQ-asym(lam=0.03)": 0.15733,
+   "GPTQ-asym(lam=0.3)": 0.15785,
+   "GPTQ-asym(lam=3)": 0.15897
+  }
+ },
+ {
+  "name": "blocks.6.attn_qkv",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.20642,
+   "GPTQ(Htt)": 0.20377,
+   "GPTQ-asym(lam=0.03)": 0.19778,
+   "GPTQ-asym(lam=0.3)": 0.19843,
+   "GPTQ-asym(lam=3)": 0.20054
+  }
+ },
+ {
+  "name": "blocks.6.attn_out",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.46395,
+   "GPTQ(Htt)": 0.45889,
+   "GPTQ-asym(lam=0.03)": 0.44164,
+   "GPTQ-asym(lam=0.3)": 0.44292,
+   "GPTQ-asym(lam=3)": 0.44897
+  }
+ },
+ {
+  "name": "blocks.6.mlp.0",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.16861,
+   "GPTQ(Htt)": 0.16243,
+   "GPTQ-asym(lam=0.03)": 0.15567,
+   "GPTQ-asym(lam=0.3)": 0.15666,
+   "GPTQ-asym(lam=3)": 0.15885
+  }
+ },
+ {
+  "name": "blocks.6.mlp.2",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.39247,
+   "GPTQ(Htt)": 0.3861,
+   "GPTQ-asym(lam=0.03)": 0.3575,
+   "GPTQ-asym(lam=0.3)": 0.35808,
+   "GPTQ-asym(lam=3)": 0.36263
+  }
+ },
+ {
+  "name": "blocks.7.attn_qkv",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.22525,
+   "GPTQ(Htt)": 0.22233,
+   "GPTQ-asym(lam=0.03)": 0.21701,
+   "GPTQ-asym(lam=0.3)": 0.21773,
+   "GPTQ-asym(lam=3)": 0.21973
+  }
+ },
+ {
+  "name": "blocks.7.attn_out",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.5348,
+   "GPTQ(Htt)": 0.52728,
+   "GPTQ-asym(lam=0.03)": 0.49097,
+   "GPTQ-asym(lam=0.3)": 0.49488,
+   "GPTQ-asym(lam=3)": 0.50635
+  }
+ },
+ {
+  "name": "blocks.7.mlp.0",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.18224,
+   "GPTQ(Htt)": 0.17501,
+   "GPTQ-asym(lam=0.03)": 0.16718,
+   "GPTQ-asym(lam=0.3)": 0.16864,
+   "GPTQ-asym(lam=3)": 0.17141
+  }
+ },
+ {
+  "name": "blocks.7.mlp.2",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.27734,
+   "GPTQ(Htt)": 0.27387,
+   "GPTQ-asym(lam=0.03)": 0.25709,
+   "GPTQ-asym(lam=0.3)": 0.25713,
+   "GPTQ-asym(lam=3)": 0.25953
+  }
+ },
+ {
+  "name": "blocks.8.attn_qkv",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.24996,
+   "GPTQ(Htt)": 0.24718,
+   "GPTQ-asym(lam=0.03)": 0.24202,
+   "GPTQ-asym(lam=0.3)": 0.24276,
+   "GPTQ-asym(lam=3)": 0.2448
+  }
+ },
+ {
+  "name": "blocks.8.attn_out",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.51288,
+   "GPTQ(Htt)": 0.50868,
+   "GPTQ-asym(lam=0.03)": 0.47895,
+   "GPTQ-asym(lam=0.3)": 0.48066,
+   "GPTQ-asym(lam=3)": 0.49001
+  }
+ },
+ {
+  "name": "blocks.8.mlp.0",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.19381,
+   "GPTQ(Htt)": 0.18768,
+   "GPTQ-asym(lam=0.03)": 0.18191,
+   "GPTQ-asym(lam=0.3)": 0.18294,
+   "GPTQ-asym(lam=3)": 0.18505
+  }
+ },
+ {
+  "name": "blocks.8.mlp.2",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.28928,
+   "GPTQ(Htt)": 0.28415,
+   "GPTQ-asym(lam=0.03)": 0.27337,
+   "GPTQ-asym(lam=0.3)": 0.27341,
+   "GPTQ-asym(lam=3)": 0.27563
+  }
+ },
+ {
+  "name": "blocks.9.attn_qkv",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.27573,
+   "GPTQ(Htt)": 0.27254,
+   "GPTQ-asym(lam=0.03)": 0.26817,
+   "GPTQ-asym(lam=0.3)": 0.26876,
+   "GPTQ-asym(lam=3)": 0.2705
+  }
+ },
+ {
+  "name": "blocks.9.attn_out",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.53937,
+   "GPTQ(Htt)": 0.53455,
+   "GPTQ-asym(lam=0.03)": 0.479,
+   "GPTQ-asym(lam=0.3)": 0.483,
+   "GPTQ-asym(lam=3)": 0.49936
+  }
+ },
+ {
+  "name": "blocks.9.mlp.0",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.22919,
+   "GPTQ(Htt)": 0.22414,
+   "GPTQ-asym(lam=0.03)": 0.21875,
+   "GPTQ-asym(lam=0.3)": 0.21941,
+   "GPTQ-asym(lam=3)": 0.22116
+  }
+ },
+ {
+  "name": "blocks.9.mlp.2",
+  "chosen": "GPTQ-asym(lam=0.3)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.50322,
+   "GPTQ(Htt)": 0.49671,
+   "GPTQ-asym(lam=0.03)": 0.47699,
+   "GPTQ-asym(lam=0.3)": 0.47679,
+   "GPTQ-asym(lam=3)": 0.48061
+  }
+ },
+ {
+  "name": "blocks.10.attn_qkv",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.29616,
+   "GPTQ(Htt)": 0.29305,
+   "GPTQ-asym(lam=0.03)": 0.28899,
+   "GPTQ-asym(lam=0.3)": 0.28957,
+   "GPTQ-asym(lam=3)": 0.29124
+  }
+ },
+ {
+  "name": "blocks.10.attn_out",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.48799,
+   "GPTQ(Htt)": 0.48286,
+   "GPTQ-asym(lam=0.03)": 0.44384,
+   "GPTQ-asym(lam=0.3)": 0.44554,
+   "GPTQ-asym(lam=3)": 0.4558
+  }
+ },
+ {
+  "name": "blocks.10.mlp.0",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.23482,
+   "GPTQ(Htt)": 0.22893,
+   "GPTQ-asym(lam=0.03)": 0.22201,
+   "GPTQ-asym(lam=0.3)": 0.2225,
+   "GPTQ-asym(lam=3)": 0.22426
+  }
+ },
+ {
+  "name": "blocks.10.mlp.2",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.4329,
+   "GPTQ(Htt)": 0.42465,
+   "GPTQ-asym(lam=0.03)": 0.40533,
+   "GPTQ-asym(lam=0.3)": 0.40587,
+   "GPTQ-asym(lam=3)": 0.40954
+  }
+ },
+ {
+  "name": "blocks.11.attn_qkv",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.2889,
+   "GPTQ(Htt)": 0.28519,
+   "GPTQ-asym(lam=0.03)": 0.28198,
+   "GPTQ-asym(lam=0.3)": 0.28261,
+   "GPTQ-asym(lam=3)": 0.28395
+  }
+ },
+ {
+  "name": "blocks.11.attn_out",
+  "chosen": "GPTQ-asym(lam=0.3)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.51075,
+   "GPTQ(Htt)": 0.50319,
+   "GPTQ-asym(lam=0.03)": 0.4867,
+   "GPTQ-asym(lam=0.3)": 0.48316,
+   "GPTQ-asym(lam=3)": 0.48585
+  }
+ },
+ {
+  "name": "blocks.11.mlp.0",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.30127,
+   "GPTQ(Htt)": 0.29443,
+   "GPTQ-asym(lam=0.03)": 0.28904,
+   "GPTQ-asym(lam=0.3)": 0.2899,
+   "GPTQ-asym(lam=3)": 0.29219
+  }
+ },
+ {
+  "name": "blocks.11.mlp.2",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.50228,
+   "GPTQ(Htt)": 0.48092,
+   "GPTQ-asym(lam=0.03)": 0.46627,
+   "GPTQ-asym(lam=0.3)": 0.46929,
+   "GPTQ-asym(lam=3)": 0.4743
+  }
+ },
+ {
+  "name": "output_layer.linear",
+  "chosen": "GPTQ-asym(lam=0.03)",
+  "tokens": 229376,
+  "errs": {
+   "RTN": 0.29009,
+   "GPTQ(Htt)": 0.28147,
+   "GPTQ-asym(lam=0.03)": 0.26671,
+   "GPTQ-asym(lam=0.3)": 0.27295,
+   "GPTQ-asym(lam=3)": 0.27721
+  }
+ }
+]

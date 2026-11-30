@@ -1,0 +1,72 @@
+[
+ {
+  "variant": "BF16",
+  "steps": 128,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 105.62,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.5943,
+  "delta_vs_bf16_mean": 0.0,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": 0.0,
+  "bf16_equiv_steps": null
+ },
+ {
+  "variant": "GPTQ-orig",
+  "steps": 128,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 174.32,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.6854,
+  "delta_vs_bf16_mean": 68.7,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": 0.0911,
+  "bf16_equiv_steps": null
+ },
+ {
+  "variant": "DC+AWQ3+SYM",
+  "steps": 128,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 150.12,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.652,
+  "delta_vs_bf16_mean": 44.51,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": 0.0577,
+  "bf16_equiv_steps": null
+ },
+ {
+  "variant": "DC+AWQ3+SYM+BC",
+  "steps": 128,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 128.8,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.585,
+  "delta_vs_bf16_mean": 23.18,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.0093,
+  "bf16_equiv_steps": null
+ },
+ {
+  "variant": "DC+AWQ3+BR16+SYM",
+  "steps": 128,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 264.61,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.4139,
+  "delta_vs_bf16_mean": 159.0,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.1804,
+  "bf16_equiv_steps": null
+ }
+]
