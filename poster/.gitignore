@@ -1,0 +1,5 @@
+# build outputs and local copies (fonts come from the TeX distribution; see make_figures.py)
+poster.pdf
+poster_preview.png
+figures/*.png
+fonts/

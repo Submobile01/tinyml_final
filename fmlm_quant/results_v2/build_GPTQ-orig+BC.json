@@ -1,0 +1,247 @@
+[
+ {
+  "name": "blocks.0.attn_qkv",
+  "tokens": 229376,
+  "mean_shift": 0.00343
+ },
+ {
+  "name": "blocks.0.attn_out",
+  "tokens": 229376,
+  "mean_shift": 0.0081
+ },
+ {
+  "name": "blocks.0.mlp.0",
+  "tokens": 229376,
+  "mean_shift": 0.00889
+ },
+ {
+  "name": "blocks.0.mlp.2",
+  "tokens": 229376,
+  "mean_shift": 0.03366
+ },
+ {
+  "name": "blocks.1.attn_qkv",
+  "tokens": 229376,
+  "mean_shift": 0.00981
+ },
+ {
+  "name": "blocks.1.attn_out",
+  "tokens": 229376,
+  "mean_shift": 0.02118
+ },
+ {
+  "name": "blocks.1.mlp.0",
+  "tokens": 229376,
+  "mean_shift": 0.00643
+ },
+ {
+  "name": "blocks.1.mlp.2",
+  "tokens": 229376,
+  "mean_shift": 0.01588
+ },
+ {
+  "name": "blocks.2.attn_qkv",
+  "tokens": 229376,
+  "mean_shift": 0.00427
+ },
+ {
+  "name": "blocks.2.attn_out",
+  "tokens": 229376,
+  "mean_shift": 0.02359
+ },
+ {
+  "name": "blocks.2.mlp.0",
+  "tokens": 229376,
+  "mean_shift": 0.00257
+ },
+ {
+  "name": "blocks.2.mlp.2",
+  "tokens": 229376,
+  "mean_shift": 0.01458
+ },
+ {
+  "name": "blocks.3.attn_qkv",
+  "tokens": 229376,
+  "mean_shift": 0.00442
+ },
+ {
+  "name": "blocks.3.attn_out",
+  "tokens": 229376,
+  "mean_shift": 0.03641
+ },
+ {
+  "name": "blocks.3.mlp.0",
+  "tokens": 229376,
+  "mean_shift": 0.00911
+ },
+ {
+  "name": "blocks.3.mlp.2",
+  "tokens": 229376,
+  "mean_shift": 0.0218
+ },
+ {
+  "name": "blocks.4.attn_qkv",
+  "tokens": 229376,
+  "mean_shift": 0.01027
+ },
+ {
+  "name": "blocks.4.attn_out",
+  "tokens": 229376,
+  "mean_shift": 0.03836
+ },
+ {
+  "name": "blocks.4.mlp.0",
+  "tokens": 229376,
+  "mean_shift": 0.00579
+ },
+ {
+  "name": "blocks.4.mlp.2",
+  "tokens": 229376,
+  "mean_shift": 0.01789
+ },
+ {
+  "name": "blocks.5.attn_qkv",
+  "tokens": 229376,
+  "mean_shift": 0.01239
+ },
+ {
+  "name": "blocks.5.attn_out",
+  "tokens": 229376,
+  "mean_shift": 0.0265
+ },
+ {
+  "name": "blocks.5.mlp.0",
+  "tokens": 229376,
+  "mean_shift": 0.00424
+ },
+ {
+  "name": "blocks.5.mlp.2",
+  "tokens": 229376,
+  "mean_shift": 0.00779
+ },
+ {
+  "name": "blocks.6.attn_qkv",
+  "tokens": 229376,
+  "mean_shift": 0.01387
+ },
+ {
+  "name": "blocks.6.attn_out",
+  "tokens": 229376,
+  "mean_shift": 0.05763
+ },
+ {
+  "name": "blocks.6.mlp.0",
+  "tokens": 229376,
+  "mean_shift": 0.01511
+ },
+ {
+  "name": "blocks.6.mlp.2",
+  "tokens": 229376,
+  "mean_shift": 0.02107
+ },
+ {
+  "name": "blocks.7.attn_qkv",
+  "tokens": 229376,
+  "mean_shift": 0.01258
+ },
+ {
+  "name": "blocks.7.attn_out",
+  "tokens": 229376,
+  "mean_shift": 0.10861
+ },
+ {
+  "name": "blocks.7.mlp.0",
+  "tokens": 229376,
+  "mean_shift": 0.02015
+ },
+ {
+  "name": "blocks.7.mlp.2",
+  "tokens": 229376,
+  "mean_shift": 0.0178
+ },
+ {
+  "name": "blocks.8.attn_qkv",
+  "tokens": 229376,
+  "mean_shift": 0.01407
+ },
+ {
+  "name": "blocks.8.attn_out",
+  "tokens": 229376,
+  "mean_shift": 0.07335
+ },
+ {
+  "name": "blocks.8.mlp.0",
+  "tokens": 229376,
+  "mean_shift": 0.01587
+ },
+ {
+  "name": "blocks.8.mlp.2",
+  "tokens": 229376,
+  "mean_shift": 0.02754
+ },
+ {
+  "name": "blocks.9.attn_qkv",
+  "tokens": 229376,
+  "mean_shift": 0.01307
+ },
+ {
+  "name": "blocks.9.attn_out",
+  "tokens": 229376,
+  "mean_shift": 0.08824
+ },
+ {
+  "name": "blocks.9.mlp.0",
+  "tokens": 229376,
+  "mean_shift": 0.02586
+ },
+ {
+  "name": "blocks.9.mlp.2",
+  "tokens": 229376,
+  "mean_shift": 0.05485
+ },
+ {
+  "name": "blocks.10.attn_qkv",
+  "tokens": 229376,
+  "mean_shift": 0.01564
+ },
+ {
+  "name": "blocks.10.attn_out",
+  "tokens": 229376,
+  "mean_shift": 0.09986
+ },
+ {
+  "name": "blocks.10.mlp.0",
+  "tokens": 229376,
+  "mean_shift": 0.03745
+ },
+ {
+  "name": "blocks.10.mlp.2",
+  "tokens": 229376,
+  "mean_shift": 0.04384
+ },
+ {
+  "name": "blocks.11.attn_qkv",
+  "tokens": 229376,
+  "mean_shift": 0.01404
+ },
+ {
+  "name": "blocks.11.attn_out",
+  "tokens": 229376,
+  "mean_shift": 0.13057
+ },
+ {
+  "name": "blocks.11.mlp.0",
+  "tokens": 229376,
+  "mean_shift": 0.02015
+ },
+ {
+  "name": "blocks.11.mlp.2",
+  "tokens": 229376,
+  "mean_shift": 0.03693
+ },
+ {
+  "name": "output_layer.linear",
+  "tokens": 229376,
+  "mean_shift": 0.00871
+ }
+]

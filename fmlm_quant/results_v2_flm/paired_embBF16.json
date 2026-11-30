@@ -1,0 +1,47 @@
+[
+ {
+  "variant": "GPTQ-orig",
+  "embed": "bf16",
+  "seed": 1,
+  "steps": 128,
+  "samples": 1024,
+  "gen_ppl": 172.92,
+  "bf16_gen_ppl": 105.02,
+  "loss": 0.64651,
+  "loss_ci": [
+   0.63122,
+   0.66284
+  ],
+  "entropy": 5.6753,
+  "entropy_delta": 0.0825,
+  "entropy_delta_ci": [
+   0.07765,
+   0.0875
+  ]
+ },
+ {
+  "variant": "DC+AWQ3+SYM+BC",
+  "embed": "bf16",
+  "seed": 1,
+  "steps": 128,
+  "samples": 1024,
+  "gen_ppl": 121.39,
+  "bf16_gen_ppl": 105.02,
+  "loss": 0.15581,
+  "loss_ci": [
+   0.14736,
+   0.16446
+  ],
+  "vs_gptq": -0.29802,
+  "vs_gptq_ci": [
+   -0.30479,
+   -0.29121
+  ],
+  "entropy": 5.5796,
+  "entropy_delta": -0.0131,
+  "entropy_delta_ci": [
+   -0.01639,
+   -0.00961
+  ]
+ }
+]

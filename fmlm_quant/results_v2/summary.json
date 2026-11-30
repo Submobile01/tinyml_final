@@ -1,0 +1,729 @@
+[
+ {
+  "variant": "BF16",
+  "steps": 1,
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "gen_ppl_mean": 168.75,
+  "gen_ppl_sd": 0.64,
+  "entropy_mean": 5.1698,
+  "delta_vs_bf16_mean": 0.0,
+  "delta_vs_bf16_sd": 0.0,
+  "entropy_delta_vs_bf16": 0.0,
+  "bf16_equiv_steps": 1.0
+ },
+ {
+  "variant": "BF16",
+  "steps": 2,
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "gen_ppl_mean": 135.41,
+  "gen_ppl_sd": 0.58,
+  "entropy_mean": 5.2975,
+  "delta_vs_bf16_mean": 0.0,
+  "delta_vs_bf16_sd": 0.0,
+  "entropy_delta_vs_bf16": 0.0,
+  "bf16_equiv_steps": 2.0
+ },
+ {
+  "variant": "BF16",
+  "steps": 4,
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "gen_ppl_mean": 110.7,
+  "gen_ppl_sd": 0.04,
+  "entropy_mean": 5.3614,
+  "delta_vs_bf16_mean": 0.0,
+  "delta_vs_bf16_sd": 0.0,
+  "entropy_delta_vs_bf16": 0.0,
+  "bf16_equiv_steps": 4.0
+ },
+ {
+  "variant": "BF16",
+  "steps": 8,
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "gen_ppl_mean": 86.51,
+  "gen_ppl_sd": 0.49,
+  "entropy_mean": 5.3594,
+  "delta_vs_bf16_mean": 0.0,
+  "delta_vs_bf16_sd": 0.0,
+  "entropy_delta_vs_bf16": 0.0,
+  "bf16_equiv_steps": 8.0
+ },
+ {
+  "variant": "BF16",
+  "steps": 16,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 64.04,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.2976,
+  "delta_vs_bf16_mean": 0.0,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": 0.0,
+  "bf16_equiv_steps": 16.0
+ },
+ {
+  "variant": "EMB-only",
+  "steps": 1,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 162.86,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.148,
+  "delta_vs_bf16_mean": -5.61,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.0201,
+  "bf16_equiv_steps": 1.12
+ },
+ {
+  "variant": "EMB-only",
+  "steps": 2,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 130.28,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.2723,
+  "delta_vs_bf16_mean": -5.45,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.0267,
+  "bf16_equiv_steps": 2.28
+ },
+ {
+  "variant": "EMB-only",
+  "steps": 4,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 105.63,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.3273,
+  "delta_vs_bf16_mean": -5.05,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.0351,
+  "bf16_equiv_steps": 4.56
+ },
+ {
+  "variant": "EMB-only",
+  "steps": 8,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 81.52,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.3141,
+  "delta_vs_bf16_mean": -5.29,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.0465,
+  "bf16_equiv_steps": 9.17
+ },
+ {
+  "variant": "EMB-only",
+  "steps": 16,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 59.92,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.2363,
+  "delta_vs_bf16_mean": -4.11,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.0613,
+  "bf16_equiv_steps": null
+ },
+ {
+  "variant": "RTN",
+  "steps": 4,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 166.27,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.4265,
+  "delta_vs_bf16_mean": 55.59,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": 0.0641,
+  "bf16_equiv_steps": 1.05
+ },
+ {
+  "variant": "GPTQ-orig",
+  "steps": 1,
+  "seeds": [
+   1,
+   2
+  ],
+  "gen_ppl_mean": 180.66,
+  "gen_ppl_sd": 0.65,
+  "entropy_mean": 5.1558,
+  "delta_vs_bf16_mean": 11.68,
+  "delta_vs_bf16_sd": 0.06,
+  "entropy_delta_vs_bf16": -0.0143,
+  "bf16_equiv_steps": null
+ },
+ {
+  "variant": "GPTQ-orig",
+  "steps": 2,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 150.92,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.2836,
+  "delta_vs_bf16_mean": 15.19,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.0154,
+  "bf16_equiv_steps": 1.42
+ },
+ {
+  "variant": "GPTQ-orig",
+  "steps": 4,
+  "seeds": [
+   1,
+   2
+  ],
+  "gen_ppl_mean": 133.61,
+  "gen_ppl_sd": 0.75,
+  "entropy_mean": 5.3607,
+  "delta_vs_bf16_mean": 22.9,
+  "delta_vs_bf16_sd": 0.7,
+  "entropy_delta_vs_bf16": -0.0016,
+  "bf16_equiv_steps": 2.09
+ },
+ {
+  "variant": "GPTQ-orig",
+  "steps": 8,
+  "seeds": [
+   1,
+   2
+  ],
+  "gen_ppl_mean": 111.2,
+  "gen_ppl_sd": 0.29,
+  "entropy_mean": 5.3641,
+  "delta_vs_bf16_mean": 24.83,
+  "delta_vs_bf16_sd": 0.33,
+  "entropy_delta_vs_bf16": 0.0048,
+  "bf16_equiv_steps": 3.94
+ },
+ {
+  "variant": "GPTQ-orig",
+  "steps": 16,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 84.56,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.3055,
+  "delta_vs_bf16_mean": 20.52,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": 0.0079,
+  "bf16_equiv_steps": 8.43
+ },
+ {
+  "variant": "SEQ-sym",
+  "steps": 4,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 132.9,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.3643,
+  "delta_vs_bf16_mean": 22.22,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": 0.0019,
+  "bf16_equiv_steps": 2.13
+ },
+ {
+  "variant": "DC+AWQ3+RTN",
+  "steps": 4,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 139.9,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.3751,
+  "delta_vs_bf16_mean": 29.22,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": 0.0127,
+  "bf16_equiv_steps": 1.8
+ },
+ {
+  "variant": "DC+SYM",
+  "steps": 4,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 124.23,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.3398,
+  "delta_vs_bf16_mean": 13.55,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.0226,
+  "bf16_equiv_steps": 2.69
+ },
+ {
+  "variant": "AWQ3+SYM",
+  "steps": 4,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 129.14,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.3481,
+  "delta_vs_bf16_mean": 18.45,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.0143,
+  "bf16_equiv_steps": 2.35
+ },
+ {
+  "variant": "DC+AWQ3+SYM",
+  "steps": 1,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 175.18,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.1415,
+  "delta_vs_bf16_mean": 6.71,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.0266,
+  "bf16_equiv_steps": null
+ },
+ {
+  "variant": "DC+AWQ3+SYM",
+  "steps": 2,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 142.82,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.2639,
+  "delta_vs_bf16_mean": 7.08,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.0351,
+  "bf16_equiv_steps": 1.69
+ },
+ {
+  "variant": "DC+AWQ3+SYM",
+  "steps": 4,
+  "seeds": [
+   1,
+   2
+  ],
+  "gen_ppl_mean": 119.56,
+  "gen_ppl_sd": 0.13,
+  "entropy_mean": 5.3281,
+  "delta_vs_bf16_mean": 8.85,
+  "delta_vs_bf16_sd": 0.08,
+  "entropy_delta_vs_bf16": -0.0343,
+  "bf16_equiv_steps": 3.07
+ },
+ {
+  "variant": "DC+AWQ3+SYM",
+  "steps": 8,
+  "seeds": [
+   1,
+   2
+  ],
+  "gen_ppl_mean": 94.05,
+  "gen_ppl_sd": 0.15,
+  "entropy_mean": 5.3171,
+  "delta_vs_bf16_mean": 7.68,
+  "delta_vs_bf16_sd": 0.47,
+  "entropy_delta_vs_bf16": -0.0421,
+  "bf16_equiv_steps": 6.32
+ },
+ {
+  "variant": "DC+AWQ3+SYM",
+  "steps": 16,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 68.85,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.2414,
+  "delta_vs_bf16_mean": 4.81,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.0562,
+  "bf16_equiv_steps": 13.54
+ },
+ {
+  "variant": "DC+AWQ3+SYM-c2",
+  "steps": 4,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 118.83,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.3351,
+  "delta_vs_bf16_mean": 8.15,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.0273,
+  "bf16_equiv_steps": 3.13
+ },
+ {
+  "variant": "DC+AWQ3+SYM-c2",
+  "steps": 8,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 94.66,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.3345,
+  "delta_vs_bf16_mean": 7.85,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.0261,
+  "bf16_equiv_steps": 6.21
+ },
+ {
+  "variant": "DC+AWQ3+SYM+BC",
+  "steps": 1,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 177.51,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.1442,
+  "delta_vs_bf16_mean": 9.04,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.0239,
+  "bf16_equiv_steps": null
+ },
+ {
+  "variant": "DC+AWQ3+SYM+BC",
+  "steps": 2,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 143.81,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.2674,
+  "delta_vs_bf16_mean": 8.08,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.0316,
+  "bf16_equiv_steps": 1.65
+ },
+ {
+  "variant": "DC+AWQ3+SYM+BC",
+  "steps": 4,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 119.05,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.3276,
+  "delta_vs_bf16_mean": 8.37,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.0348,
+  "bf16_equiv_steps": 3.11
+ },
+ {
+  "variant": "DC+AWQ3+SYM+BC",
+  "steps": 8,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 93.03,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.319,
+  "delta_vs_bf16_mean": 6.22,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.0416,
+  "bf16_equiv_steps": 6.52
+ },
+ {
+  "variant": "DC+AWQ3+SYM+BC",
+  "steps": 16,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 66.73,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.2376,
+  "delta_vs_bf16_mean": 2.69,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.06,
+  "bf16_equiv_steps": 14.55
+ },
+ {
+  "variant": "GPTQ-orig+BC",
+  "steps": 1,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 180.41,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.1501,
+  "delta_vs_bf16_mean": 11.94,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.018,
+  "bf16_equiv_steps": null
+ },
+ {
+  "variant": "GPTQ-orig+BC",
+  "steps": 2,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 150.31,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.273,
+  "delta_vs_bf16_mean": 14.57,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.026,
+  "bf16_equiv_steps": 1.44
+ },
+ {
+  "variant": "GPTQ-orig+BC",
+  "steps": 4,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 130.29,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.3469,
+  "delta_vs_bf16_mean": 19.61,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.0155,
+  "bf16_equiv_steps": 2.28
+ },
+ {
+  "variant": "GPTQ-orig+BC",
+  "steps": 8,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 107.59,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.3456,
+  "delta_vs_bf16_mean": 20.78,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.015,
+  "bf16_equiv_steps": 4.33
+ },
+ {
+  "variant": "GPTQ-orig+BC",
+  "steps": 16,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 79.68,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.2775,
+  "delta_vs_bf16_mean": 15.64,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.0201,
+  "bf16_equiv_steps": 9.67
+ },
+ {
+  "variant": "HAD+RTN",
+  "steps": 4,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 282.51,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.2751,
+  "delta_vs_bf16_mean": 171.83,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.0873,
+  "bf16_equiv_steps": null
+ },
+ {
+  "variant": "DC+HAD+RTN",
+  "steps": 4,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 264.94,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.1885,
+  "delta_vs_bf16_mean": 154.25,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.1739,
+  "bf16_equiv_steps": null
+ },
+ {
+  "variant": "HAD+SYM",
+  "steps": 4,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 202.73,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.2844,
+  "delta_vs_bf16_mean": 92.05,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.078,
+  "bf16_equiv_steps": null
+ },
+ {
+  "variant": "DC+HAD+SYM",
+  "steps": 4,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 198.68,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.3016,
+  "delta_vs_bf16_mean": 87.99,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.0608,
+  "bf16_equiv_steps": null
+ },
+ {
+  "variant": "BR16+SYM",
+  "steps": 4,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 186.3,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.3772,
+  "delta_vs_bf16_mean": 75.62,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": 0.0148,
+  "bf16_equiv_steps": null
+ },
+ {
+  "variant": "DC+BR16+SYM",
+  "steps": 4,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 183.69,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.3527,
+  "delta_vs_bf16_mean": 73.01,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.0097,
+  "bf16_equiv_steps": null
+ },
+ {
+  "variant": "DC+AWQ3+BR16+SYM",
+  "steps": 1,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 211.47,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.1914,
+  "delta_vs_bf16_mean": 42.99,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": 0.0233,
+  "bf16_equiv_steps": null
+ },
+ {
+  "variant": "DC+AWQ3+BR16+SYM",
+  "steps": 4,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 174.59,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.3674,
+  "delta_vs_bf16_mean": 63.91,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": 0.005,
+  "bf16_equiv_steps": null
+ },
+ {
+  "variant": "DC+AWQ3+BR16+SYM",
+  "steps": 16,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 124.17,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.3462,
+  "delta_vs_bf16_mean": 60.13,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": 0.0486,
+  "bf16_equiv_steps": 2.69
+ },
+ {
+  "variant": "DC+AWQ3+HAD2+SYM",
+  "steps": 4,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 186.16,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.2598,
+  "delta_vs_bf16_mean": 75.48,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.1026,
+  "bf16_equiv_steps": null
+ },
+ {
+  "variant": "GPTQ-orig+scale",
+  "steps": 4,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 121.83,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.3125,
+  "delta_vs_bf16_mean": 11.15,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.0499,
+  "bf16_equiv_steps": 2.88
+ },
+ {
+  "variant": "DC+AWQ3+SYM+scale",
+  "steps": 4,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 109.26,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.2738,
+  "delta_vs_bf16_mean": -1.42,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.0886,
+  "bf16_equiv_steps": 4.15
+ },
+ {
+  "variant": "SEQ-asym",
+  "steps": 4,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 115.71,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.2838,
+  "delta_vs_bf16_mean": 5.03,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.0786,
+  "bf16_equiv_steps": 3.43
+ },
+ {
+  "variant": "SEQ-asym+scale",
+  "steps": 4,
+  "seeds": [
+   1
+  ],
+  "gen_ppl_mean": 110.6,
+  "gen_ppl_sd": null,
+  "entropy_mean": 5.2734,
+  "delta_vs_bf16_mean": -0.08,
+  "delta_vs_bf16_sd": null,
+  "entropy_delta_vs_bf16": -0.089,
+  "bf16_equiv_steps": 4.01
+ }
+]

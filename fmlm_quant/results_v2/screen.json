@@ -1,0 +1,137 @@
+[
+ {
+  "variant": "BF16",
+  "pred_entropy": 1.985,
+  "logit_std_ratio": 1.0
+ },
+ {
+  "variant": "RTN",
+  "kl_1step": 0.84087,
+  "agree_1step": 0.6891,
+  "kl_mid": 0.25811,
+  "agree_mid": 0.8086,
+  "pred_entropy": 2.2122,
+  "logit_std_ratio": 1.0005,
+  "packed_mib": 101.4
+ },
+ {
+  "variant": "GPTQ-orig",
+  "kl_1step": 0.69521,
+  "agree_1step": 0.7201,
+  "kl_mid": 0.18532,
+  "agree_mid": 0.8327,
+  "pred_entropy": 2.2101,
+  "logit_std_ratio": 0.9986,
+  "packed_mib": 101.4
+ },
+ {
+  "variant": "SEQ-sym",
+  "kl_1step": 0.69279,
+  "agree_1step": 0.7212,
+  "kl_mid": 0.18541,
+  "agree_mid": 0.8321,
+  "pred_entropy": 2.1729,
+  "logit_std_ratio": 0.9958,
+  "packed_mib": 101.4
+ },
+ {
+  "variant": "DC+AWQ3+RTN",
+  "kl_1step": 0.68455,
+  "agree_1step": 0.7273,
+  "kl_mid": 0.1514,
+  "agree_mid": 0.8464,
+  "pred_entropy": 2.0931,
+  "logit_std_ratio": 0.9993,
+  "packed_mib": 101.4
+ },
+ {
+  "variant": "DC+SYM",
+  "kl_1step": 0.60168,
+  "agree_1step": 0.7373,
+  "kl_mid": 0.1366,
+  "agree_mid": 0.8521,
+  "pred_entropy": 2.1277,
+  "logit_std_ratio": 0.9986,
+  "packed_mib": 101.4
+ },
+ {
+  "variant": "AWQ3+SYM",
+  "kl_1step": 0.6191,
+  "agree_1step": 0.7369,
+  "kl_mid": 0.13823,
+  "agree_mid": 0.8534,
+  "pred_entropy": 2.1302,
+  "logit_std_ratio": 0.9883,
+  "packed_mib": 101.4
+ },
+ {
+  "variant": "DC+AWQ3+SYM",
+  "kl_1step": 0.58573,
+  "agree_1step": 0.7426,
+  "kl_mid": 0.11405,
+  "agree_mid": 0.8671,
+  "pred_entropy": 2.0681,
+  "logit_std_ratio": 1.0032,
+  "packed_mib": 101.4
+ },
+ {
+  "variant": "DC+AWQ3+SYM-c2",
+  "kl_1step": 0.59875,
+  "agree_1step": 0.7465,
+  "kl_mid": 0.11239,
+  "agree_mid": 0.8669,
+  "pred_entropy": 2.0812,
+  "logit_std_ratio": 0.9895,
+  "packed_mib": 101.4
+ },
+ {
+  "variant": "DC+AWQ3+SYM+BC",
+  "kl_1step": 0.57373,
+  "agree_1step": 0.7509,
+  "kl_mid": 0.10859,
+  "agree_mid": 0.8676,
+  "pred_entropy": 2.1035,
+  "logit_std_ratio": 0.9825,
+  "packed_mib": 101.4
+ },
+ {
+  "variant": "GPTQ-orig+scale",
+  "kl_1step": 0.68329,
+  "agree_1step": 0.7261,
+  "kl_mid": 0.17068,
+  "agree_mid": 0.84,
+  "pred_entropy": 2.2557,
+  "logit_std_ratio": 0.9903,
+  "packed_mib": 101.4
+ },
+ {
+  "variant": "DC+AWQ3+SYM+scale",
+  "kl_1step": 0.57679,
+  "agree_1step": 0.7487,
+  "kl_mid": 0.11145,
+  "agree_mid": 0.8681,
+  "pred_entropy": 2.1392,
+  "logit_std_ratio": 1.001,
+  "packed_mib": 101.4
+ },
+ {
+  "variant": "SEQ-asym",
+  "kl_1step": 0.68366,
+  "agree_1step": 0.722,
+  "kl_mid": 0.17958,
+  "agree_mid": 0.8386,
+  "pred_entropy": 2.2383,
+  "logit_std_ratio": 0.9676,
+  "packed_mib": 101.4
+ },
+ {
+  "variant": "SEQ-asym+scale",
+  "kl_1step": 0.66425,
+  "agree_1step": 0.7292,
+  "kl_mid": 0.16892,
+  "agree_mid": 0.8403,
+  "pred_entropy": 2.2258,
+  "logit_std_ratio": 0.9631,
+  "packed_mib": 101.4
+ }
+]

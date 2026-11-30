@@ -1,0 +1,203 @@
+% Distill First, Quantize Better -- 48 x 36 in poster, three columns.
+% Build:  tectonic -X compile poster.tex   (or xelatex; figures in figures/)
+% Figures: python make_figures.py (charts from the result files); crop_background.py (reproduced figure).
+% Authors are left out until the team fixes the order.
+% Note: give every TikZ text node its size through the node's font= key (not inside the text), and
+% do not put \text labels inside a tcolorbox: XeTeX then sets interword spaces from the wrong size.
+\documentclass{article}
+\usepackage[paperwidth=48in,paperheight=36in,margin=0in]{geometry}
+\usepackage{fontspec}
+% Fira Sans / Fira Math come with the TeX distribution (tectonic bundle, TeX Live fira + firamath, Overleaf)
+\setmainfont{FiraSans}[Extension=.otf, UprightFont=*-Regular, BoldFont=*-SemiBold,
+  ItalicFont=*-Italic, FontFace={b}{n}{*-Bold}, FontFace={eb}{n}{*-ExtraBold}, FontFace={mb}{n}{*-Medium}]
+\usepackage{unicode-math}
+\setmathfont{FiraMath-Regular.otf}
+\usepackage{xcolor,graphicx,tikz,enumitem}
+\usetikzlibrary{calc}
+\usepackage[most]{tcolorbox}
+\usepackage[hidelinks, pdftitle={Distill First, Quantize Better}]{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\definecolor{navy}{HTML}{16324F}
+\definecolor{teal}{HTML}{00876C}
+\definecolor{tealtext}{HTML}{007560}
+\definecolor{ink}{HTML}{1F2A37}
+\definecolor{muted}{HTML}{5B6675}
+\definecolor{rule}{HTML}{D5DCE3}
+\definecolor{panel}{HTML}{F3F6F9}
+\definecolor{teallight}{HTML}{E4F2EE}
+\definecolor{mint}{HTML}{8FE3CF}
+
+\newcommand{\bodytext}{\fontsize{32}{42}\selectfont}
+\newcommand{\smalltext}{\fontsize{26}{33}\selectfont}
+\newcommand{\tinytext}{\fontsize{19.5}{24.5}\selectfont}
+\newcommand{\eb}{\fontseries{eb}\selectfont}
+\newcommand{\bb}{\fontseries{b}\selectfont}
+\newcommand{\mbf}{\fontseries{mb}\selectfont}
+
+% section heading: teal number, navy title, rule
+\newcommand{\sect}[2]{%
+  {\fontsize{54}{62}\selectfont\bb{\color{teal}#1}\hspace{0.5em}{\color{navy}#2}\par}
+  \vspace{0.14in}{\color{teal}\rule{\linewidth}{5pt}}\par\vspace{0.36in}}
+% figure with caption
+\newcommand{\fig}[3][\linewidth]{%
+  {\centering\includegraphics[width=#1]{#2}\par}\vspace{0.1in}
+  {\smalltext\color{muted}#3\par}}
+\newcommand{\figlabel}[1]{{\color{ink}\bb #1}}
+\newtcolorbox{takeaway}{enhanced, sharp corners, colback=teallight, colframe=teal, boxrule=0pt,
+  leftrule=12pt, left=0.3in, right=0.3in, top=0.18in, bottom=0.18in, fontupper=\bodytext\bb\color{navy}}
+\newtcolorbox{panelbox}{enhanced, sharp corners, colback=panel, colframe=panel, boxrule=0pt,
+  left=0.36in, right=0.36in, top=0.26in, bottom=0.26in, fontupper=\smalltext\color{ink}}
+% equation frame: plain \fcolorbox (see the note at the top)
+\newsavebox{\eqsave}
+\newenvironment{eqbox}{\begin{lrbox}{\eqsave}\begin{minipage}{\dimexpr\linewidth-0.3in-4pt\relax}\centering}
+  {\end{minipage}\end{lrbox}\par{\setlength{\fboxsep}{0.15in}\setlength{\fboxrule}{2pt}%
+   \fcolorbox{rule}{white}{\usebox{\eqsave}}}\par}
+\setlist[itemize]{leftmargin=0.85em, label={\color{teal}\textbullet}, itemsep=0.16in, topsep=0.05in, parsep=0pt}
+
+% columns: fixed height, the \vfill between blocks spreads the free space evenly
+\newlength{\colw}\setlength{\colw}{14.667in}
+\newlength{\colh}\setlength{\colh}{26.25in}
+\newcommand{\gap}{\par\vspace{0.3in}}
+\newcommand{\sectgap}{\par\vspace{0.4in}\vfill}
+\newcommand{\column}[1]{\parbox[t][\colh][s]{\colw}{#1}}
+\tikzset{col/.style={anchor=north west, inner sep=0, text width=\colw, font=\bodytext},
+  ref/.style={anchor=north west, inner sep=0, text width=\colw, align=left, text=muted, font=\tinytext}}
+
+\begin{document}
+\bodytext\color{ink}
+\begin{tikzpicture}[remember picture, overlay, x=1in, y=1in]
+  \coordinate (O) at (current page.north west);
+  % ------------------------------------------------------------------ header band
+  \fill[navy] (O) rectangle ++(48, -4.3);
+  \fill[teal] ($(O)+(0,-4.3)$) rectangle ++(48, -0.14);
+  \node[anchor=north west, inner sep=0, text=white, font=\fontsize{124}{130}\selectfont\eb]
+    at ($(O)+(1.1,-0.72)$) {Distill First, Quantize Better};
+  \node[anchor=north west, inner sep=0, text=mint, font=\fontsize{54}{62}\selectfont\mbf]
+    at ($(O)+(1.13,-2.42)$) {Quantization stability in few-step flow language models};
+  \node[anchor=north west, inner sep=0, text=white, font=\fontsize{36}{44}\selectfont]
+    at ($(O)+(1.13,-3.42)$) {{\color{mint}\bb Question:}\enspace does a distilled few-step flow LM tolerate
+     4-bit (NVFP4) quantization better than its many-step teacher?};
+  \node[anchor=north east, inner sep=0, text=white, align=right, font=\fontsize{30}{40}\selectfont]
+    at ($(O)+(46.9,-0.82)$) {{\fontsize{36}{44}\selectfont\mbf MIT 6.5940}\\ TinyML and Efficient AI Computing · Fall 2026};
+
+  % ------------------------------------------------------------------ key numbers strip
+  \fill[panel] ($(O)+(0,-4.44)$) rectangle ++(48, -2.6);
+  \foreach \i/\big/\txt in {
+      0/{7.9\%\,\textcolor{muted}{\fontsize{40}{46}\selectfont\mbf vs}\,44.9\%}/{Gen PPL penalty at NVFP4 W4A4 after centering + scaling: \mbox{4-step} FMLM vs \mbox{128-step} FLM},
+      1/{20.2\%\,\textcolor{muted}{→}\,7.9\%}/{FMLM penalty, GPTQ alone vs + centering + scaling; folded into the model, same kernels},
+      2/{33.6×}/{faster sampling than the \mbox{128-step} teacher at similar BF16 Gen PPL (RTX 4090)},
+      3/{3.1×}/{smaller weights: 106 MiB in NVFP4 vs 328 MiB in BF16}} {
+    \node[anchor=north west, inner sep=0, text width=10.4in, align=left, font=\fontsize{26}{33}\selectfont]
+      at ($(O)+(1.1+\i*11.75,-4.86)$)
+      {{\fontsize{72}{78}\selectfont\eb\color{tealtext}\big}\par\vspace{0.1in}\txt};
+  }
+  \foreach \i in {1,2,3} \draw[rule, line width=2pt] ($(O)+(0.5+\i*11.75,-4.85)$) -- ++(0,-1.95);
+
+  % ================================================================== column 1
+  \node[col] at ($(O)+(1.1,-7.62)$) {\column{%
+    \sect{1}{Distillation meets quantization}
+    Flow LMs generate text by evolving continuous token states over many steps.
+    A distilled \emph{flow map} jumps between distant times, so a few network calls suffice [1, 4].
+    \gap
+    \fig{figures/bg_flm.pdf}{Flow LM and distilled flow-map LM. From [4], Fig.~2.}
+    \sectgap
+    \sect{2}{Fewer calls, smaller quality penalty}
+    Same NVFP4 W4A4 recipes on both models; their BF16 quality is similar.
+    \gap
+    \fig{figures/fig1_flm_vs_fmlm.pdf}{\figlabel{Figure 1.} Gen PPL increase relative to each model's
+      own BF16 run. 1,024 samples, seed 1; paired 95\% bootstrap intervals.}
+    \gap
+    \begin{takeaway}After centering + scaling: 7.9\% penalty for FMLM vs 44.9\% for FLM,
+      with 32× fewer network evaluations.\end{takeaway}
+    }};
+
+  % ================================================================== column 2
+  \node[col] at ($(O)+(16.667,-7.62)$) {\column{%
+    \sect{3}{Center and scale before quantizing}
+    The output error of a quantized layer $y = Wu + b$ has two parts:
+    \par\vspace{0.26in}
+    \begin{eqbox}
+      $\displaystyle \hat y - y \;\approx\;
+        \underbrace{\Delta W\,u}_{\substack{\text{weight error}\\ \text{(GPTQ [3])}}}
+        \;+\;
+        \underbrace{W\,\Delta u}_{\substack{\text{activation error}\\ \text{(centering + scaling)}}}$
+    \end{eqbox}
+    \par\vspace{0.26in}
+    NVFP4 shares one scale per 16 channels, so offset or oversized channels waste it.
+    Remove the channel means $\mu$ and equalize scales $D = \mathrm{diag}(s)$ without changing
+    the output [2, 5, 6]:
+    \par\vspace{0.26in}
+    \begin{eqbox}
+      $\displaystyle y \;=\;
+        \underbrace{(WD)}_{\substack{\text{rescaled}\\ \text{weights}}}\;
+        \underbrace{D^{-1}(u - \mu)}_{\substack{\text{centered and}\\ \text{scaled input}}}
+        \;\;+\;\;
+        \underbrace{(b + W\mu)}_{\substack{\text{bias}\\ \text{compensation}}}$
+    \end{eqbox}
+    \par\vspace{0.26in}
+    $\mu$, $D^{-1}$ and $W\mu$ fold into LayerNorm, adaLN and the bias: nothing extra at inference.
+    \sectgap
+    \fig{figures/fig2_ablation.pdf}{\figlabel{Figure 2.} Four-step FMLM ablation. ``+'' rows extend
+      sequential GPTQ; 95\% intervals.}
+    \gap
+    \begin{takeaway}Centering and scaling drive the gain, not sequential GPTQ.\end{takeaway}
+    \sectgap
+    \begin{panelbox}
+      {\bb\color{navy} Calibration.} One fixed transform for all steps, fit on activations from
+      several sampling times; timestep-specific GPTQ did not help.\par\vspace{0.1in}
+      {\bb\color{navy} Embedding.} Quantizing it to $E_Q$ needs a matching noise covariance,
+      $C_Q^{\mathrm{T}} C_Q = E_Q^{\mathrm{T}} E_Q$.\par\vspace{0.1in}
+      {\bb\color{navy} Bias.} An extra empirical bias correction lowered Gen PPL but narrowed
+      vocabulary coverage, so it is excluded.
+    \end{panelbox}
+    }};
+
+  % ================================================================== column 3
+  \node[col] at ($(O)+(32.233,-7.62)$) {\column{%
+    \sect{4}{The gain persists across steps}
+    \fig{figures/fig3_steps.pdf}{\figlabel{Figure 3.} FMLM Gen PPL penalty vs sampling steps;
+      1,024 samples per setting, seed 1; shaded: 95\% intervals.}
+    \gap
+    \begin{takeaway}One time-independent transformation keeps the penalty near 8\% from
+      4 to 16 steps.\end{takeaway}
+    \sectgap
+    \sect{5}{Memory and latency}
+    \fig{figures/fig4_efficiency.pdf}{\figlabel{Figure 4.} Left: BF16 sampling on one RTX 4090, batch 32,
+      same inference stack for both models. Right: deployed weights of the best model.}
+    \gap
+    \begin{itemize}
+      \item 4-step FMLM: 12.4 ms per sample vs 416 ms for 128-step FLM, at similar BF16 Gen PPL.
+      \item FP4 GEMMs need Blackwell. With the same NVFP4 kernels an RTX PRO 4500 ran 4 steps in
+        14.0 vs 15.1 ms (BF16): at 170M parameters, 4 bits mainly saves memory.
+    \end{itemize}
+    \sectgap
+    \begin{panelbox}
+      {\bb\color{navy} Setup.} FLM-B / FMLM-B on OpenWebText ($\sim$170M parameters); Gen PPL under
+      GPT-2 Large, 1,024 samples, paired noise; simulated NVFP4 W4A4, adaLN and time embeddings in
+      BF16.\par\vspace{0.1in}
+      {\bb\color{navy} Scope.} One model size and one generation seed; intervals exclude
+      calibration randomness.
+    \end{panelbox}
+    }};
+
+  % ------------------------------------------------------------------ footer: references
+  \draw[rule, line width=2pt] ($(O)+(1.1,-34.32)$) -- ++(45.8,0);
+  \node[ref] at ($(O)+(1.1,-34.5)$) {[1] N.\,M. Boffi, M.\,S. Albergo, E. Vanden-Eijnden. Flow map matching
+    with stochastic interpolants: a mathematical framework for consistency models. arXiv:2406.07507, 2025.\par
+    [2] N. Ding, J. Han, Y. Tian, C. Xu, K. Han, Y. Tang. Post-training quantization for diffusion
+    transformer via hierarchical timestep grouping. arXiv:2503.06930, 2025.};
+  \node[ref] at ($(O)+(16.667,-34.5)$) {[3] E. Frantar, S. Ashkboos, T. Hoefler, D. Alistarh. GPTQ: accurate
+    post-training quantization for generative pre-trained transformers. arXiv:2210.17323, 2023.\par
+    [4] C. Lee, J. Yoo, M. Agarwal, S. Shah, J. Huang, A. Raghunathan, S. Hong, N.\,M. Boffi, J. Kim.
+    Flow map language models: one-step language modeling via continuous denoising. arXiv:2602.16813, 2026.};
+  \node[ref] at ($(O)+(32.233,-34.5)$) {[5] J. Lin, J. Tang, H. Tang, S. Yang, W.-M. Chen, W.-C. Wang,
+    G. Xiao, X. Dang, C. Gan, S. Han. AWQ: activation-aware weight quantization for LLM compression and
+    acceleration. MLSys 2024.\par
+    [6] X. Wei, Y. Zhang, Y. Li, X. Zhang, R. Gong, J. Guo, X. Liu. Outlier suppression+: accurate
+    quantization of LLMs by equivalent and optimal shifting and scaling. arXiv:2304.09145, 2023.
+    \quad{\color{ink}\bb Code:} [repository URL to add]};
+\end{tikzpicture}
+\end{document}

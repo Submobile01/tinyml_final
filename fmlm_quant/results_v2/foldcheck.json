@@ -1,0 +1,53 @@
+[
+ {
+  "variant": "DC+SYM",
+  "fp_original_vs_folded": {
+   "kl": 0.000554,
+   "agree": 0.9891
+  },
+  "quantised": {
+   "kl_1step": 0.60168,
+   "agree_1step": 0.7373,
+   "kl_mid": 0.1366,
+   "agree_mid": 0.8521
+  },
+  "quantised_vs_perturbed": {
+   "kl": 0.08949,
+   "agree": 0.877
+  }
+ },
+ {
+  "variant": "AWQ3+SYM",
+  "fp_original_vs_folded": {
+   "kl": 0.000557,
+   "agree": 0.9886
+  },
+  "quantised": {
+   "kl_1step": 0.6191,
+   "agree_1step": 0.7369,
+   "kl_mid": 0.13823,
+   "agree_mid": 0.8534
+  },
+  "quantised_vs_perturbed": {
+   "kl": 0.1114,
+   "agree": 0.8678
+  }
+ },
+ {
+  "variant": "DC+AWQ3+SYM",
+  "fp_original_vs_folded": {
+   "kl": 0.000634,
+   "agree": 0.9882
+  },
+  "quantised": {
+   "kl_1step": 0.58573,
+   "agree_1step": 0.7426,
+   "kl_mid": 0.11405,
+   "agree_mid": 0.8671
+  },
+  "quantised_vs_perturbed": {
+   "kl": 0.079416,
+   "agree": 0.8846
+  }
+ }
+]
