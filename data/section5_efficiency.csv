@@ -1,0 +1,5 @@
+gpu,model,steps,variant,batch,ms_per_sample,weight_mib,gen_ppl,samples,seed
+RTX 4090,FLM-B,128,BF16,32,416.389,,,,
+RTX 4090,FMLM-B,4,BF16,32,12.399,,,,
+RTX PRO 4500,FMLM-B,4,BF16,32,15.239,328.4,110.939,1024,1
+RTX PRO 4500,FMLM-B,4,DC+AWQ3+SYM,32,14.224,106.2,119.136,1024,1

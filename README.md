@@ -1,75 +1,46 @@
-# TinyML final project: ELF quantization
+# Distill First, Quantize Better
 
-Reproduce ELF-B text generation, then measure how quantization changes quality,
-model size, GPU memory, and latency. The unquantized baseline is complete;
-quantization experiments are next.
+**MIT 6.5940 · TinyML and Efficient AI Computing · Group 3 · Fall 2026**
 
-## Baseline result
+[Project poster](poster/poster.pdf) · [Results](data/) · [Reproduce the experiments](experiments/README.md)
 
-| Metric | Published ELF-B | Reproduced |
-|---|---:|---:|
-| Generative perplexity (GPT-2 Large) | 24.1 | **24.5387** |
-| Mean unigram entropy | 5.15 | **5.1615** |
+Can a four-step flow language model retain its quality at 4 bits? We center and scale activations before NVFP4 quantization, then fold the transformation into the model so it adds no inference steps. On FMLM-B, this cuts the generative perplexity penalty **from 20.2% to 7.9%** compared with GPTQ alone.
 
-1,000 samples; seed 42; 1,024-token sequences; 32-step SDE; gamma 1.5;
-self-conditioning guidance 3. FP32 weights with BF16 autocast, generation batch
-size 4, evaluation batch size 1, on an RTX 3070 Ti Laptop GPU (8 GB).
-These results closely match the published row; they are not bit-for-bit identical.
-Saved configuration and metrics: [results/baseline](results/baseline/).
+| What we measured | Result |
+| --- | --- |
+| **Quality at 4 bits** | With the same quantization method, Gen PPL rose **7.9%** for the four-step student and **44.9%** for the 128-step teacher, each relative to its BF16 baseline. |
+| **Sampling speed** | Four-step FMLM-B sampled **33.6× faster** than 128-step FLM-B at comparable BF16 quality, taking 12.4 vs 416.4 ms per sample. |
+| **Deployment** | NVFP4 made FMLM-B weights **3.1× smaller** (328 → 106 MiB). With real FP4 kernels, the Gen PPL penalty was **7.4%** and sampling took 14.2 vs 15.2 ms in BF16. |
 
-## Setup (Windows PowerShell)
+## Guide to the poster
 
-Run commands from this repository's root. Use Python 3.12 and an NVIDIA GPU.
-If `.venv-inference` is already set up, skip installation.
+| Section | What it shows | Code | Data | Figure |
+| --- | --- | --- | --- | --- |
+| **1 · Distillation meets quantization** | How a flow map skips intermediate steps | [Model](experiments/fq/model.py) · [Sampler](experiments/fq/sampler.py) | [Lee et al., Fig. 2](https://arxiv.org/abs/2602.16813) | [Overview](poster/figures/overview.pdf) |
+| **2 · Fewer calls, smaller quality penalty** | The teacher and student under the same two NVFP4 recipes | [FLM](experiments/jobs_v2/v2_flm.py) · [FMLM](experiments/jobs_v2/v2_run.py) | [Comparison](data/section2_comparison.csv) | [Fig. 1](poster/figures/fig1_comparison.pdf) |
+| **3 · Center and scale before quantizing** | How centering and scaling each contribute to the gain | [Folding](experiments/fq/fold.py) · [Sequential GPTQ](experiments/fq/gptq_aa.py) | [Ablation](data/section3_ablation.csv) | [Fig. 2](poster/figures/fig2_ablation.pdf) |
+| **4 · The gain persists across steps** | One transformation keeps the penalty near 8% across 4, 8 and 16 steps | [Step sweep](experiments/jobs_v2/v2_run.py) · [Scoring](experiments/fq/genppl.py) | [1–16 steps](data/section4_steps.csv) | [Fig. 3](poster/figures/fig3_steps.pdf) |
+| **5 · Memory and latency** | Sampling time, deployed weights and real FP4 inference | [Benchmark](experiments/jobs_v2/benchmark.py) · [Kernels](experiments/fq/nvfp4.py) | [Efficiency](data/section5_efficiency.csv) | [Fig. 4](poster/figures/fig4_efficiency.pdf) |
 
-```powershell
-py -3.12 -m venv .venv-inference
-.\.venv-inference\Scripts\Activate.ps1
+## Code availability
+
+The [experiment code](experiments/) covers calibration, quantization, sampling, GPT-2 Large evaluation and deployment. Our final method is `DC+AWQ3+SYM`. The [reproduction guide](experiments/README.md) lists the commands and model checkpoints.
+
+## Data availability
+
+The [four CSV files](data/) contain every plotted result. Figures 1–3 report Gen PPL relative to BF16 with paired 95% bootstrap intervals over 1,024 samples per setting. Figure 4 uses batch 32. The Section 1 illustration is adapted from [Lee et al.](https://arxiv.org/abs/2602.16813).
+
+To redraw all four charts from the repository root on a CPU, run
+
+```bash
+python -m pip install matplotlib
+python poster/make_figures.py
 ```
 
-Install a CUDA-enabled PyTorch build compatible with your driver using the
-[official installer](https://pytorch.org/get-started/locally/), then:
+The [plotting script](poster/make_figures.py) writes vector PDFs to `poster/build/`.
 
-```powershell
-python -m pip install -r ELF/requirements-evaluation.txt
-python -c "import torch; print(torch.__version__); assert torch.cuda.is_available()"
-python ELF/scripts/download_checkpoint.py
-python ELF/scripts/download_evaluator.py
-```
+## Poster
 
-Downloads are cached under `.cache/`. The ELF checkpoint is about 837 MB and
-GPT-2 Large weights are about 3.25 GB. No training dataset or API key is needed.
-The recorded environment is in [ELF/evaluation-environment.json](ELF/evaluation-environment.json).
-The original local environment reused PyTorch from `dno`; a fresh installation
-does not need that environment.
+[Download PDF](poster/poster.pdf) · [LaTeX source](poster/poster.tex)
 
-## Run
-
-```powershell
-.\run-inference.ps1                  # Generate one sample
-.\run-reproduction.ps1 -Samples 5    # Short generation + evaluation check
-.\run-reproduction.ps1               # Full 1,000-sample baseline
-```
-
-Each reproduction run creates `ELF/outputs/elf_b_owt_.../` containing
-`samples.jsonl`, `run.json`, and `ppl_metrics.jsonl`. To score an existing run:
-
-```powershell
-.\run-evaluation.ps1 -InputFile ELF/outputs/<run-folder>/samples.jsonl
-```
-
-For quantization comparisons, keep the checkpoint, seed, sampler, sample count,
-batch sizes, and evaluator fixed. Compare perplexity and entropy together;
-lower perplexity alone does not establish better text quality.
-See [evaluation details](ELF/EVALUATION.md) for the full protocol.
-
-## Source and repository contents
-
-Based on the official [ELF PyTorch implementation](https://github.com/lillian039/ELF/tree/pytorch_elf),
-upstream commit `b29d8833609e9ab7f67cd9da39435ac5cea04837`.
-Retain the upstream [MIT license](ELF/LICENSE).
-
-Commit source, launchers, dependency files, documentation, and `results/`.
-Environments, downloaded weights, caches, and generated `outputs/` are ignored.
-`ELF/` is included as ordinary source in this repository, not a submodule.
-Its upstream Git history was backed up separately before creating the project repository.
+[![Group 3 poster for Distill First, Quantize Better. Click to open the full-resolution PDF.](poster/preview.png)](poster/poster.pdf)

@@ -1,1 +1,0 @@
-{"input": "C:\\Study\\TinyML\\final_project\\ELF\\outputs\\elf_b_owt_32steps_seed42_20261111_141530_951\\samples.jsonl", "ppl_model": "C:\\Study\\TinyML\\final_project\\.cache\\models\\gpt2-large", "num_samples": 1000, "ppl": 24.538701328926717, "mean_entropy": 5.161481852531433}

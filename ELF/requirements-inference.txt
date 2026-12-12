@@ -1,7 +1,0 @@
-# Install CUDA PyTorch separately; this is the minimal smoke-inference environment.
-numpy==1.26.4
-PyYAML==6.0.2
-einops==0.8.0
-transformers==4.44.2
-huggingface-hub>=0.23.2,<1.0
-sentencepiece>=0.2.0

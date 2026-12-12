@@ -1,0 +1,5 @@
+model,steps,variant,seed,samples,bf16_gen_ppl,gen_ppl,penalty_pct,ci_low_pct,ci_high_pct
+FLM-B,128,GPTQ-orig,1,1024,105.52,176.07,66.866,65.277,68.387
+FLM-B,128,DC+AWQ3+SYM,1,1024,105.52,152.92,44.924,43.614,46.258
+FMLM-B,4,GPTQ-orig,1,1024,110.68,133.08,20.238,19.359,21.052
+FMLM-B,4,DC+AWQ3+SYM,1,1024,110.68,119.47,7.942,7.176,8.676

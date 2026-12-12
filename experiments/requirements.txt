@@ -1,0 +1,7 @@
+einops
+huggingface_hub>=0.34,<1
+numpy
+safetensors
+scipy
+transformers==4.57.3
+pytest
