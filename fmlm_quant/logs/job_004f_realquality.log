@@ -1,0 +1,112 @@
+F:\fmlm_quant\.venv\Lib\site-packages\triton\knobs.py:524: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[16:41:01] [real:BF16+flex+compile] steps=1 GenPPL=170.16 entropy=5.176 32.3 ms/sample peak=3.926GB
+[16:42:32] [real:BF16+flex+compile] steps=4 GenPPL=111.11 entropy=5.363 25.2 ms/sample peak=5.546GB
+[16:45:04] [real:W8A8-FP8+flex+compile] steps=1 GenPPL=168.68 entropy=5.161 41.7 ms/sample peak=4.162GB
+[16:46:43] [real:W8A8-FP8+flex+compile] steps=4 GenPPL=111.89 entropy=5.357 31.3 ms/sample peak=5.398GB
+Traceback (most recent call last):
+  File "F:\fmlm_quant\jobs\done\job_004f_realquality.py", line 28, in <module>
+    m = deploy(base, **kw).to("cuda").eval()
+        ~~~~~~^^^^^^^^^^^^
+  File "F:\fmlm_quant\fq\deploy.py", line 35, in deploy
+    set_module(m, name, _make(body, get_module(m, name)))
+                        ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\fmlm_quant\fq\deploy.py", line 23, in _make
+    return NVFP4Linear(lin.weight, lin.bias)
+  File "F:\fmlm_quant\fq\nvfp4.py", line 80, in __init__
+    wq, ws, wg = quant_nvfp4(Wp)
+                 ~~~~~~~~~~~^^^^
+  File "F:\fmlm_quant\fq\nvfp4.py", line 65, in quant_nvfp4
+    packed, bs = _CODES_FN(xf, g)
+                 ~~~~~~~~~^^^^^^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_dynamo\eval_frame.py", line 1278, in compile_wrapper
+    raise e.remove_dynamo_frames() from None  # see TORCHDYNAMO_VERBOSE=1
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\compile_fx.py", line 1192, in _compile_fx_inner
+    raise InductorError(e, currentframe()).with_traceback(
+        e.__traceback__
+    ) from None
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\compile_fx.py", line 1169, in _compile_fx_inner
+    mb_compiled_graph = fx_codegen_and_compile(
+        gm,
+    ...<3 lines>...
+        **graph_kwargs,
+    )
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\compile_fx.py", line 2001, in fx_codegen_and_compile
+    return scheme.codegen_and_compile(gm, example_inputs, inputs_to_check, graph_kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\compile_fx.py", line 1749, in codegen_and_compile
+    compiled_module = graph.compile_to_module()
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\graph.py", line 3060, in compile_to_module
+    return self._compile_to_module()
+           ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\graph.py", line 3066, in _compile_to_module
+    self.codegen_with_cpp_wrapper() if self.cpp_wrapper else self.codegen()
+                                                             ~~~~~~~~~~~~^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\graph.py", line 3002, in codegen
+    self.scheduler.codegen()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\scheduler.py", line 10015, in codegen
+    self._codegen_partitions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\scheduler.py", line 10167, in _codegen_partitions
+    self._codegen(partition)
+    ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\scheduler.py", line 10363, in _codegen
+    self.get_backend(device).codegen_node(node)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\codegen\cpp.py", line 5904, in codegen_node
+    self.codegen_outer_loop_node(node)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\codegen\cpp.py", line 5875, in codegen_outer_loop_node
+    if not try_outer_loop_fusion_with_local_buf(node):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\codegen\cpp.py", line 5824, in try_outer_loop_fusion_with_local_buf
+    cpp_kernel_proxy = self.kernel_proxy_cls(kernel_group)
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\codegen\cpp.py", line 4396, in __init__
+    self.picked_vec_isa: cpu_vec_isa.VecISA = cpu_vec_isa.pick_vec_isa()
+                                              ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\cpu_vec_isa.py", line 675, in pick_vec_isa
+    _valid_vec_isa_list: list[VecISA] = valid_vec_isa_list()
+                                        ~~~~~~~~~~~~~~~~~~^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\cpu_vec_isa.py", line 662, in valid_vec_isa_list
+    isa_list.extend(
+    ~~~~~~~~~~~~~~~^
+        isa
+        ^^^
+        for isa in supported_vec_isa_list
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        if all(flag in _cpu_supported_x86_isa for flag in str(isa).split()) and isa
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\cpu_vec_isa.py", line 665, in <genexpr>
+    if all(flag in _cpu_supported_x86_isa for flag in str(isa).split()) and isa
+                                                                            ^^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\cpu_vec_isa.py", line 402, in __bool__
+    if super().__bool__():
+       ~~~~~~~~~~~~~~~~^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\cpu_vec_isa.py", line 342, in __bool__
+    if super().__bool__():
+       ~~~~~~~~~~~~~~~~^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\cpu_vec_isa.py", line 232, in __bool__
+    return self.__bool__impl(config.cpp.vec_isa_ok)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\cpu_vec_isa.py", line 242, in __bool__impl
+    return self.check_build(VecISA._avx_code)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\cpu_vec_isa.py", line 196, in check_build
+    extra=_get_isa_dry_compile_fingerprint(self.build_arch_flags()),
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\cpu_vec_isa.py", line 30, in _get_isa_dry_compile_fingerprint
+    compiler_info = get_compiler_version_info(get_cpp_compiler())
+                                              ~~~~~~~~~~~~~~~~^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\cpp_builder.py", line 428, in get_cpp_compiler
+    check_compiler_exist_windows(compiler)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\cpp_builder.py", line 185, in check_compiler_exist_windows
+    raise exc.InvalidCxxCompiler(compiler) from e
+torch._inductor.exc.InductorError: InvalidCxxCompiler: Compiler: cl is not found.
+
+Set TORCHDYNAMO_VERBOSE=1 for the internal stack trace (please do this especially if you're reporting a bug to PyTorch). For even more developer context, set TORCH_LOGS="+dynamo"
+

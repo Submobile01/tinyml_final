@@ -1,0 +1,17 @@
+[22:53:05] $ git --version
+[22:53:05]   git version 2.54.0.windows.1
+[22:53:05] $ git config --get credential.helper
+[22:53:05] credential helper: manager
+[22:53:05] $ git clone https://github.com/Submobile01/tinyml_final.git F:\fmlm_quant\_git\tinyml_final
+[22:53:11]   Cloning into 'F:\fmlm_quant\_git\tinyml_final'...
+[22:53:11] $ git ls-remote --heads origin fmlm-quantization
+[22:53:12] $ git checkout -b fmlm-quantization
+[22:53:13]   Switched to a new branch 'fmlm-quantization'
+[22:53:13] $ git ls-tree --name-only HEAD
+[22:53:13]   .gitignore
+[22:53:13]   ELF
+[22:53:13]   README.md
+[22:53:13]   results
+[22:53:13]   run-evaluation.ps1
+[22:53:13]   run-inference.ps1
+[22:53:13]   run-reproduction.ps1

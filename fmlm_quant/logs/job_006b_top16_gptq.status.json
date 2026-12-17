@@ -1,0 +1,13 @@
+{
+ "job": "job_006b_top16_gptq",
+ "start": "2026-11-17T19:13:38",
+ "state": "ok",
+ "cmd": [
+  "F:\\fmlm_quant\\.venv\\Scripts\\python.exe",
+  "-u",
+  "F:\\fmlm_quant\\jobs\\done\\job_006b_top16_gptq.py"
+ ],
+ "rc": 0,
+ "end": "2026-11-17T19:27:11",
+ "seconds": 812.7
+}

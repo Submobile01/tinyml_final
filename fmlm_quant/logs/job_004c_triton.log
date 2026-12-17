@@ -1,0 +1,13 @@
+[16:21:21] pip install triton-windows rc= 0
+[16:21:21] Collecting triton-windows
+  Downloading triton_windows-3.9.0.post30-cp312-abi3-win_amd64.whl.metadata (1.1 kB)
+Downloading triton_windows-3.9.0.post30-cp312-abi3-win_amd64.whl (73.2 MB)
+Installing collected packages: triton-windows
+Successfully installed triton-windows-3.9.0.post30
+ 
+[16:22:47] TRITON_RESULT {"triton": "3.9.0", "compile_simple": true, "flex_rel_err_vs_custom": 0.0030636810697615147, "attn_ms_custom": 8.072540001012385, "attn_ms_flex": 0.28332999936537817, "compiled_trunk_rel_diff": 0.06782659143209457, "trunk_ms_eager_b16": 254.59792999899943, "trunk_ms_compiled_b16": 82.62695000157692}
+
+[16:22:47] F:\fmlm_quant\.venv\Lib\site-packages\triton\knobs.py:524: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+
+[16:22:47] TRITON_DONE {'triton': '3.9.0', 'compile_simple': True, 'flex_rel_err_vs_custom': 0.0030636810697615147, 'attn_ms_custom': 8.072540001012385, 'attn_ms_flex': 0.28332999936537817, 'compiled_trunk_rel_diff': 0.06782659143209457, 'trunk_ms_eager_b16': 254.59792999899943, 'trunk_ms_compiled_b16': 82.62695000157692}

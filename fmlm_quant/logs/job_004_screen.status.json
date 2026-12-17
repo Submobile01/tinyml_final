@@ -1,0 +1,13 @@
+{
+ "job": "job_004_screen",
+ "start": "2026-11-17T16:18:06",
+ "state": "ok",
+ "cmd": [
+  "F:\\fmlm_quant\\.venv\\Scripts\\python.exe",
+  "-u",
+  "F:\\fmlm_quant\\jobs\\done\\job_004_screen.py"
+ ],
+ "rc": 0,
+ "end": "2026-11-17T16:21:00",
+ "seconds": 174.2
+}

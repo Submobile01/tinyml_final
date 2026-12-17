@@ -1,0 +1,13 @@
+{
+ "job": "job_004e_bench",
+ "start": "2026-11-17T16:29:41",
+ "state": "failed",
+ "cmd": [
+  "F:\\fmlm_quant\\.venv\\Scripts\\python.exe",
+  "-u",
+  "F:\\fmlm_quant\\jobs\\done\\job_004e_bench.py"
+ ],
+ "rc": 1,
+ "end": "2026-11-17T16:38:28",
+ "seconds": 526.5
+}

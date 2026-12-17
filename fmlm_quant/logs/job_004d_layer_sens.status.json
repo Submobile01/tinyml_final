@@ -1,0 +1,13 @@
+{
+ "job": "job_004d_layer_sens",
+ "start": "2026-11-17T16:27:45",
+ "state": "ok",
+ "cmd": [
+  "F:\\fmlm_quant\\.venv\\Scripts\\python.exe",
+  "-u",
+  "F:\\fmlm_quant\\jobs\\done\\job_004d_layer_sens.py"
+ ],
+ "rc": 0,
+ "end": "2026-11-17T16:29:41",
+ "seconds": 116.1
+}

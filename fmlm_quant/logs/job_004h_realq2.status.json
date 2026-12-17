@@ -1,0 +1,13 @@
+{
+ "job": "job_004h_realq2",
+ "start": "2026-11-17T16:57:17",
+ "state": "ok",
+ "cmd": [
+  "F:\\fmlm_quant\\.venv\\Scripts\\python.exe",
+  "-u",
+  "F:\\fmlm_quant\\jobs\\done\\job_004h_realq2.py"
+ ],
+ "rc": 0,
+ "end": "2026-11-17T17:12:18",
+ "seconds": 900.8
+}

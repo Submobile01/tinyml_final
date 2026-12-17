@@ -1,0 +1,802 @@
+{
+ "blocks.0.attn_qkv": {
+  "K": 768,
+  "absmax_max": 4.8913,
+  "absmax_median": 0.69545,
+  "outlier_ratio": 7.03,
+  "top8_channels": [
+   41,
+   235,
+   17,
+   194,
+   757,
+   197,
+   691,
+   537
+  ]
+ },
+ "blocks.0.attn_out": {
+  "K": 768,
+  "absmax_max": 7.9062,
+  "absmax_median": 2.64062,
+  "outlier_ratio": 2.99,
+  "top8_channels": [
+   451,
+   221,
+   467,
+   542,
+   485,
+   521,
+   449,
+   55
+  ]
+ },
+ "blocks.0.mlp.0": {
+  "K": 768,
+  "absmax_max": 5.3437,
+  "absmax_median": 0.7753,
+  "outlier_ratio": 6.89,
+  "top8_channels": [
+   162,
+   698,
+   6,
+   41,
+   305,
+   398,
+   436,
+   465
+  ]
+ },
+ "blocks.0.mlp.2": {
+  "K": 3072,
+  "absmax_max": 11.25,
+  "absmax_median": 1.44531,
+  "outlier_ratio": 7.78,
+  "top8_channels": [
+   1630,
+   2887,
+   108,
+   2940,
+   128,
+   1309,
+   2865,
+   1526
+  ]
+ },
+ "blocks.1.attn_qkv": {
+  "K": 768,
+  "absmax_max": 4.1794,
+  "absmax_median": 0.49786,
+  "outlier_ratio": 8.39,
+  "top8_channels": [
+   365,
+   527,
+   520,
+   5,
+   41,
+   33,
+   317,
+   572
+  ]
+ },
+ "blocks.1.attn_out": {
+  "K": 768,
+  "absmax_max": 16.0,
+  "absmax_median": 4.90625,
+  "outlier_ratio": 3.26,
+  "top8_channels": [
+   204,
+   213,
+   197,
+   253,
+   207,
+   76,
+   224,
+   701
+  ]
+ },
+ "blocks.1.mlp.0": {
+  "K": 768,
+  "absmax_max": 3.3933,
+  "absmax_median": 0.78503,
+  "outlier_ratio": 4.32,
+  "top8_channels": [
+   599,
+   755,
+   548,
+   697,
+   41,
+   75,
+   520,
+   465
+  ]
+ },
+ "blocks.1.mlp.2": {
+  "K": 3072,
+  "absmax_max": 17.5,
+  "absmax_median": 1.23438,
+  "outlier_ratio": 14.18,
+  "top8_channels": [
+   1044,
+   2181,
+   2950,
+   1021,
+   2302,
+   1031,
+   1735,
+   1596
+  ]
+ },
+ "blocks.2.attn_qkv": {
+  "K": 768,
+  "absmax_max": 6.065,
+  "absmax_median": 0.52403,
+  "outlier_ratio": 11.57,
+  "top8_channels": [
+   575,
+   540,
+   465,
+   555,
+   228,
+   329,
+   190,
+   244
+  ]
+ },
+ "blocks.2.attn_out": {
+  "K": 768,
+  "absmax_max": 20.125,
+  "absmax_median": 5.1875,
+  "outlier_ratio": 3.88,
+  "top8_channels": [
+   732,
+   69,
+   22,
+   599,
+   636,
+   621,
+   10,
+   602
+  ]
+ },
+ "blocks.2.mlp.0": {
+  "K": 768,
+  "absmax_max": 4.2511,
+  "absmax_median": 0.98675,
+  "outlier_ratio": 4.31,
+  "top8_channels": [
+   694,
+   152,
+   548,
+   572,
+   250,
+   302,
+   518,
+   697
+  ]
+ },
+ "blocks.2.mlp.2": {
+  "K": 3072,
+  "absmax_max": 20.625,
+  "absmax_median": 2.51562,
+  "outlier_ratio": 8.2,
+  "top8_channels": [
+   1514,
+   2139,
+   158,
+   1678,
+   1036,
+   16,
+   233,
+   1598
+  ]
+ },
+ "blocks.3.attn_qkv": {
+  "K": 768,
+  "absmax_max": 6.4584,
+  "absmax_median": 0.5377,
+  "outlier_ratio": 12.01,
+  "top8_channels": [
+   540,
+   389,
+   520,
+   335,
+   289,
+   171,
+   670,
+   572
+  ]
+ },
+ "blocks.3.attn_out": {
+  "K": 768,
+  "absmax_max": 24.75,
+  "absmax_median": 8.5,
+  "outlier_ratio": 2.91,
+  "top8_channels": [
+   157,
+   400,
+   182,
+   29,
+   557,
+   498,
+   559,
+   553
+  ]
+ },
+ "blocks.3.mlp.0": {
+  "K": 768,
+  "absmax_max": 6.2228,
+  "absmax_median": 0.67368,
+  "outlier_ratio": 9.24,
+  "top8_channels": [
+   41,
+   302,
+   152,
+   599,
+   572,
+   335,
+   389,
+   540
+  ]
+ },
+ "blocks.3.mlp.2": {
+  "K": 3072,
+  "absmax_max": 25.5,
+  "absmax_median": 0.55469,
+  "outlier_ratio": 45.97,
+  "top8_channels": [
+   1172,
+   2975,
+   1613,
+   2753,
+   1706,
+   3,
+   2325,
+   325
+  ]
+ },
+ "blocks.4.attn_qkv": {
+  "K": 768,
+  "absmax_max": 6.4892,
+  "absmax_median": 0.73032,
+  "outlier_ratio": 8.89,
+  "top8_channels": [
+   389,
+   335,
+   540,
+   152,
+   520,
+   289,
+   329,
+   527
+  ]
+ },
+ "blocks.4.attn_out": {
+  "K": 768,
+  "absmax_max": 21.5,
+  "absmax_median": 8.4375,
+  "outlier_ratio": 2.55,
+  "top8_channels": [
+   724,
+   201,
+   109,
+   216,
+   729,
+   104,
+   250,
+   207
+  ]
+ },
+ "blocks.4.mlp.0": {
+  "K": 768,
+  "absmax_max": 7.1445,
+  "absmax_median": 1.13411,
+  "outlier_ratio": 6.3,
+  "top8_channels": [
+   41,
+   335,
+   572,
+   152,
+   520,
+   389,
+   53,
+   465
+  ]
+ },
+ "blocks.4.mlp.2": {
+  "K": 3072,
+  "absmax_max": 47.5,
+  "absmax_median": 4.53125,
+  "outlier_ratio": 10.48,
+  "top8_channels": [
+   149,
+   2835,
+   732,
+   2081,
+   1609,
+   474,
+   1148,
+   2701
+  ]
+ },
+ "blocks.5.attn_qkv": {
+  "K": 768,
+  "absmax_max": 8.9376,
+  "absmax_median": 1.16865,
+  "outlier_ratio": 7.65,
+  "top8_channels": [
+   335,
+   41,
+   389,
+   4,
+   520,
+   329,
+   527,
+   289
+  ]
+ },
+ "blocks.5.attn_out": {
+  "K": 768,
+  "absmax_max": 18.875,
+  "absmax_median": 8.9375,
+  "outlier_ratio": 2.11,
+  "top8_channels": [
+   463,
+   652,
+   362,
+   735,
+   13,
+   376,
+   705,
+   328
+  ]
+ },
+ "blocks.5.mlp.0": {
+  "K": 768,
+  "absmax_max": 125.6138,
+  "absmax_median": 10.91569,
+  "outlier_ratio": 11.51,
+  "top8_channels": [
+   335,
+   41,
+   4,
+   152,
+   389,
+   520,
+   540,
+   302
+  ]
+ },
+ "blocks.5.mlp.2": {
+  "K": 3072,
+  "absmax_max": 692.0,
+  "absmax_median": 78.0,
+  "outlier_ratio": 8.87,
+  "top8_channels": [
+   2299,
+   1636,
+   1576,
+   1857,
+   1239,
+   318,
+   1697,
+   305
+  ]
+ },
+ "blocks.6.attn_qkv": {
+  "K": 768,
+  "absmax_max": 14.6515,
+  "absmax_median": 1.30562,
+  "outlier_ratio": 11.22,
+  "top8_channels": [
+   335,
+   41,
+   4,
+   389,
+   152,
+   329,
+   190,
+   224
+  ]
+ },
+ "blocks.6.attn_out": {
+  "K": 768,
+  "absmax_max": 27.75,
+  "absmax_median": 10.6875,
+  "outlier_ratio": 2.6,
+  "top8_channels": [
+   423,
+   441,
+   489,
+   458,
+   552,
+   570,
+   481,
+   410
+  ]
+ },
+ "blocks.6.mlp.0": {
+  "K": 768,
+  "absmax_max": 8.1395,
+  "absmax_median": 0.53327,
+  "outlier_ratio": 15.26,
+  "top8_channels": [
+   335,
+   41,
+   420,
+   4,
+   389,
+   152,
+   533,
+   572
+  ]
+ },
+ "blocks.6.mlp.2": {
+  "K": 3072,
+  "absmax_max": 28.875,
+  "absmax_median": 3.53125,
+  "outlier_ratio": 8.18,
+  "top8_channels": [
+   1588,
+   42,
+   2450,
+   1852,
+   2734,
+   2091,
+   998,
+   135
+  ]
+ },
+ "blocks.7.attn_qkv": {
+  "K": 768,
+  "absmax_max": 10.7526,
+  "absmax_median": 1.4434,
+  "outlier_ratio": 7.45,
+  "top8_channels": [
+   335,
+   41,
+   4,
+   224,
+   540,
+   279,
+   389,
+   332
+  ]
+ },
+ "blocks.7.attn_out": {
+  "K": 768,
+  "absmax_max": 22.125,
+  "absmax_median": 8.375,
+  "outlier_ratio": 2.64,
+  "top8_channels": [
+   139,
+   493,
+   473,
+   157,
+   146,
+   358,
+   349,
+   179
+  ]
+ },
+ "blocks.7.mlp.0": {
+  "K": 768,
+  "absmax_max": 10.9382,
+  "absmax_median": 0.59766,
+  "outlier_ratio": 18.3,
+  "top8_channels": [
+   335,
+   41,
+   420,
+   152,
+   4,
+   533,
+   520,
+   389
+  ]
+ },
+ "blocks.7.mlp.2": {
+  "K": 3072,
+  "absmax_max": 75.5,
+  "absmax_median": 3.45312,
+  "outlier_ratio": 21.86,
+  "top8_channels": [
+   2792,
+   2157,
+   1189,
+   2611,
+   2710,
+   1303,
+   1581,
+   569
+  ]
+ },
+ "blocks.8.attn_qkv": {
+  "K": 768,
+  "absmax_max": 9.8043,
+  "absmax_median": 1.63142,
+  "outlier_ratio": 6.01,
+  "top8_channels": [
+   335,
+   4,
+   41,
+   56,
+   224,
+   446,
+   389,
+   524
+  ]
+ },
+ "blocks.8.attn_out": {
+  "K": 768,
+  "absmax_max": 18.25,
+  "absmax_median": 6.5,
+  "outlier_ratio": 2.81,
+  "top8_channels": [
+   567,
+   261,
+   528,
+   557,
+   266,
+   529,
+   143,
+   566
+  ]
+ },
+ "blocks.8.mlp.0": {
+  "K": 768,
+  "absmax_max": 14.88,
+  "absmax_median": 0.60536,
+  "outlier_ratio": 24.58,
+  "top8_channels": [
+   335,
+   41,
+   81,
+   420,
+   4,
+   389,
+   152,
+   533
+  ]
+ },
+ "blocks.8.mlp.2": {
+  "K": 3072,
+  "absmax_max": 94.0,
+  "absmax_median": 3.70312,
+  "outlier_ratio": 25.38,
+  "top8_channels": [
+   155,
+   1733,
+   659,
+   1578,
+   771,
+   1226,
+   1961,
+   1435
+  ]
+ },
+ "blocks.9.attn_qkv": {
+  "K": 768,
+  "absmax_max": 9.224,
+  "absmax_median": 1.95504,
+  "outlier_ratio": 4.72,
+  "top8_channels": [
+   335,
+   4,
+   41,
+   9,
+   171,
+   332,
+   16,
+   446
+  ]
+ },
+ "blocks.9.attn_out": {
+  "K": 768,
+  "absmax_max": 23.125,
+  "absmax_median": 10.1875,
+  "outlier_ratio": 2.27,
+  "top8_channels": [
+   612,
+   326,
+   348,
+   509,
+   609,
+   398,
+   397,
+   499
+  ]
+ },
+ "blocks.9.mlp.0": {
+  "K": 768,
+  "absmax_max": 13.5286,
+  "absmax_median": 0.59409,
+  "outlier_ratio": 22.77,
+  "top8_channels": [
+   335,
+   41,
+   4,
+   152,
+   573,
+   384,
+   623,
+   533
+  ]
+ },
+ "blocks.9.mlp.2": {
+  "K": 3072,
+  "absmax_max": 22.625,
+  "absmax_median": 3.5625,
+  "outlier_ratio": 6.35,
+  "top8_channels": [
+   808,
+   2031,
+   2381,
+   1142,
+   2531,
+   59,
+   357,
+   2340
+  ]
+ },
+ "blocks.10.attn_qkv": {
+  "K": 768,
+  "absmax_max": 10.8386,
+  "absmax_median": 2.18066,
+  "outlier_ratio": 4.97,
+  "top8_channels": [
+   335,
+   4,
+   41,
+   332,
+   540,
+   171,
+   16,
+   302
+  ]
+ },
+ "blocks.10.attn_out": {
+  "K": 768,
+  "absmax_max": 27.5,
+  "absmax_median": 9.0625,
+  "outlier_ratio": 3.03,
+  "top8_channels": [
+   567,
+   514,
+   560,
+   531,
+   338,
+   574,
+   561,
+   563
+  ]
+ },
+ "blocks.10.mlp.0": {
+  "K": 768,
+  "absmax_max": 12.0468,
+  "absmax_median": 0.54565,
+  "outlier_ratio": 22.08,
+  "top8_channels": [
+   335,
+   41,
+   4,
+   287,
+   572,
+   540,
+   152,
+   533
+  ]
+ },
+ "blocks.10.mlp.2": {
+  "K": 3072,
+  "absmax_max": 15.5,
+  "absmax_median": 3.15625,
+  "outlier_ratio": 4.91,
+  "top8_channels": [
+   1062,
+   2049,
+   1375,
+   914,
+   1770,
+   2613,
+   1983,
+   424
+  ]
+ },
+ "blocks.11.attn_qkv": {
+  "K": 768,
+  "absmax_max": 12.8984,
+  "absmax_median": 2.03576,
+  "outlier_ratio": 6.34,
+  "top8_channels": [
+   335,
+   4,
+   41,
+   540,
+   623,
+   520,
+   332,
+   320
+  ]
+ },
+ "blocks.11.attn_out": {
+  "K": 768,
+  "absmax_max": 27.875,
+  "absmax_median": 9.8125,
+  "outlier_ratio": 2.84,
+  "top8_channels": [
+   352,
+   307,
+   333,
+   383,
+   384,
+   77,
+   272,
+   349
+  ]
+ },
+ "blocks.11.mlp.0": {
+  "K": 768,
+  "absmax_max": 5.3405,
+  "absmax_median": 0.30775,
+  "outlier_ratio": 17.35,
+  "top8_channels": [
+   335,
+   623,
+   41,
+   223,
+   389,
+   3,
+   4,
+   153
+  ]
+ },
+ "blocks.11.mlp.2": {
+  "K": 3072,
+  "absmax_max": 10.625,
+  "absmax_median": 1.96875,
+  "outlier_ratio": 5.4,
+  "top8_channels": [
+   1608,
+   358,
+   2406,
+   2204,
+   1697,
+   2168,
+   612,
+   3011
+  ]
+ },
+ "output_layer.linear": {
+  "K": 768,
+  "absmax_max": 112.8412,
+  "absmax_median": 2.20243,
+  "outlier_ratio": 51.23,
+  "top8_channels": [
+   389,
+   623,
+   335,
+   436,
+   3,
+   223,
+   153,
+   385
+  ]
+ },
+ "vocab_embed": {
+  "K": 50258,
+  "absmax_max": 1.0,
+  "absmax_median": 0.00271,
+  "outlier_ratio": 369.28,
+  "top8_channels": [
+   198,
+   251,
+   284,
+   257,
+   13,
+   340,
+   247,
+   11
+  ]
+ }
+}

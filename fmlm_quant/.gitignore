@@ -1,0 +1,18 @@
+# Python environment, model downloads and caches
+.venv/
+.cache/
+__pycache__/
+*.pyc
+
+# Large or regenerable artifacts
+*.pt
+*.safetensors
+
+# Runner control files and local publishing scratch
+jobs/done/
+jobs/KILL
+jobs/STOP
+_git/
+_publish/
+fmlm_quant_*.zip
+_release/

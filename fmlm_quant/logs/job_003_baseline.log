@@ -1,0 +1,10 @@
+[15:51:52] [bf16_faithful] steps=1 GenPPL=169.58 entropy=5.169 20.5 ms/sample peak=11.326GB
+[15:53:49] [bf16_faithful] steps=2 GenPPL=136.22 entropy=5.297 47.4 ms/sample peak=20.532GB
+[15:56:37] [bf16_faithful] steps=4 GenPPL=111.92 entropy=5.362 97.2 ms/sample peak=20.532GB
+[16:01:09] [bf16_faithful] steps=8 GenPPL=86.53 entropy=5.357 198.8 ms/sample peak=20.532GB
+[16:02:36] [bf16_fast] steps=1 GenPPL=169.68 entropy=5.174 18.1 ms/sample peak=5.839GB
+[16:04:26] [bf16_fast] steps=2 GenPPL=135.56 entropy=5.295 40.8 ms/sample peak=6.409GB
+[16:07:03] [bf16_fast] steps=4 GenPPL=110.86 entropy=5.362 86.4 ms/sample peak=6.409GB
+[16:11:04] [bf16_fast] steps=8 GenPPL=85.86 entropy=5.359 170.4 ms/sample peak=6.409GB
+[16:18:04] [bf16_fast] steps=16 GenPPL=63.86 entropy=5.295 345.5 ms/sample peak=6.41GB
+[16:18:04] BASELINE_DONE

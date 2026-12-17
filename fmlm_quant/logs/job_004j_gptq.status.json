@@ -1,0 +1,13 @@
+{
+ "job": "job_004j_gptq",
+ "start": "2026-11-17T17:47:21",
+ "state": "killed",
+ "cmd": [
+  "F:\\fmlm_quant\\.venv\\Scripts\\python.exe",
+  "-u",
+  "F:\\fmlm_quant\\jobs\\done\\job_004j_gptq.py"
+ ],
+ "rc": 1,
+ "end": "2026-11-17T17:52:54",
+ "seconds": 332.3
+}

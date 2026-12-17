@@ -1,0 +1,13 @@
+{
+ "job": "job_002_smoke",
+ "start": "2026-11-17T15:49:30",
+ "state": "ok",
+ "cmd": [
+  "F:\\fmlm_quant\\.venv\\Scripts\\python.exe",
+  "-u",
+  "F:\\fmlm_quant\\jobs\\done\\job_002_smoke.py"
+ ],
+ "rc": 0,
+ "end": "2026-11-17T15:50:06",
+ "seconds": 36.1
+}

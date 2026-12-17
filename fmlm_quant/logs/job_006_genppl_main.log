@@ -1,0 +1,30 @@
+F:\fmlm_quant\.venv\Lib\site-packages\triton\knobs.py:524: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[18:25:34] [bf16_fast_flex] steps=1 GenPPL=169.64 entropy=5.174 5.6 ms/sample peak=5.3GB
+[18:26:56] [bf16_fast_flex] steps=2 GenPPL=135.52 entropy=5.296 15.8 ms/sample peak=5.993GB
+[18:28:40] [bf16_fast_flex] steps=4 GenPPL=110.78 entropy=5.362 36.2 ms/sample peak=5.993GB
+[18:31:05] [bf16_fast_flex] steps=8 GenPPL=85.77 entropy=5.360 77.0 ms/sample peak=5.993GB
+[18:32:22] [W8A8-FP8t] steps=1 GenPPL=168.32 entropy=5.159 10.2 ms/sample peak=6.149GB
+[18:33:57] [W8A8-FP8t] steps=2 GenPPL=134.63 entropy=5.287 28.4 ms/sample peak=6.72GB
+[18:36:10] [W8A8-FP8t] steps=4 GenPPL=111.35 entropy=5.355 64.7 ms/sample peak=6.72GB
+[18:37:34] [W4A4-NVFP4] steps=1 GenPPL=212.21 entropy=5.210 17.2 ms/sample peak=7.839GB
+[18:40:33] [W4A4-NVFP4] steps=4 GenPPL=166.84 entropy=5.426 110.2 ms/sample peak=8.41GB
+[18:41:57] [MP-NVFP4body-FP8tvocab] steps=1 GenPPL=217.35 entropy=5.226 16.9 ms/sample peak=7.839GB
+[18:44:37] [MP-NVFP4body-FP8tvocab] steps=4 GenPPL=161.71 entropy=5.444 91.0 ms/sample peak=8.41GB
+[18:45:59] [MP-alloc-top8FP8] steps=1 GenPPL=192.82 entropy=5.180 15.5 ms/sample peak=7.84GB
+[18:48:34] [MP-alloc-top8FP8] steps=4 GenPPL=134.73 entropy=5.388 85.8 ms/sample peak=8.411GB
+[18:49:57] [MP-alloc-top4FP8] steps=1 GenPPL=196.75 entropy=5.193 16.3 ms/sample peak=7.839GB
+[18:52:34] [MP-alloc-top4FP8] steps=4 GenPPL=138.68 entropy=5.399 88.8 ms/sample peak=8.41GB
+[18:53:56] [MP-alloc-top16FP8] steps=1 GenPPL=179.37 entropy=5.163 14.4 ms/sample peak=7.84GB
+[18:56:26] [MP-alloc-top16FP8] steps=4 GenPPL=122.42 entropy=5.373 81.6 ms/sample peak=8.411GB
+[18:57:44] [W8A8-INT8-SQ] steps=1 GenPPL=170.99 entropy=5.178 10.8 ms/sample peak=5.918GB
+[18:59:58] [W8A8-INT8-SQ] steps=4 GenPPL=112.87 entropy=5.364 66.3 ms/sample peak=6.488GB
+[19:01:18] [W4A4-INT4-AWQ] steps=1 GenPPL=198.51 entropy=5.127 10.8 ms/sample peak=5.926GB
+[19:03:35] [W4A4-INT4-AWQ] steps=4 GenPPL=193.68 entropy=5.394 69.0 ms/sample peak=6.497GB
+[19:04:48] [W4A16-NVFP4] steps=1 GenPPL=200.81 entropy=5.199 6.2 ms/sample peak=5.401GB
+[19:06:35] [W4A16-NVFP4] steps=4 GenPPL=142.10 entropy=5.390 39.3 ms/sample peak=6.095GB
+[19:07:51] [W4A16-INT4-AWQ] steps=1 GenPPL=176.55 entropy=5.142 7.0 ms/sample peak=5.543GB
+[19:09:41] [W4A16-INT4-AWQ] steps=4 GenPPL=137.13 entropy=5.348 42.2 ms/sample peak=6.114GB
+[19:11:05] [MP-NVFP4body-BF16vocab] steps=1 GenPPL=215.72 entropy=5.223 16.9 ms/sample peak=7.983GB
+[19:13:34] [MP-NVFP4body-BF16vocab] steps=4 GenPPL=161.36 entropy=5.441 81.1 ms/sample peak=8.554GB
+[19:13:35] GENPPL_MAIN_DONE

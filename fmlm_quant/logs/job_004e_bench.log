@@ -1,0 +1,155 @@
+[16:29:55] == port: paper precision, official sampler, exact attn: weights 647.3 MiB (resident 648.8 MiB)
+[16:29:57] {'config': 'port: paper precision, official sampler, exact attn', 'mode': 'faithful', 'attn': 'custom', 'compiled': False, 'steps': 1, 'batch': 1, 'weight_mib': 647.3, 'first_call_s': 0.53, 'ms_per_batch': 42.26, 'ms_per_sample': 42.256, 'samples_per_s': 23.67, 'peak_gib': 1.146, 'activation_gib': 0.512}
+[16:30:00] {'config': 'port: paper precision, official sampler, exact attn', 'mode': 'faithful', 'attn': 'custom', 'compiled': False, 'steps': 4, 'batch': 1, 'weight_mib': 647.3, 'first_call_s': 0.17, 'ms_per_batch': 161.22, 'ms_per_sample': 161.222, 'samples_per_s': 6.2, 'peak_gib': 1.721, 'activation_gib': 1.087}
+[16:30:02] {'config': 'port: paper precision, official sampler, exact attn', 'mode': 'faithful', 'attn': 'custom', 'compiled': False, 'steps': 1, 'batch': 16, 'weight_mib': 647.3, 'first_call_s': 0.41, 'ms_per_batch': 317.95, 'ms_per_sample': 19.872, 'samples_per_s': 50.32, 'peak_gib': 8.336, 'activation_gib': 7.702}
+[16:30:11] {'config': 'port: paper precision, official sampler, exact attn', 'mode': 'faithful', 'attn': 'custom', 'compiled': False, 'steps': 4, 'batch': 16, 'weight_mib': 647.3, 'first_call_s': 1.5, 'ms_per_batch': 1478.46, 'ms_per_sample': 92.404, 'samples_per_s': 10.82, 'peak_gib': 17.542, 'activation_gib': 16.908}
+[16:30:15] == BF16, fast sampler, exact attn: weights 328.4 MiB (resident 368.1 MiB)
+[16:30:16] {'config': 'BF16, fast sampler, exact attn', 'mode': 'fast', 'attn': 'custom', 'compiled': False, 'steps': 1, 'batch': 1, 'weight_mib': 328.4, 'first_call_s': 0.14, 'ms_per_batch': 40.65, 'ms_per_sample': 40.646, 'samples_per_s': 24.6, 'peak_gib': 0.466, 'activation_gib': 0.107}
+[16:30:20] {'config': 'BF16, fast sampler, exact attn', 'mode': 'fast', 'attn': 'custom', 'compiled': False, 'steps': 4, 'batch': 1, 'weight_mib': 328.4, 'first_call_s': 0.18, 'ms_per_batch': 161.21, 'ms_per_sample': 161.206, 'samples_per_s': 6.2, 'peak_gib': 1.238, 'activation_gib': 0.878}
+[16:30:21] {'config': 'BF16, fast sampler, exact attn', 'mode': 'fast', 'attn': 'custom', 'compiled': False, 'steps': 1, 'batch': 16, 'weight_mib': 328.4, 'first_call_s': 0.28, 'ms_per_batch': 269.34, 'ms_per_sample': 16.834, 'samples_per_s': 59.41, 'peak_gib': 1.453, 'activation_gib': 1.094}
+[16:30:29] {'config': 'BF16, fast sampler, exact attn', 'mode': 'fast', 'attn': 'custom', 'compiled': False, 'steps': 4, 'batch': 16, 'weight_mib': 328.4, 'first_call_s': 1.28, 'ms_per_batch': 1278.95, 'ms_per_sample': 79.934, 'samples_per_s': 12.51, 'peak_gib': 2.276, 'activation_gib': 1.917}
+[16:30:35] {'config': 'BF16, fast sampler, exact attn', 'mode': 'fast', 'attn': 'custom', 'compiled': False, 'steps': 1, 'batch': 64, 'weight_mib': 328.4, 'first_call_s': 1.16, 'ms_per_batch': 1091.33, 'ms_per_sample': 17.052, 'samples_per_s': 58.64, 'peak_gib': 4.724, 'activation_gib': 4.364}
+[16:31:01] {'config': 'BF16, fast sampler, exact attn', 'mode': 'fast', 'attn': 'custom', 'compiled': False, 'steps': 4, 'batch': 64, 'weight_mib': 328.4, 'first_call_s': 5.17, 'ms_per_batch': 5178.99, 'ms_per_sample': 80.922, 'samples_per_s': 12.36, 'peak_gib': 5.482, 'activation_gib': 5.123}
+[16:31:02] == BF16, fast sampler, FlexAttention: weights 328.4 MiB (resident 368.1 MiB)
+F:\fmlm_quant\.venv\Lib\site-packages\triton\knobs.py:524: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[16:31:08] {'config': 'BF16, fast sampler, FlexAttention', 'mode': 'fast', 'attn': 'flex', 'compiled': False, 'steps': 1, 'batch': 1, 'weight_mib': 328.4, 'first_call_s': 5.37, 'ms_per_batch': 31.65, 'ms_per_sample': 31.653, 'samples_per_s': 31.59, 'peak_gib': 0.487, 'activation_gib': 0.128}
+[16:31:11] {'config': 'BF16, fast sampler, FlexAttention', 'mode': 'fast', 'attn': 'flex', 'compiled': False, 'steps': 4, 'batch': 1, 'weight_mib': 328.4, 'first_call_s': 0.14, 'ms_per_batch': 125.61, 'ms_per_sample': 125.607, 'samples_per_s': 7.96, 'peak_gib': 1.259, 'activation_gib': 0.9}
+[16:31:14] {'config': 'BF16, fast sampler, FlexAttention', 'mode': 'fast', 'attn': 'flex', 'compiled': False, 'steps': 1, 'batch': 16, 'weight_mib': 328.4, 'first_call_s': 3.05, 'ms_per_batch': 81.21, 'ms_per_sample': 5.076, 'samples_per_s': 197.01, 'peak_gib': 1.184, 'activation_gib': 0.825}
+[16:31:18] {'config': 'BF16, fast sampler, FlexAttention', 'mode': 'fast', 'attn': 'flex', 'compiled': False, 'steps': 4, 'batch': 16, 'weight_mib': 328.4, 'first_call_s': 0.53, 'ms_per_batch': 526.3, 'ms_per_sample': 32.894, 'samples_per_s': 30.4, 'peak_gib': 2.605, 'activation_gib': 2.245}
+[16:31:22] {'config': 'BF16, fast sampler, FlexAttention', 'mode': 'fast', 'attn': 'flex', 'compiled': False, 'steps': 1, 'batch': 64, 'weight_mib': 328.4, 'first_call_s': 3.37, 'ms_per_batch': 343.33, 'ms_per_sample': 5.365, 'samples_per_s': 186.41, 'peak_gib': 3.764, 'activation_gib': 3.404}
+[16:31:33] {'config': 'BF16, fast sampler, FlexAttention', 'mode': 'fast', 'attn': 'flex', 'compiled': False, 'steps': 4, 'batch': 64, 'weight_mib': 328.4, 'first_call_s': 2.18, 'ms_per_batch': 2180.0, 'ms_per_sample': 34.062, 'samples_per_s': 29.36, 'peak_gib': 4.522, 'activation_gib': 4.163}
+[16:31:35] == BF16, fast sampler, Flex + compile: weights 328.4 MiB (resident 368.1 MiB)
+[16:32:36] {'config': 'BF16, fast sampler, Flex + compile', 'mode': 'fast', 'attn': 'flex', 'compiled': True, 'steps': 1, 'batch': 1, 'weight_mib': 328.4, 'first_call_s': 31.95, 'ms_per_batch': 6.81, 'ms_per_sample': 6.811, 'samples_per_s': 146.83, 'peak_gib': 0.469, 'activation_gib': 0.11}
+[16:32:36] {'config': 'BF16, fast sampler, Flex + compile', 'mode': 'fast', 'attn': 'flex', 'compiled': True, 'steps': 4, 'batch': 1, 'weight_mib': 328.4, 'first_call_s': 0.07, 'ms_per_batch': 34.73, 'ms_per_sample': 34.729, 'samples_per_s': 28.79, 'peak_gib': 1.241, 'activation_gib': 0.881}
+[16:33:07] {'config': 'BF16, fast sampler, Flex + compile', 'mode': 'fast', 'attn': 'flex', 'compiled': True, 'steps': 1, 'batch': 16, 'weight_mib': 328.4, 'first_call_s': 30.87, 'ms_per_batch': 47.93, 'ms_per_sample': 2.996, 'samples_per_s': 333.81, 'peak_gib': 0.937, 'activation_gib': 0.578}
+[16:33:10] {'config': 'BF16, fast sampler, Flex + compile', 'mode': 'fast', 'attn': 'flex', 'compiled': True, 'steps': 4, 'batch': 16, 'weight_mib': 328.4, 'first_call_s': 0.41, 'ms_per_batch': 391.0, 'ms_per_sample': 24.437, 'samples_per_s': 40.92, 'peak_gib': 2.562, 'activation_gib': 2.202}
+[16:33:42] {'config': 'BF16, fast sampler, Flex + compile', 'mode': 'fast', 'attn': 'flex', 'compiled': True, 'steps': 1, 'batch': 64, 'weight_mib': 328.4, 'first_call_s': 31.81, 'ms_per_batch': 190.36, 'ms_per_sample': 2.974, 'samples_per_s': 336.21, 'peak_gib': 1.877, 'activation_gib': 1.517}
+[16:33:50] {'config': 'BF16, fast sampler, Flex + compile', 'mode': 'fast', 'attn': 'flex', 'compiled': True, 'steps': 4, 'batch': 64, 'weight_mib': 328.4, 'first_call_s': 1.56, 'ms_per_batch': 1559.98, 'ms_per_sample': 24.375, 'samples_per_s': 41.03, 'peak_gib': 3.406, 'activation_gib': 3.047}
+[16:33:53] == W8A8-FP8, Flex: weights 173.8 MiB (resident 207.7 MiB)
+[16:33:54] {'config': 'W8A8-FP8, Flex', 'mode': 'fast', 'attn': 'flex', 'compiled': False, 'steps': 1, 'batch': 1, 'weight_mib': 173.8, 'first_call_s': 0.59, 'ms_per_batch': 37.26, 'ms_per_sample': 37.263, 'samples_per_s': 26.84, 'peak_gib': 0.33, 'activation_gib': 0.127}
+[16:33:57] {'config': 'W8A8-FP8, Flex', 'mode': 'fast', 'attn': 'flex', 'compiled': False, 'steps': 4, 'batch': 1, 'weight_mib': 173.8, 'first_call_s': 0.16, 'ms_per_batch': 146.52, 'ms_per_sample': 146.518, 'samples_per_s': 6.83, 'peak_gib': 1.106, 'activation_gib': 0.903}
+[16:33:58] {'config': 'W8A8-FP8, Flex', 'mode': 'fast', 'attn': 'flex', 'compiled': False, 'steps': 1, 'batch': 16, 'weight_mib': 173.8, 'first_call_s': 0.55, 'ms_per_batch': 100.48, 'ms_per_sample': 6.28, 'samples_per_s': 159.23, 'peak_gib': 1.129, 'activation_gib': 0.926}
+[16:34:03] {'config': 'W8A8-FP8, Flex', 'mode': 'fast', 'attn': 'flex', 'compiled': False, 'steps': 4, 'batch': 16, 'weight_mib': 173.8, 'first_call_s': 0.72, 'ms_per_batch': 717.33, 'ms_per_sample': 44.833, 'samples_per_s': 22.31, 'peak_gib': 2.462, 'activation_gib': 2.26}
+[16:34:05] {'config': 'W8A8-FP8, Flex', 'mode': 'fast', 'attn': 'flex', 'compiled': False, 'steps': 1, 'batch': 64, 'weight_mib': 173.8, 'first_call_s': 0.9, 'ms_per_batch': 438.36, 'ms_per_sample': 6.849, 'samples_per_s': 146.0, 'peak_gib': 3.99, 'activation_gib': 3.787}
+[16:34:20] {'config': 'W8A8-FP8, Flex', 'mode': 'fast', 'attn': 'flex', 'compiled': False, 'steps': 4, 'batch': 64, 'weight_mib': 173.8, 'first_call_s': 3.02, 'ms_per_batch': 3023.97, 'ms_per_sample': 47.25, 'samples_per_s': 21.16, 'peak_gib': 4.749, 'activation_gib': 4.546}
+[16:34:23] == W8A8-FP8, Flex + compile: weights 173.8 MiB (resident 207.7 MiB)
+[16:35:43] {'config': 'W8A8-FP8, Flex + compile', 'mode': 'fast', 'attn': 'flex', 'compiled': True, 'steps': 1, 'batch': 1, 'weight_mib': 173.8, 'first_call_s': 42.63, 'ms_per_batch': 8.52, 'ms_per_sample': 8.522, 'samples_per_s': 117.34, 'peak_gib': 0.312, 'activation_gib': 0.109}
+[16:35:44] {'config': 'W8A8-FP8, Flex + compile', 'mode': 'fast', 'attn': 'flex', 'compiled': True, 'steps': 4, 'batch': 1, 'weight_mib': 173.8, 'first_call_s': 0.08, 'ms_per_batch': 43.72, 'ms_per_sample': 43.722, 'samples_per_s': 22.87, 'peak_gib': 1.087, 'activation_gib': 0.884}
+[16:36:28] {'config': 'W8A8-FP8, Flex + compile', 'mode': 'fast', 'attn': 'flex', 'compiled': True, 'steps': 1, 'batch': 16, 'weight_mib': 173.8, 'first_call_s': 43.59, 'ms_per_batch': 42.9, 'ms_per_sample': 2.681, 'samples_per_s': 372.94, 'peak_gib': 0.689, 'activation_gib': 0.486}
+[16:36:31] {'config': 'W8A8-FP8, Flex + compile', 'mode': 'fast', 'attn': 'flex', 'compiled': True, 'steps': 4, 'batch': 16, 'weight_mib': 173.8, 'first_call_s': 0.51, 'ms_per_batch': 483.25, 'ms_per_sample': 30.203, 'samples_per_s': 33.11, 'peak_gib': 2.173, 'activation_gib': 1.97}
+[16:37:15] {'config': 'W8A8-FP8, Flex + compile', 'mode': 'fast', 'attn': 'flex', 'compiled': True, 'steps': 1, 'batch': 64, 'weight_mib': 173.8, 'first_call_s': 43.64, 'ms_per_batch': 170.12, 'ms_per_sample': 2.658, 'samples_per_s': 376.2, 'peak_gib': 2.518, 'activation_gib': 2.315}
+[16:37:25] {'config': 'W8A8-FP8, Flex + compile', 'mode': 'fast', 'attn': 'flex', 'compiled': True, 'steps': 4, 'batch': 64, 'weight_mib': 173.8, 'first_call_s': 1.94, 'ms_per_batch': 1944.92, 'ms_per_sample': 30.389, 'samples_per_s': 32.91, 'peak_gib': 3.276, 'activation_gib': 3.073}
+[16:37:27] == MP: NVFP4 body + FP8 vocab, Flex: weights 138.3 MiB (resident 172.2 MiB)
+[16:37:30] {'config': 'MP: NVFP4 body + FP8 vocab, Flex', 'mode': 'fast', 'attn': 'flex', 'compiled': False, 'steps': 1, 'batch': 1, 'weight_mib': 138.3, 'first_call_s': 0.61, 'ms_per_batch': 82.01, 'ms_per_sample': 82.013, 'samples_per_s': 12.19, 'peak_gib': 0.295, 'activation_gib': 0.127}
+[16:37:37] {'config': 'MP: NVFP4 body + FP8 vocab, Flex', 'mode': 'fast', 'attn': 'flex', 'compiled': False, 'steps': 4, 'batch': 1, 'weight_mib': 138.3, 'first_call_s': 0.34, 'ms_per_batch': 323.67, 'ms_per_sample': 323.672, 'samples_per_s': 3.09, 'peak_gib': 1.07, 'activation_gib': 0.902}
+[16:37:39] {'config': 'MP: NVFP4 body + FP8 vocab, Flex', 'mode': 'fast', 'attn': 'flex', 'compiled': False, 'steps': 1, 'batch': 16, 'weight_mib': 138.3, 'first_call_s': 0.69, 'ms_per_batch': 256.87, 'ms_per_sample': 16.055, 'samples_per_s': 62.29, 'peak_gib': 1.672, 'activation_gib': 1.504}
+[16:37:47] {'config': 'MP: NVFP4 body + FP8 vocab, Flex', 'mode': 'fast', 'attn': 'flex', 'compiled': False, 'steps': 4, 'batch': 16, 'weight_mib': 138.3, 'first_call_s': 1.35, 'ms_per_batch': 1344.92, 'ms_per_sample': 84.057, 'samples_per_s': 11.9, 'peak_gib': 2.427, 'activation_gib': 2.259}
+[16:37:53] {'config': 'MP: NVFP4 body + FP8 vocab, Flex', 'mode': 'fast', 'attn': 'flex', 'compiled': False, 'steps': 1, 'batch': 64, 'weight_mib': 138.3, 'first_call_s': 1.59, 'ms_per_batch': 1160.1, 'ms_per_sample': 18.127, 'samples_per_s': 55.17, 'peak_gib': 6.263, 'activation_gib': 6.095}
+[16:38:23] {'config': 'MP: NVFP4 body + FP8 vocab, Flex', 'mode': 'fast', 'attn': 'flex', 'compiled': False, 'steps': 4, 'batch': 64, 'weight_mib': 138.3, 'first_call_s': 5.92, 'ms_per_batch': 5928.01, 'ms_per_sample': 92.625, 'samples_per_s': 10.8, 'peak_gib': 7.022, 'activation_gib': 6.854}
+Traceback (most recent call last):
+  File "F:\fmlm_quant\jobs\done\job_004e_bench.py", line 57, in <module>
+    m = copy.deepcopy(base) if kw is OFF else deploy(base, **kw)
+                                              ~~~~~~^^^^^^^^^^^^
+  File "F:\fmlm_quant\fq\deploy.py", line 35, in deploy
+    set_module(m, name, _make(body, get_module(m, name)))
+                        ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\fmlm_quant\fq\deploy.py", line 23, in _make
+    return NVFP4Linear(lin.weight, lin.bias)
+  File "F:\fmlm_quant\fq\nvfp4.py", line 80, in __init__
+    wq, ws, wg = quant_nvfp4(Wp)
+                 ~~~~~~~~~~~^^^^
+  File "F:\fmlm_quant\fq\nvfp4.py", line 65, in quant_nvfp4
+    packed, bs = _CODES_FN(xf, g)
+                 ~~~~~~~~~^^^^^^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_dynamo\eval_frame.py", line 1278, in compile_wrapper
+    raise e.remove_dynamo_frames() from None  # see TORCHDYNAMO_VERBOSE=1
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\compile_fx.py", line 1192, in _compile_fx_inner
+    raise InductorError(e, currentframe()).with_traceback(
+        e.__traceback__
+    ) from None
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\compile_fx.py", line 1169, in _compile_fx_inner
+    mb_compiled_graph = fx_codegen_and_compile(
+        gm,
+    ...<3 lines>...
+        **graph_kwargs,
+    )
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\compile_fx.py", line 2001, in fx_codegen_and_compile
+    return scheme.codegen_and_compile(gm, example_inputs, inputs_to_check, graph_kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\compile_fx.py", line 1749, in codegen_and_compile
+    compiled_module = graph.compile_to_module()
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\graph.py", line 3060, in compile_to_module
+    return self._compile_to_module()
+           ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\graph.py", line 3066, in _compile_to_module
+    self.codegen_with_cpp_wrapper() if self.cpp_wrapper else self.codegen()
+                                                             ~~~~~~~~~~~~^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\graph.py", line 3002, in codegen
+    self.scheduler.codegen()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\scheduler.py", line 10015, in codegen
+    self._codegen_partitions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\scheduler.py", line 10167, in _codegen_partitions
+    self._codegen(partition)
+    ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\scheduler.py", line 10363, in _codegen
+    self.get_backend(device).codegen_node(node)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\codegen\cpp.py", line 5904, in codegen_node
+    self.codegen_outer_loop_node(node)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\codegen\cpp.py", line 5875, in codegen_outer_loop_node
+    if not try_outer_loop_fusion_with_local_buf(node):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\codegen\cpp.py", line 5824, in try_outer_loop_fusion_with_local_buf
+    cpp_kernel_proxy = self.kernel_proxy_cls(kernel_group)
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\codegen\cpp.py", line 4396, in __init__
+    self.picked_vec_isa: cpu_vec_isa.VecISA = cpu_vec_isa.pick_vec_isa()
+                                              ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\cpu_vec_isa.py", line 675, in pick_vec_isa
+    _valid_vec_isa_list: list[VecISA] = valid_vec_isa_list()
+                                        ~~~~~~~~~~~~~~~~~~^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\cpu_vec_isa.py", line 662, in valid_vec_isa_list
+    isa_list.extend(
+    ~~~~~~~~~~~~~~~^
+        isa
+        ^^^
+        for isa in supported_vec_isa_list
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        if all(flag in _cpu_supported_x86_isa for flag in str(isa).split()) and isa
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\cpu_vec_isa.py", line 665, in <genexpr>
+    if all(flag in _cpu_supported_x86_isa for flag in str(isa).split()) and isa
+                                                                            ^^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\cpu_vec_isa.py", line 402, in __bool__
+    if super().__bool__():
+       ~~~~~~~~~~~~~~~~^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\cpu_vec_isa.py", line 342, in __bool__
+    if super().__bool__():
+       ~~~~~~~~~~~~~~~~^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\cpu_vec_isa.py", line 232, in __bool__
+    return self.__bool__impl(config.cpp.vec_isa_ok)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\cpu_vec_isa.py", line 242, in __bool__impl
+    return self.check_build(VecISA._avx_code)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\cpu_vec_isa.py", line 196, in check_build
+    extra=_get_isa_dry_compile_fingerprint(self.build_arch_flags()),
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\cpu_vec_isa.py", line 30, in _get_isa_dry_compile_fingerprint
+    compiler_info = get_compiler_version_info(get_cpp_compiler())
+                                              ~~~~~~~~~~~~~~~~^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\cpp_builder.py", line 428, in get_cpp_compiler
+    check_compiler_exist_windows(compiler)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "F:\fmlm_quant\.venv\Lib\site-packages\torch\_inductor\cpp_builder.py", line 185, in check_compiler_exist_windows
+    raise exc.InvalidCxxCompiler(compiler) from e
+torch._inductor.exc.InductorError: InvalidCxxCompiler: Compiler: cl is not found.
+
+Set TORCHDYNAMO_VERBOSE=1 for the internal stack trace (please do this especially if you're reporting a bug to PyTorch). For even more developer context, set TORCH_LOGS="+dynamo"
+
